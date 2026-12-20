@@ -1,0 +1,51 @@
+# ─────────────────────────────────────────────────────────────
+#  Toyota Certified Finder — your search settings.
+#  Edit this file on GitHub (pencil icon) and commit. The next
+#  daily run uses the new settings. To run right away: Actions tab
+#  → "Daily Toyota check" → "Run workflow".
+# ─────────────────────────────────────────────────────────────
+
+# Province whose certified inventory is searched (ON, QC, BC, AB, ...)
+province: "ON"
+
+# Where you are. Distance to each dealer is measured from here.
+home:
+  label: "Downtown Toronto (M5V 3L9)"
+  lat: 43.6426
+  lon: -79.3871
+
+max_distance_km: 50          # set to 0 to ignore distance
+
+price:
+  min: 25000
+  max: 35000
+
+years:
+  min: 2018
+  max: 2023
+
+max_km: 0                    # 0 = no mileage limit, e.g. 120000
+
+# Models to show. Each gets its own section on the page.
+# Series codes: RAV = RAV4 gas, RAH = RAV4 Hybrid, RAP = RAV4 Plug-in,
+# CAM = Camry, CAH = Camry Hybrid, COR = Corolla, COH = Corolla Hybrid,
+# CCR = Corolla Cross, CCH = Corolla Cross Hybrid, HIG = Highlander,
+# HIH = Highlander Hybrid, SIH = Sienna Hybrid, VEH = Venza Hybrid,
+# CP4 = Tacoma, TP4 = Tundra, PRS = Prius, PHV = Prius Plug-in
+models:
+  - name: RAV4
+    series: [RAV, RAH]
+  - name: Camry
+    series: [CAM, CAH]
+
+# Safety features you require. With both set to false, every car is shown.
+safety:
+  require_blind_spot: true
+  require_road_sign_assist: true
+
+top_n: 5        # big cards per model
+more_n: 20      # extra rows under "Show more"
+
+# Morning email. Also needs the SMTP_USER / SMTP_PASS secrets (see README).
+email:
+  enabled: true
