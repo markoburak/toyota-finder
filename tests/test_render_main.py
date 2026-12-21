@@ -76,6 +76,14 @@ def test_fetch_failure_keeps_old_data_and_exits_1(tmp_path, monkeypatch):
     rc = main_mod.run(Path(Path(__file__).parent / "fixtures" / "config.yaml"), send=False, log=lambda *_: None)
     assert rc == 1
     html = (tmp_path / "site" / "index.html").read_text(encoding="utf-8")
+    assert (tmp_path / "site" / "icon.svg").exists()
     assert "Today's update failed: HTTP 403" in html and "Sat Dec 19" in html
     assert len(_embedded(html)["cars"]) == 1
     assert not (tmp_path / "state.json").exists()
+
+
+def test_page_links_icons_and_run_copies_them(tmp_path, monkeypatch):
+    html = render_page(main_mod.page_data(CFG, [car(1)], {}, "today"))
+    assert 'href="icon.svg"' in html and 'href="apple-touch-icon.png"' in html
+    static = Path(main_mod.__file__).parent / "static"
+    assert (static / "icon.svg").exists() and (static / "apple-touch-icon.png").exists()

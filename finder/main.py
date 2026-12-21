@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shutil
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, fields
@@ -186,6 +187,8 @@ def run(config_path: Path, send: bool = True, log=print) -> int:
     data = page_data(cfg, cars, names, updated, error, last_good)
     SITE.parent.mkdir(parents=True, exist_ok=True)
     SITE.write_text(render_page(data), encoding="utf-8")
+    for f in (Path(__file__).parent / "static").iterdir():   # favicon, home-screen icon
+        shutil.copy2(f, SITE.parent / f.name)
 
     sections = default_sections(cfg, cars)
     total = sum(s.total for s in sections)

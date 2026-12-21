@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toyota certified finder</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1a1d21">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
@@ -195,7 +198,7 @@
   <main id="results"></main>
 
   <footer>
-    <p>Data comes from certified.toyota.ca, refreshed every morning. Filters change instantly. <strong>Save as default</strong> makes them the daily search, and <strong>Refresh from Toyota</strong> fetches new data now (takes about 8 minutes). Ranking compares each car's price with similar listings of the same model (year, km, trim, hybrid, AWD), then favours lower km, newer years and shorter drives. Off-lease, 1 owner and Ex-rental appear only when the dealer's description says so. Prices exclude tax and fees; confirm details with the dealer.</p>
+    <p>Data comes from certified.toyota.ca, refreshed every morning. Filters change instantly. <strong>Save as default</strong> makes them the daily search, and <strong>Refresh from Toyota</strong> fetches new data now (takes about a minute). Ranking compares each car's price with similar listings of the same model (year, km, trim, hybrid, AWD), then favours lower km, newer years and shorter drives. Off-lease, 1 owner and Ex-rental appear only when the dealer's description says so. Prices exclude tax and fees; confirm details with the dealer.</p>
   </footer>
 </div>
 
@@ -319,6 +322,7 @@
     const add = `<select id="addModel" aria-label="Add a model" style="width:auto"><option value="">+ Add model</option>` +
       avail.map((s) => `<option value="${esc(s)}">${esc(seriesName(s))} (${seriesCounts[s] || 0})</option>`).join("") + `</select>`;
     $("models").innerHTML = chips + add;
+    if ($("dealer")) options($("dealer"), dealerList(), F.dealer || "");
   }
 
   $("models").addEventListener("click", (e) => {
@@ -597,7 +601,7 @@ email:
       const cur = await gh(`/repos/${REPO}/contents/config.yaml`);
       await gh(`/repos/${REPO}/contents/config.yaml`, { method: "PUT", body: JSON.stringify({
         message: "Update search settings from the page", content: b64(yamlConfig()), sha: cur.sha }) });
-      setStatus(`Saved as default. A new run started; this page will have fresh results in about 8 minutes (${actionsLink()}).`);
+      setStatus(`Saved as default. A new run started; this page will have fresh results in about a minute (${actionsLink()}).`);
     } catch (e) { setStatus("Couldn't save: " + esc(e.message), true); }
     $("save").disabled = false;
   });
@@ -607,7 +611,7 @@ email:
     setStatus("Starting…");
     try {
       await gh(`/repos/${REPO}/actions/workflows/daily.yml/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }) });
-      setStatus(`Refresh started. Reload this page in about 8 minutes (${actionsLink()}).`);
+      setStatus(`Refresh started. Reload this page in about a minute (${actionsLink()}).`);
     } catch (e) { setStatus("Couldn't start a refresh: " + esc(e.message), true); }
     $("refresh").disabled = false;
   });
