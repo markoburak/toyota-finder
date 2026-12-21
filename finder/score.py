@@ -14,7 +14,7 @@ from .models import Car
 MIN_FIT = 25            # listings needed for the fair-price fit
 W_KM = 0.5              # points per 10,000 km below the model's median
 W_YEAR = 0.5            # points per year newer than the median
-W_DIST = 0.2            # points lost per 10 km of distance
+DIST_COST_PER_10KM = 200  # default: each 10 km away ranks like $200 more on the price
 FALLBACK_PER_KM = 0.08  # $ value of each km in the fallback ranking
 FALLBACK_PER_YEAR = 1500
 
@@ -68,15 +68,19 @@ def _money(v: float) -> str:
     return f"${abs(round(v / 100) * 100):,.0f}"
 
 
-def score_model(cars: list[Car], train: list[Car], year_min: int) -> None:
-    """Set score and deal_text on each car in `cars` (higher score = better)."""
+def score_model(cars: list[Car], train: list[Car], year_min: int,
+                dist_cost_per_10km: float = DIST_COST_PER_10KM) -> None:
+    """Set score and deal_text on each car in `cars` (higher score = better).
+
+    Score units are thousands of dollars, so distance costs dist_cost/1000 per 10 km.
+    """
     if not cars:
         return
     med_km = statistics.median(c.km for c in cars) / 10000
     med_year = statistics.median(c.year for c in cars)
     fair = fit_fair_price(train)
     for c in cars:
-        dist_pen = W_DIST * ((c.distance_km or 0) / 10)
+        dist_pen = dist_cost_per_10km / 1000 * ((c.distance_km or 0) / 10)
         if fair:
             deal = fair(c) - c.price
             c.score = deal / 1000 - W_KM * (c.km / 10000 - med_km) + W_YEAR * (c.year - med_year) - dist_pen

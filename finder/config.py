@@ -19,6 +19,7 @@ def load_config(path: str | Path) -> Config:
     c.home_lat = float(home.get("lat", c.home_lat))
     c.home_lon = float(home.get("lon", c.home_lon))
     c.max_distance_km = float(raw.get("max_distance_km", c.max_distance_km) or 0)
+    c.distance_cost_per_10km = float(raw.get("distance_cost_per_10km", c.distance_cost_per_10km) or 0)
     price = raw.get("price") or {}
     c.price_min = float(price.get("min", c.price_min) or 0)
     c.price_max = float(price.get("max", c.price_max) or 0)

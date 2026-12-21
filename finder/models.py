@@ -15,7 +15,8 @@ class Config:
     home_label: str = "Downtown Toronto (M5V 3L9)"
     home_lat: float = 43.6426
     home_lon: float = -79.3871
-    max_distance_km: float = 50
+    max_distance_km: float = 0
+    distance_cost_per_10km: float = 200
     price_min: float = 25000
     price_max: float = 35000
     year_min: int = 2018

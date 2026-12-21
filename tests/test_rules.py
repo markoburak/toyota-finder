@@ -19,7 +19,8 @@ def test_basic_filters_and_distance():
     assert passes_basic(c := car(), cfg) and c.model_name == "RAV4" and c.distance_km < 5
     assert not passes_basic(car(price=36000), cfg)
     assert not passes_basic(car(year=2024), cfg)
-    assert not passes_basic(car(lat=45.42, lon=-75.69), cfg)   # Ottawa
+    assert passes_basic(car(lat=45.42, lon=-75.69), cfg)       # Ottawa: no hard limit by default
+    assert not passes_basic(car(lat=45.42, lon=-75.69), Config(max_distance_km=50))
     assert not passes_basic(car(series="COR"), cfg)
     assert 340 < haversine_km(43.6426, -79.3871, 45.42, -75.69) < 360
 
@@ -122,6 +123,13 @@ def test_cheaper_identical_car_scores_higher():
     assert cheap.score > dear.score
     assert "below" in cheap.deal_text
     assert "above" in dear.deal_text
+
+
+def test_far_car_ranks_lower_by_distance_cost():
+    near, far = car(vin="n", distance_km=5), car(vin="f", distance_km=165)
+    score_model([near, far], _market(), 2018, dist_cost_per_10km=200)
+    # 160 km farther at $200 per 10 km = $3,200 = 3.2 score points
+    assert abs((near.score - far.score) - 3.2) < 1e-6
 
 
 def test_fallback_when_few_listings():

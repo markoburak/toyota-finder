@@ -14,7 +14,11 @@ home:
   lat: 43.6426
   lon: -79.3871
 
-max_distance_km: 50          # set to 0 to ignore distance
+max_distance_km: 0           # hard limit; 0 = show the whole province
+# Farther cars are ranked lower instead of hidden: each 10 km away counts
+# like this many dollars added to the price (200 → a car 150 km away is
+# ranked as if it cost $3,000 more).
+distance_cost_per_10km: 200
 
 price:
   min: 25000

@@ -56,7 +56,7 @@ def build_meta(cfg: Config, sections: list[Section]) -> Meta:
         years=f"{cfg.year_min}–{cfg.year_max}",
         price=f"${cfg.price_min:,.0f}–${cfg.price_max:,.0f}",
         where=(f"within {cfg.max_distance_km:.0f} km of {cfg.home_label}" if cfg.max_distance_km
-               else f"anywhere in {cfg.province}"),
+               else f"anywhere in {cfg.province}, closer to {cfg.home_label} ranked higher"),
         km=f"under {cfg.max_km:,.0f} km" if cfg.max_km else "",
         safety=("With " + " and ".join(safety)) if safety else "",
         total=sum(s.total for s in sections),
@@ -98,7 +98,7 @@ def collect(cfg: Config, state: dict, today: str, log=print) -> list[Section]:
         # limited to nearby model years so new cars don't skew it.
         train = [c for c in all_cars if c.series in m.series
                  and cfg.year_min - 2 <= c.year <= cfg.year_max + 2]
-        score_model(cars, train, cfg.year_min)
+        score_model(cars, train, cfg.year_min, cfg.distance_cost_per_10km)
         cars.sort(key=lambda c: c.score, reverse=True)
         sections.append(Section(m.name, len(cars), cars[:cfg.top_n],
                                 cars[cfg.top_n:cfg.top_n + cfg.more_n]))
