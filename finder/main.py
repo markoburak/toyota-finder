@@ -15,6 +15,7 @@ from dataclasses import asdict, fields
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import cache as cache_mod
 from . import fetch as fetch_mod
 from .config import load_config
 from .filter import apply_safety, haversine_km, passes_basic, passes_extra, safety_check
@@ -27,6 +28,7 @@ from .score import score_cars, set_all_deals
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
 SNAPSHOT = ROOT / "data" / "cars.json"
+DETAILS = ROOT / "data" / "details.json"
 SITE = ROOT / "site" / "index.html"
 
 # Fields the page needs for each car (keeps the embedded data small).
@@ -58,14 +60,30 @@ def page_url() -> str:
     return ""
 
 
-def collect_all(cfg: Config, state: dict, today: str, log=print) -> tuple[list[Car], dict[str, str]]:
-    """Every usable car in the province with all facts filled in."""
+def collect_all(cfg: Config, state: dict, today: str, log=print,
+                cache: dict | None = None) -> tuple[list[Car], dict[str, str]]:
+    """Every usable car in the province with all facts filled in.
+
+    `cache` (vin -> detail facts) is read and updated in place: only cars that
+    are new or whose entry is stale get their detail page opened.
+    """
+    cache = {} if cache is None else cache
     raw, names = fetch_mod.fetch_search_full(cfg.province)
-    log(f"{len(raw)} certified listings in {cfg.province}; reading each detail page (~1/sec)")
+    todo = [r for r in raw if not cache_mod.is_fresh(cache.get(r["vin"]), today)]
+    log(f"{len(raw)} certified listings in {cfg.province}; "
+        f"{len(todo)} new or stale detail pages to read (~1/sec)")
+    todo_vins = {r["vin"] for r in todo}
     cars: list[Car] = []
     for i, r in enumerate(raw, 1):
-        detail = fetch_mod.fetch_detail(r["vin"])
-        car = fetch_mod.to_car(r, detail, names)
+        if r["vin"] in todo_vins:
+            detail = fetch_mod.fetch_detail(r["vin"])
+            car = fetch_mod.to_car(r, detail, names)
+            if car is not None and car.detail_ok:
+                cache[r["vin"]] = cache_mod.to_entry(car, today)
+        else:
+            car = fetch_mod.to_car(r, None, names)
+            if car is not None:
+                cache_mod.apply_entry(car, cache[r["vin"]])
         if car is None:
             continue
         if car.lat is not None and car.lon is not None:
@@ -73,9 +91,12 @@ def collect_all(cfg: Config, state: dict, today: str, log=print) -> tuple[list[C
         apply_safety(car)
         car.badges = text_badges(car.dealer_text)
         cars.append(car)
-        if i % 50 == 0:
+        if len(todo) > 50 and i % 100 == 0:
             log(f"  {i}/{len(raw)}")
-    log(f"{len(cars)} usable listings, {sum(c.detail_ok for c in cars)} with detail pages")
+    live = {r["vin"] for r in raw}
+    for vin in [v for v in cache if v not in live]:
+        del cache[vin]
+    log(f"{len(cars)} usable listings, {sum(c.detail_ok for c in cars)} with detail facts")
     set_all_deals(cars)
     new_state = apply_history(cars, state, today)
     state.clear()
@@ -145,8 +166,9 @@ def run(config_path: Path, send: bool = True, log=print) -> int:
     now = _now()
     updated = _fmt(now)
     error, last_good = "", ""
+    cache = json.loads(DETAILS.read_text(encoding="utf-8")) if DETAILS.exists() else {}
     try:
-        cars, names = collect_all(cfg, state, now.date().isoformat(), log)
+        cars, names = collect_all(cfg, state, now.date().isoformat(), log, cache)
     except Exception as e:  # site down, blocked, layout changed
         error = str(e) or e.__class__.__name__
         log(f"FAILED: {error}")
@@ -155,6 +177,7 @@ def run(config_path: Path, send: bool = True, log=print) -> int:
     if not error:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(state, indent=1, sort_keys=True), encoding="utf-8")
+        DETAILS.write_text(json.dumps(cache, indent=0, sort_keys=True, ensure_ascii=False), encoding="utf-8")
         SNAPSHOT.write_text(json.dumps({"updated": updated, "names": names,
                                         "cars": [asdict(c) for c in cars]}), encoding="utf-8")
 
