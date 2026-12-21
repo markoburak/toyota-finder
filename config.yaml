@@ -1,64 +1,50 @@
-# ─────────────────────────────────────────────────────────────
-#  Toyota Certified Finder — your search settings.
-#  Edit this file on GitHub (pencil icon) and commit. The next
-#  daily run uses the new settings. To run right away: Actions tab
-#  → "Daily Toyota check" → "Run workflow".
-# ─────────────────────────────────────────────────────────────
+# Toyota Certified Finder: your search settings.
+# Saved from the page on 2026-12-21. You can also edit this file by hand.
+# Series codes: RAV = RAV4, RAH = RAV4 Hybrid, RAP = RAV4 Plug-in, CAM = Camry, CAH = Camry Hybrid, ...
 
-# Province whose certified inventory is searched (ON, QC, BC, AB, ...)
 province: "ON"
 
-# Where you are. Distance to each dealer is measured from here.
 home:
   label: "Downtown Toronto (M5V 3L9)"
   lat: 43.6426
   lon: -79.3871
 
-max_distance_km: 0           # hard limit; 0 = show the whole province
-# Farther cars are ranked lower instead of hidden: each 10 km away counts
-# like this many dollars added to the price (200 → a car 150 km away is
-# ranked as if it cost $3,000 more).
-distance_cost_per_10km: 200
+max_distance_km: 0           # 0 = whole province
+distance_cost_per_10km: 200     # farther cars rank as if they cost this much more per 10 km
 
 price:
   min: 25000
-  max: 35000
+  max: 35000                 # 0 = no limit
 
 years:
   min: 2018
   max: 2023
 
-max_km: 0                    # 0 = no mileage limit, e.g. 120000
+max_km: 0                    # 0 = no limit
 
-# Models to show. Each gets its own section on the page.
-# Series codes: RAV = RAV4 gas, RAH = RAV4 Hybrid, RAP = RAV4 Plug-in,
-# CAM = Camry, CAH = Camry Hybrid, COR = Corolla, COH = Corolla Hybrid,
-# CCR = Corolla Cross, CCH = Corolla Cross Hybrid, HIG = Highlander,
-# HIH = Highlander Hybrid, SIH = Sienna Hybrid, VEH = Venza Hybrid,
-# CP4 = Tacoma, TP4 = Tundra, PRS = Prius, PHV = Prius Plug-in
 models:
-  - name: RAV4
-    series: [RAV, RAH]
-  - name: Camry
-    series: [CAM, CAH]
+  - name: "Camry"
+    series: [CAH, CAM]
+  - name: "RAV4"
+    series: [RAH, RAV]
+  - name: "Corolla"
+    series: [COR]
 
-# Safety features you require. With both set to false, every car is shown.
 safety:
-  require_blind_spot: true
-  require_road_sign_assist: true
+  require_blind_spot: false
+  require_road_sign_assist: false
 
 filters:
-  powertrain: any          # any | gas | hybrid | phev | bev
-  drive: any               # any | AWD | FWD | 4WD
+  powertrain: any           # any | gas | hybrid | phev | bev
+  drive: any                # any | AWD | FWD | 4WD
   only_off_lease: false
   only_one_owner: false
   only_real_photos: false
   hide_ex_rental: false
 
-sort: best      # best | price | km | newest | closest
-top_n: 5        # big cards per model
-more_n: 20      # extra rows under "Show more"
+sort: best                  # best | price | km | newest | closest
+top_n: 5
+more_n: 20
 
-# Morning email. Also needs the SMTP_USER / SMTP_PASS secrets (see README).
 email:
   enabled: false
