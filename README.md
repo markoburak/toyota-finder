@@ -1,6 +1,6 @@
 # Toyota certified finder
 
-Every morning this checks Toyota Canada's official certified used-vehicle site
+Every day around noon (Toronto time) this checks Toyota Canada's official certified used-vehicle site
 ([certified.toyota.ca](https://certified.toyota.ca)) and publishes a page with
 the best matches for your search: the top 5 per model as photo cards, then up
 to 20 more behind "Show more". When a matching car is new or drops in price,
@@ -76,7 +76,7 @@ After each daily run you get a push on your phone when a car matching your searc
 
 Anyone who knows the topic name can read the messages, so keep it random. Delete the secret to turn notifications off.
 
-## Morning email (optional, off by default)
+## Daily email (optional, off by default)
 
 1. Turn on 2-step verification for your Google account, then create an app
    password at https://myaccount.google.com/apppasswords.

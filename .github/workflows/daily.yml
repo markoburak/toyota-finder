@@ -2,7 +2,8 @@ name: Daily Toyota check
 
 on:
   schedule:
-    - cron: "0 11 * * *"        # 07:00 Toronto in summer, 06:00 in winter
+    - cron: "7 12 * * *"        # 12:07 pm; just past the hour, when GitHub is less busy
+      timezone: "America/Toronto"
   workflow_dispatch:             # "Run workflow" button on the Actions tab
   push:
     branches: [main]
