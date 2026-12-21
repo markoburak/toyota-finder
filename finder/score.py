@@ -85,14 +85,17 @@ def set_all_deals(all_cars: list[Car]) -> None:
         set_deals(group, group)
 
 
+FAIR_BAND = 1000  # gaps smaller than this are within the estimate's error
+
+
 def deal_text(deal: float | None) -> str:
     if deal is None:
         return "Ranked on price, km and year (few listings to compare)"
-    if deal >= 300:
+    if deal >= FAIR_BAND:
         return f"≈ {_money(deal)} below similar cars"
-    if deal <= -300:
+    if deal <= -FAIR_BAND:
         return f"≈ {_money(deal)} above similar cars"
-    return "Priced about like similar cars"
+    return "About fair price for similar cars"
 
 
 def score_cars(cars: list[Car], year_min: int,

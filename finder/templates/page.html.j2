@@ -355,9 +355,9 @@
   }
   function dealText(d) {
     if (d == null) return "Ranked on price, km and year (few listings to compare)";
-    if (d >= 300) return "≈ " + money(Math.round(d / 100) * 100) + " below similar cars";
-    if (d <= -300) return "≈ " + money(Math.round(-d / 100) * 100) + " above similar cars";
-    return "Priced about like similar cars";
+    if (d >= 1000) return "≈ " + money(Math.round(d / 100) * 100) + " below similar cars";
+    if (d <= -1000) return "≈ " + money(Math.round(-d / 100) * 100) + " above similar cars";
+    return "About fair price for similar cars";
   }
   function score(cars) {
     if (!cars.length) return;
@@ -390,7 +390,7 @@
   const dist = (c, long) => c.distance_km == null ? "" : ` (${Math.round(c.distance_km)} km${long ? " away" : ""})`;
   const drop = (c) => c.price_drop ? `<span class="drop">↓ ${money(c.price_drop)}</span>` : "";
   const pt = (c) => ({ gas: "gas", hev: "hybrid", phev: "plug-in hybrid", bev: "electric" }[c.powertrain] || "");
-  const dealCls = (c) => c.deal != null && c.deal >= 300 ? " good" : "";
+  const dealCls = (c) => c.deal != null && c.deal >= 1000 ? " good" : "";
 
   function card(c, i) {
     return `<article class="card${i === 0 ? " best" : ""}">

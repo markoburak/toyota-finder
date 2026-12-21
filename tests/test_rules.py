@@ -159,3 +159,10 @@ def test_fallback_when_few_listings():
     a, b = car(vin="a", price=28000), car(vin="b", price=28000, km=90000)
     score_model([a, b], _market(10), 2018)
     assert a.score > b.score and "few listings" in a.deal_text
+
+
+def test_small_price_gaps_read_as_fair():
+    from finder.score import deal_text
+    assert deal_text(-726) == "About fair price for similar cars"
+    assert deal_text(999) == "About fair price for similar cars"
+    assert "below" in deal_text(1200) and "above" in deal_text(-1500)
