@@ -48,4 +48,4 @@ more_n: 20      # extra rows under "Show more"
 
 # Morning email. Also needs the SMTP_USER / SMTP_PASS secrets (see README).
 email:
-  enabled: true
+  enabled: false
