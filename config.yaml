@@ -14,7 +14,7 @@ distance_cost_per_10km: 200     # farther cars rank as if they cost this much mo
 
 price:
   min: 20000
-  max: 35000                 # 0 = no limit
+  max: 30000                 # 0 = no limit
 
 years:
   min: 2018
@@ -41,6 +41,7 @@ filters:
   only_one_owner: false
   only_real_photos: false
   hide_ex_rental: false
+  dealer: ""        # "" = any dealer
 
 sort: best                  # best | price | km | newest | closest
 top_n: 5
