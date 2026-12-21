@@ -134,7 +134,7 @@ def defaults_for_page(cfg: Config) -> dict:
         "powertrain": cfg.powertrain, "drive": cfg.drive,
         "requireBsm": cfg.require_blind_spot, "requireRsa": cfg.require_road_sign_assist,
         "onlyOffLease": cfg.only_off_lease, "onlyOneOwner": cfg.only_one_owner,
-        "onlyRealPhotos": cfg.only_real_photos, "hideExRental": cfg.hide_ex_rental,
+        "onlyRealPhotos": cfg.only_real_photos, "hideExRental": cfg.hide_ex_rental, "dealer": cfg.dealer,
         "sort": cfg.sort, "topN": cfg.top_n, "moreN": cfg.more_n,
     }
 

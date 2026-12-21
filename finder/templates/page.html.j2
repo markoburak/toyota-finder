@@ -170,6 +170,7 @@
         <label class="field">How much distance matters<select id="distanceCost"></select></label>
         <label class="field">Powertrain<select id="powertrain"></select></label>
         <label class="field">Drive<select id="drive"></select></label>
+        <label class="field">Dealer<select id="dealer"></select></label>
         <label class="field">Sort<select id="sort"></select></label>
       </div>
       <div class="checks">
@@ -282,6 +283,15 @@
   const driveList = [["any", "Any"], ["AWD", "AWD"], ["FWD", "FWD"], ["4WD", "4WD"]];
   const sortList = [["best", "Best match"], ["price", "Price, low to high"], ["km", "Km, low to high"],
                     ["newest", "Newest first"], ["closest", "Closest first"]];
+  function dealerList() {
+    const by = {};
+    for (const c of DATA.cars) {
+      const d = by[c.dealer] || (by[c.dealer] = { city: c.city, n: 0 });
+      if (F.series.includes(c.series)) d.n++;
+    }
+    return [["", "Any dealer"]].concat(Object.keys(by).sort((a, b) => a.localeCompare(b))
+      .map((n) => [n, `${n}, ${by[n].city} (${by[n].n})`]));
+  }
   const CHECKS = ["requireBsm", "requireRsa", "onlyOffLease", "onlyOneOwner", "onlyRealPhotos", "hideExRental"];
 
   function renderControls() {
@@ -294,6 +304,7 @@
     options($("distanceCost"), costList, F.distanceCost);
     options($("powertrain"), ptList, F.powertrain);
     options($("drive"), driveList, F.drive);
+    options($("dealer"), dealerList(), F.dealer || "");
     options($("sort"), sortList, F.sort);
     for (const k of CHECKS) $(k).checked = !!F[k];
     renderModels();
@@ -351,6 +362,7 @@
     if (F.onlyOneOwner && !c.badges.includes("1 owner")) return false;
     if (F.onlyRealPhotos && !c.photo_is_real) return false;
     if (F.hideExRental && c.badges.includes("Ex-rental")) return false;
+    if (F.dealer && (c.dealer || "").toLowerCase() !== F.dealer.toLowerCase()) return false;
     return true;
   }
   function dealText(d) {
@@ -559,6 +571,7 @@ filters:
   only_one_owner: ${!!F.onlyOneOwner}
   only_real_photos: ${!!F.onlyRealPhotos}
   hide_ex_rental: ${!!F.hideExRental}
+  dealer: ${JSON.stringify(F.dealer || "")}        # "" = any dealer
 
 sort: ${F.sort}                  # best | price | km | newest | closest
 top_n: ${D.topN}

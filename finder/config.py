@@ -44,6 +44,7 @@ def load_config(path: str | Path) -> Config:
     c.only_one_owner = bool(f.get("only_one_owner", c.only_one_owner))
     c.only_real_photos = bool(f.get("only_real_photos", c.only_real_photos))
     c.hide_ex_rental = bool(f.get("hide_ex_rental", c.hide_ex_rental))
+    c.dealer = str(f.get("dealer") or "").strip()
     c.sort = str(raw.get("sort", c.sort))
     c.top_n = int(raw.get("top_n", c.top_n))
     c.more_n = int(raw.get("more_n", c.more_n))

@@ -34,6 +34,7 @@ class Config:
     only_one_owner: bool = False
     only_real_photos: bool = False
     hide_ex_rental: bool = False
+    dealer: str = ""                 # "" = any dealer; else exact dealer name
     sort: str = "best"            # best | price | km | newest | closest
     top_n: int = 5
     more_n: int = 20

@@ -113,6 +113,8 @@ def passes_extra(car: Car, cfg: Config) -> bool:
         return False
     if cfg.only_real_photos and not car.photo_is_real:
         return False
+    if cfg.dealer and car.dealer.lower() != cfg.dealer.lower():
+        return False
     if cfg.hide_ex_rental and "Ex-rental" in car.badges:
         return False
     return True

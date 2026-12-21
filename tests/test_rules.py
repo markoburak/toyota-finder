@@ -1,3 +1,4 @@
+from pathlib import Path
 from finder.filter import safety_check, passes_basic, haversine_km, ASK_BSM
 from finder.labels import text_badges, apply_history, OFF_LEASE, ONE_OWNER, EX_RENTAL
 from finder.models import Car, Config
@@ -166,3 +167,18 @@ def test_small_price_gaps_read_as_fair():
     assert deal_text(-726) == "About fair price for similar cars"
     assert deal_text(999) == "About fair price for similar cars"
     assert "below" in deal_text(1200) and "above" in deal_text(-1500)
+
+
+def test_dealer_filter(tmp_path):
+    from finder.config import load_config
+    from finder.filter import passes_extra
+    src = (Path(__file__).parent / "fixtures" / "config.yaml").read_text(encoding="utf-8")
+    p = tmp_path / "c.yaml"
+    p.write_text(src + "filters:\n  dealer: \"Ken Shaw Toyota\"\n", encoding="utf-8")
+    cfg = load_config(p)
+    assert cfg.dealer == "Ken Shaw Toyota"
+    c = car()
+    c.dealer = "ken shaw toyota"
+    assert passes_extra(c, cfg)
+    c.dealer = "Downtown Toyota"
+    assert not passes_extra(c, cfg)
