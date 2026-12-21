@@ -7,7 +7,7 @@ from finder.config import load_config
 from finder.models import Car
 from finder.render import Meta, Section, render_email, render_page
 
-CFG = load_config(main_mod.ROOT / "config.yaml")
+CFG = load_config(Path(__file__).parent / "fixtures" / "config.yaml")
 
 
 def car(i, **kw):
@@ -65,6 +65,7 @@ def test_fetch_failure_keeps_old_data_and_exits_1(tmp_path, monkeypatch):
     monkeypatch.setattr(main_mod, "STATE", tmp_path / "state.json")
     monkeypatch.setattr(main_mod, "SNAPSHOT", tmp_path / "cars.json")
     monkeypatch.setattr(main_mod, "SITE", tmp_path / "site" / "index.html")
+    monkeypatch.setattr(main_mod, "DETAILS", tmp_path / "details.json")
     from dataclasses import asdict
     (tmp_path / "cars.json").write_text(json.dumps({"updated": "Sat Dec 19", "names": {},
                                                     "cars": [asdict(car(1))]}), encoding="utf-8")
@@ -72,7 +73,7 @@ def test_fetch_failure_keeps_old_data_and_exits_1(tmp_path, monkeypatch):
     def boom(_):
         raise RuntimeError("HTTP 403")
     monkeypatch.setattr(main_mod.fetch_mod, "fetch_search_full", boom)
-    rc = main_mod.run(Path(main_mod.ROOT / "config.yaml"), send=False, log=lambda *_: None)
+    rc = main_mod.run(Path(Path(__file__).parent / "fixtures" / "config.yaml"), send=False, log=lambda *_: None)
     assert rc == 1
     html = (tmp_path / "site" / "index.html").read_text(encoding="utf-8")
     assert "Today's update failed: HTTP 403" in html and "Sat Dec 19" in html

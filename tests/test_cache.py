@@ -5,7 +5,7 @@ from finder.config import load_config
 from finder.fetch import extract_model
 
 FIX = Path(__file__).parent / "fixtures"
-CFG = load_config(main_mod.ROOT / "config.yaml")
+CFG = load_config(Path(__file__).parent / "fixtures" / "config.yaml")
 
 
 def _fake_site(monkeypatch, calls):

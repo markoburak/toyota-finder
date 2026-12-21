@@ -10,13 +10,19 @@ ROOT = Path(__file__).parent.parent
 
 
 def test_repo_config_loads_with_expected_values():
-    c = load_config(ROOT / "config.yaml")
+    c = load_config(Path(__file__).parent / "fixtures" / "config.yaml")
     assert c.province == "ON"
     assert (c.price_min, c.price_max) == (25000, 35000)
     assert (c.year_min, c.year_max) == (2018, 2023)
     assert c.model_for_series("RAH").name == "RAV4"
     assert c.model_for_series("CAH").name == "Camry"
     assert c.model_for_series("COR") is None
+
+
+def test_users_config_yaml_still_loads():
+    # Whatever the page saved, it must stay readable.
+    c = load_config(ROOT / "config.yaml")
+    assert c.models and c.year_min <= c.year_max
 
 
 def test_missing_config_raises():

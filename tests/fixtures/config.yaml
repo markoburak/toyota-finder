@@ -1,0 +1,20 @@
+# Fixed settings for tests. Independent of the user's config.yaml.
+province: "ON"
+home: { label: "Downtown Toronto (M5V 3L9)", lat: 43.6426, lon: -79.3871 }
+max_distance_km: 0
+distance_cost_per_10km: 200
+price: { min: 25000, max: 35000 }
+years: { min: 2018, max: 2023 }
+max_km: 0
+models:
+  - name: RAV4
+    series: [RAV, RAH]
+  - name: Camry
+    series: [CAM, CAH]
+safety:
+  require_blind_spot: true
+  require_road_sign_assist: true
+top_n: 5
+more_n: 20
+email:
+  enabled: false

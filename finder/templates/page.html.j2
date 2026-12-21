@@ -74,6 +74,14 @@
   dialog .row-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px; }
   .fine { color: var(--muted); font-size: 0.9rem; margin: 10px 0 0; }
 
+  .sortbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 22px 0 0; }
+  .sortbar span { color: var(--muted); margin-right: 4px; }
+  .msort { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 0.92rem; }
+  .msort select { width: auto; }
+  .sortbar button { font: 600 0.95rem Barlow, sans-serif; border: 1px solid var(--ink); background: var(--sticker);
+                    color: var(--ink); border-radius: 999px; padding: 5px 13px; cursor: pointer; }
+  .sortbar button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+
   /* ── results ────────────────────────────────────────── */
   section { margin-top: 40px; }
   .model-head { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;
@@ -182,6 +190,7 @@
     </form>
   </details>
 
+  <div class="sortbar" role="group" aria-label="Sort cars by" id="sortbar"></div>
   <main id="results"></main>
 
   <footer>
@@ -414,8 +423,31 @@
     </li>`;
   }
 
+  const SHORT = { best: "Best match", price: "Lowest price", km: "Lowest km", newest: "Newest", closest: "Closest" };
+  function renderSortbar() {
+    $("sortbar").innerHTML = `<span>Sort by</span>` + Object.entries(SHORT).map(([v, t]) =>
+      `<button type="button" data-sort="${v}" aria-pressed="${F.sort === v}">${t}</button>`).join("");
+  }
+  $("sortbar").addEventListener("click", (e) => {
+    const v = e.target.getAttribute && e.target.getAttribute("data-sort");
+    if (!v) return;
+    F.sort = v; $("sort").value = v; update();
+  });
+
+  // Per-model sort: only in this browser, never saved to config.yaml.
+  $("results").addEventListener("change", (e) => {
+    const fam = e.target.getAttribute && e.target.getAttribute("data-family");
+    if (fam == null) return;
+    F.modelSort = Object.assign({}, F.modelSort);
+    if (e.target.value) F.modelSort[fam] = e.target.value; else delete F.modelSort[fam];
+    update();
+    const again = document.querySelector(`select[data-family="${CSS.escape(fam)}"]`);
+    if (again) again.focus();
+  });
+
   function update() {
     persist();
+    renderSortbar();
     const groups = new Map();
     for (const s of F.series) if (!groups.has(familyOf(s))) groups.set(familyOf(s), []);
     let total = 0, fresh = 0, drops = 0;
@@ -437,11 +469,16 @@
     for (const [fam, cars] of groups) {
       idx++;
       score(cars);
-      cars.sort(SORTS[F.sort] || SORTS.best);
+      const own = (F.modelSort || {})[fam] || "";
+      cars.sort(SORTS[own || F.sort] || SORTS.best);
+      const msel = `<label class="msort">Sort ${esc(fam)}
+        <select data-family="${esc(fam)}"><option value="">Same as above</option>` +
+        Object.entries(SHORT).map(([v, t]) => `<option value="${v}"${own === v ? " selected" : ""}>${t}</option>`).join("") +
+        `</select></label>`;
       const top = cars.slice(0, D.topN), more = cars.slice(D.topN, D.topN + D.moreN);
       const beyond = cars.length - top.length - more.length;
       html += `<section aria-labelledby="m${idx}"><div class="model-head"><h2 id="m${idx}">${esc(fam)}</h2>
-        <p>${cars.length ? `${cars.length} ${cars.length === 1 ? "match" : "matches"}${cars.length > top.length ? `, best ${top.length} shown first` : ""}` : ""}</p></div>`;
+        <p>${cars.length ? `${cars.length} ${cars.length === 1 ? "match" : "matches"}${cars.length > top.length ? `, top ${top.length} shown first` : ""}` : ""}</p>${cars.length > 1 ? msel : ""}</div>`;
       if (!cars.length) {
         html += `<p class="empty">No ${esc(fam)} matches these settings. Try a wider price, year or distance, or switch off Road Sign Assist.</p></section>`;
         continue;
