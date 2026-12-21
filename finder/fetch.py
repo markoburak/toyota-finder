@@ -4,6 +4,7 @@ from __future__ import annotations
 import html as htmllib
 import json
 import re
+import threading
 import time
 from html.parser import HTMLParser
 
@@ -14,11 +15,30 @@ from .models import Car
 BASE = "https://certified.toyota.ca"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
-MIN_INTERVAL = 1.0  # seconds between requests (be polite)
+MIN_INTERVAL = 0.25  # seconds between request starts, across all threads (≤ 4/sec)
+WORKERS = 4          # detail pages read at the same time
 
-_session = requests.Session()
-_session.headers.update({"User-Agent": UA, "Accept-Language": "en-CA,en;q=0.9"})
-_last = [0.0]
+_local = threading.local()
+_lock = threading.Lock()
+_next_slot = [0.0]
+
+
+def _session() -> requests.Session:
+    s = getattr(_local, "s", None)
+    if s is None:
+        s = _local.s = requests.Session()
+        s.headers.update({"User-Agent": UA, "Accept-Language": "en-CA,en;q=0.9"})
+    return s
+
+
+def _wait_turn() -> None:
+    """Global rate limit shared by all threads."""
+    with _lock:
+        now = time.monotonic()
+        slot = max(now, _next_slot[0])
+        _next_slot[0] = slot + MIN_INTERVAL
+    if slot > now:
+        time.sleep(slot - now)
 
 
 class _ModelParser(HTMLParser):
@@ -50,12 +70,9 @@ def extract_model(page_html: str, key: str) -> dict | None:
 
 def _get(url: str) -> str:
     for attempt in range(3):
-        wait = MIN_INTERVAL - (time.monotonic() - _last[0])
-        if wait > 0:
-            time.sleep(wait)
-        _last[0] = time.monotonic()
+        _wait_turn()
         try:
-            r = _session.get(url, timeout=60)
+            r = _session().get(url, timeout=60)
             if r.status_code == 200:
                 return r.text
             err = f"HTTP {r.status_code}"

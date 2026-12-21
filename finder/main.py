@@ -11,6 +11,7 @@ import argparse
 import json
 import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, fields
 from datetime import datetime, timezone
 from pathlib import Path
@@ -71,12 +72,14 @@ def collect_all(cfg: Config, state: dict, today: str, log=print,
     raw, names = fetch_mod.fetch_search_full(cfg.province)
     todo = [r for r in raw if not cache_mod.is_fresh(cache.get(r["vin"]), today)]
     log(f"{len(raw)} certified listings in {cfg.province}; "
-        f"{len(todo)} new or stale detail pages to read (~1/sec)")
-    todo_vins = {r["vin"] for r in todo}
+        f"{len(todo)} new or stale detail pages to read ({fetch_mod.WORKERS} at a time)")
+    with ThreadPoolExecutor(max_workers=fetch_mod.WORKERS) as pool:
+        details = dict(zip((r["vin"] for r in todo),
+                           pool.map(fetch_mod.fetch_detail, [r["vin"] for r in todo])))
     cars: list[Car] = []
-    for i, r in enumerate(raw, 1):
-        if r["vin"] in todo_vins:
-            detail = fetch_mod.fetch_detail(r["vin"])
+    for r in raw:
+        if r["vin"] in details:
+            detail = details[r["vin"]]
             car = fetch_mod.to_car(r, detail, names)
             if car is not None and car.detail_ok:
                 cache[r["vin"]] = cache_mod.to_entry(car, today)
@@ -91,8 +94,6 @@ def collect_all(cfg: Config, state: dict, today: str, log=print,
         apply_safety(car)
         car.badges = text_badges(car.dealer_text)
         cars.append(car)
-        if len(todo) > 50 and i % 100 == 0:
-            log(f"  {i}/{len(raw)}")
     live = {r["vin"] for r in raw}
     for vin in [v for v in cache if v not in live]:
         del cache[vin]
