@@ -34,11 +34,34 @@ price/km/year formula. Each card says why, for example "≈ $1,400 below similar
 
 ## Change your search
 
-Edit [`config.yaml`](config.yaml) on GitHub (pencil icon) and commit. The page
-rebuilds within a couple of minutes. You can set models, years, price, max km,
-home location and distance, and the safety requirements.
+On the page, open **Search settings**. You can add or remove models (any
+Toyota series in the inventory, with counts), years, price, max km, max
+distance, how much distance matters, powertrain, drive, the blind spot and
+Road Sign Assist requirements, off-lease / 1 owner / real photos only, hide
+ex-rentals, and sort. Results update instantly. Your settings are remembered
+in your browser, and the page link carries them, so you can share a search.
 
-To run it any time: **Actions** tab, then **Daily Toyota check**, then **Run workflow**.
+- **Save as default** writes your settings to [`config.yaml`](config.yaml),
+  which the daily run uses, and starts a fresh run.
+- **Refresh from Toyota** fetches new data now. It takes about 8 minutes.
+- **Reset to default** goes back to what's in `config.yaml`.
+
+Save and Refresh need a GitHub key, set up once per browser with **Connect
+GitHub**:
+1. Open https://github.com/settings/personal-access-tokens/new.
+2. **Repository access**: Only select repositories, then this repository.
+3. **Repository permissions**: Contents to Read and write, Actions to Read and write.
+4. Generate it and paste it into the page.
+
+The key is stored only in that browser's local storage and sent only to
+GitHub. Visitors without a key can filter but can't save or refresh.
+
+You can also edit `config.yaml` on GitHub by hand (pencil icon). Committing it
+starts a run.
+
+Far cars aren't hidden by default: each 10 km away counts like
+`distance_cost_per_10km` dollars (default $200) in the ranking. Set
+`max_distance_km` for a hard limit.
 
 ## Morning email (optional)
 
@@ -69,8 +92,8 @@ Then open `site/index.html`.
 
 ## Notes
 
-- Reads only certified.toyota.ca, one request per second. It never contacts
-  dealers or fills in forms.
+- Reads only certified.toyota.ca, one request per second (about 400 pages,
+  ~7 minutes per run). It never contacts dealers or fills in forms.
 - If Toyota's site can't be read, the page keeps the last results with a red
   "update failed" banner, and GitHub emails you that the run failed.
 - Prices exclude tax and fees. Listings can take up to 24 hours to disappear

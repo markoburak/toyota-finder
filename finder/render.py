@@ -3,7 +3,10 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import json
+
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup
 
 from .models import Car
 
@@ -40,8 +43,10 @@ class Meta:
     last_good: str = ""
 
 
-def render_page(sections: list[Section], meta: Meta) -> str:
-    return _env.get_template("page.html.j2").render(sections=sections, meta=meta)
+def render_page(data: dict) -> str:
+    """The filter app; `data` (from main.page_data) is embedded as JSON."""
+    blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return _env.get_template("page.html.j2").render(data_json=Markup(blob), data=data)
 
 
 def render_email(sections: list[Section], meta: Meta, page_url: str) -> tuple[str, str]:

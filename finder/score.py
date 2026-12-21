@@ -32,8 +32,9 @@ def trim_tier(description: str) -> int:
 
 
 def _row(c: Car) -> list[float]:
-    return [1.0, float(c.year), c.km / 10000, float(c.hybrid),
-            float(c.drivetrain == "AWD"), float(trim_tier(c.description))]
+    age = 2030 - c.year   # centred-ish so the square term stays well-conditioned
+    return [1.0, float(age), float(age * age) / 10, c.km / 10000, float(c.hybrid),
+            float(c.drivetrain in ("AWD", "4WD")), float(trim_tier(c.description))]
 
 
 def _solve(a: list[list[float]], b: list[float]) -> list[float]:
@@ -68,29 +69,54 @@ def _money(v: float) -> str:
     return f"${abs(round(v / 100) * 100):,.0f}"
 
 
-def score_model(cars: list[Car], train: list[Car], year_min: int,
-                dist_cost_per_10km: float = DIST_COST_PER_10KM) -> None:
-    """Set score and deal_text on each car in `cars` (higher score = better).
+def set_deals(cars: list[Car], train: list[Car]) -> None:
+    """car.deal = fair price − price, fitted on `train`; None when too little data."""
+    fair = fit_fair_price(train)
+    for c in cars:
+        c.deal = (fair(c) - c.price) if fair else None
+
+
+def set_all_deals(all_cars: list[Car]) -> None:
+    """Fit one fair-price model per family (RAV4 = RAV4 + Hybrid + Plug-in)."""
+    fams: dict[str, list[Car]] = {}
+    for c in all_cars:
+        fams.setdefault(c.family or c.series, []).append(c)
+    for group in fams.values():
+        set_deals(group, group)
+
+
+def deal_text(deal: float | None) -> str:
+    if deal is None:
+        return "Ranked on price, km and year (few listings to compare)"
+    if deal >= 300:
+        return f"≈ {_money(deal)} below similar cars"
+    if deal <= -300:
+        return f"≈ {_money(deal)} above similar cars"
+    return "Priced about like similar cars"
+
+
+def score_cars(cars: list[Car], year_min: int,
+               dist_cost_per_10km: float = DIST_COST_PER_10KM) -> None:
+    """Set score and deal_text from car.deal (higher score = better).
 
     Score units are thousands of dollars, so distance costs dist_cost/1000 per 10 km.
+    The page's JavaScript mirrors this formula; keep the two in step.
     """
     if not cars:
         return
     med_km = statistics.median(c.km for c in cars) / 10000
     med_year = statistics.median(c.year for c in cars)
-    fair = fit_fair_price(train)
     for c in cars:
         dist_pen = dist_cost_per_10km / 1000 * ((c.distance_km or 0) / 10)
-        if fair:
-            deal = fair(c) - c.price
-            c.score = deal / 1000 - W_KM * (c.km / 10000 - med_km) + W_YEAR * (c.year - med_year) - dist_pen
-            if deal >= 300:
-                c.deal_text = f"≈ {_money(deal)} below similar cars"
-            elif deal <= -300:
-                c.deal_text = f"≈ {_money(deal)} above similar cars"
-            else:
-                c.deal_text = "Priced about like similar cars"
+        if c.deal is not None:
+            c.score = c.deal / 1000 - W_KM * (c.km / 10000 - med_km) + W_YEAR * (c.year - med_year) - dist_pen
         else:
             value = c.price + FALLBACK_PER_KM * c.km - FALLBACK_PER_YEAR * (c.year - year_min)
             c.score = -value / 1000 - dist_pen
-            c.deal_text = "Ranked on price, km and year (few listings to compare)"
+        c.deal_text = deal_text(c.deal)
+
+
+def score_model(cars: list[Car], train: list[Car], year_min: int,
+                dist_cost_per_10km: float = DIST_COST_PER_10KM) -> None:
+    set_deals(cars, train)
+    score_cars(cars, year_min, dist_cost_per_10km)

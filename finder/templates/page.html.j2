@@ -14,6 +14,7 @@
     --ink: #1a1d21;
     --muted: #5b636c;
     --rule: #c3c9cf;
+    --soft: #eef0f2;
     --good: #1e7b4f;
     --hot: #c8102e;
     --warn: #9a5b00;
@@ -22,35 +23,74 @@
   body { margin: 0; background: var(--page); color: var(--ink);
          font: 16px/1.5 Barlow, system-ui, sans-serif; }
   a { color: inherit; }
-  a:focus-visible, summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  a:focus-visible, summary:focus-visible, button:focus-visible, select:focus-visible,
+  input:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
   .wrap { max-width: 1240px; margin: 0 auto; padding: 28px 20px 64px; }
 
-  header { margin-bottom: 36px; }
+  header { margin-bottom: 20px; }
   .updated { color: var(--muted); margin: 0; }
   h1 { font: 700 clamp(2.6rem, 7vw, 4.6rem)/0.95 "Barlow Condensed", sans-serif;
-       margin: 6px 0 14px; letter-spacing: -0.01em; }
-  .search { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
-  .search li { background: var(--sticker); border: 1px solid var(--rule); border-radius: 4px;
-               padding: 3px 10px; font-size: 0.92rem; }
+       margin: 6px 0 4px; letter-spacing: -0.01em; }
+  .sub { margin: 0; color: var(--muted); }
   .failed { background: var(--hot); color: #fff; padding: 12px 16px; border-radius: 4px;
-            margin: 0 0 24px; font-weight: 600; }
+            margin: 14px 0 0; font-weight: 600; }
 
-  section { margin-top: 44px; }
+  /* ── filter panel ───────────────────────────────────── */
+  .panel { background: var(--sticker); border: 1px solid var(--rule); border-radius: 6px; margin: 18px 0 8px; }
+  .panel > summary { cursor: pointer; padding: 14px 18px; font: 600 1.35rem "Barlow Condensed", sans-serif; }
+  .panel-body { padding: 4px 18px 18px; display: grid; gap: 16px; }
+  .models { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; background: var(--ink); color: #fff;
+          border: 0; border-radius: 4px; padding: 5px 6px 5px 11px; font: 500 0.95rem Barlow, sans-serif; }
+  .chip button { background: transparent; color: #fff; border: 0; cursor: pointer; font-size: 1.05rem;
+                 line-height: 1; padding: 2px 6px; border-radius: 3px; }
+  .chip button:hover { background: rgba(255,255,255,.18); }
+  .fields { display: grid; gap: 12px 16px; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+  .field { display: grid; gap: 3px; font-size: 0.9rem; color: var(--muted); }
+  .pair { display: grid; grid-template-columns: 1fr auto 1fr; gap: 6px; align-items: center; color: var(--muted); }
+  select { font: 500 0.98rem Barlow, sans-serif; color: var(--ink); background: var(--soft);
+           border: 1px solid var(--rule); border-radius: 4px; padding: 6px 8px; width: 100%; }
+  .checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+  .checks label { display: inline-flex; gap: 7px; align-items: center; cursor: pointer; }
+  .checks input { width: 18px; height: 18px; accent-color: var(--ink); }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+             border-top: 1px solid var(--rule); padding-top: 14px; }
+  .btn { font: 600 0.98rem Barlow, sans-serif; border-radius: 4px; padding: 8px 14px; cursor: pointer;
+         border: 1px solid var(--ink); background: var(--sticker); color: var(--ink); }
+  .btn.primary { background: var(--ink); color: #fff; }
+  .btn:disabled { opacity: .45; cursor: not-allowed; }
+  .status { flex-basis: 100%; margin: 0; font-size: 0.95rem; min-height: 1.4em; }
+  .status.err { color: var(--hot); font-weight: 600; }
+  .linkbtn { background: none; border: 0; padding: 0; font: inherit; color: var(--muted);
+             text-decoration: underline; cursor: pointer; }
+
+  dialog { border: 0; border-radius: 8px; max-width: 560px; width: calc(100% - 32px); padding: 22px 24px; }
+  dialog::backdrop { background: rgba(26,29,33,.55); }
+  dialog h2 { font-size: 2rem; margin: 0 0 8px; }
+  dialog ol { padding-left: 20px; margin: 8px 0 14px; }
+  dialog li { margin-bottom: 4px; }
+  dialog input[type=password] { width: 100%; font: 500 1rem Barlow, sans-serif; padding: 9px 10px;
+                                border: 1px solid var(--rule); border-radius: 4px; }
+  dialog .row-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px; }
+  .fine { color: var(--muted); font-size: 0.9rem; margin: 10px 0 0; }
+
+  /* ── results ────────────────────────────────────────── */
+  section { margin-top: 40px; }
   .model-head { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;
                 border-bottom: 3px solid var(--ink); padding-bottom: 6px; margin-bottom: 18px; }
   h2 { font: 700 clamp(2.4rem, 6vw, 3.8rem)/1 "Barlow Condensed", sans-serif; margin: 0; }
   .model-head p { margin: 0; color: var(--muted); }
-  .empty { background: var(--sticker); padding: 18px; border-radius: 4px; }
+  .empty { background: var(--sticker); padding: 18px; border-radius: 4px; margin-top: 24px; }
 
   .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
   .card { background: var(--sticker); border-radius: 6px; overflow: hidden; display: flex;
           flex-direction: column; border: 1px solid var(--rule); position: relative; cursor: pointer; }
   .card:hover { border-color: var(--ink); }
+  .card.best { border: 2px solid var(--ink); }
   /* The listing link stretches over the whole card / row; Carfax sits above it. */
   .stretch::after { content: ""; position: absolute; inset: 0; z-index: 1; }
   .above { position: relative; z-index: 2; }
-  .card.best { border: 2px solid var(--ink); }
-  .photo { position: relative; aspect-ratio: 4 / 3; background: #eef0f2; }
+  .photo { position: relative; aspect-ratio: 4 / 3; background: var(--soft); }
   .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .photo.stock img { object-fit: contain; padding: 8px; }
   .tag { position: absolute; left: 8px; bottom: 8px; background: rgba(26,29,33,.78); color: #fff;
@@ -74,104 +114,490 @@
   .dealer { margin: auto 0 0; padding-top: 8px; border-top: 1px solid var(--rule); font-size: 0.92rem; }
   .links { display: flex; gap: 14px; margin-top: 4px; font-weight: 600; font-size: 0.95rem; }
 
-  details { margin-top: 16px; background: var(--sticker); border-radius: 6px; border: 1px solid var(--rule); }
-  summary { cursor: pointer; padding: 14px 16px; font: 600 1.25rem "Barlow Condensed", sans-serif; }
+  details.more { margin-top: 16px; background: var(--sticker); border-radius: 6px; border: 1px solid var(--rule); }
+  details.more > summary { cursor: pointer; padding: 14px 16px; font: 600 1.25rem "Barlow Condensed", sans-serif; }
   .rows { list-style: none; margin: 0; padding: 0; }
   .row { display: grid; grid-template-columns: 96px 1fr auto; gap: 14px; align-items: center;
          padding: 10px 16px; border-top: 1px solid var(--rule); position: relative; cursor: pointer; }
   .row:hover { background: #f3f5f7; }
-  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 3px; background: #eef0f2; }
-  .row .stockimg { object-fit: contain; }
+  .row img { width: 96px; height: 72px; object-fit: cover; border-radius: 3px; background: var(--soft); }
+  .row img.stockimg { object-fit: contain; }
   .row .price { font-size: 1.6rem; text-align: right; }
   .row .meta p { margin: 0; }
+  .beyond { margin: 0; padding: 10px 16px 14px; color: var(--muted); border-top: 1px solid var(--rule); }
   @media (max-width: 560px) {
     .row { grid-template-columns: 72px 1fr; }
     .row img { width: 72px; height: 54px; }
     .row .price { grid-column: 2; text-align: left; }
   }
   footer { margin-top: 56px; color: var(--muted); font-size: 0.9rem; max-width: 70ch; }
+  @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <p class="updated">Updated {{ meta.updated }}</p>
-    <h1>{% if meta.total %}{{ meta.total }} {{ "car" if meta.total == 1 else "cars" }} match your search{% else %}No cars match today{% endif %}</h1>
-    {% if meta.error %}<p class="failed">Today's update failed: {{ meta.error }}. These are the results from {{ meta.last_good or "the last good run" }}.</p>{% endif %}
-    <ul class="search">
-      <li>{{ meta.years }}</li>
-      <li>{{ meta.price }}</li>
-      {% if meta.km %}<li>{{ meta.km }}</li>{% endif %}
-      <li>{{ meta.where }}</li>
-      {% if meta.safety %}<li>{{ meta.safety }}</li>{% endif %}
-      {% if meta.new_count %}<li><strong>{{ meta.new_count }} new</strong></li>{% endif %}
-      {% if meta.drop_count %}<li><strong>{{ meta.drop_count }} price {{ "drop" if meta.drop_count == 1 else "drops" }}</strong></li>{% endif %}
-    </ul>
+    <p class="updated">Toyota certified, {{ data.province }}. Data from {{ data.updated }}</p>
+    <h1 id="headline">Loading…</h1>
+    <p class="sub" id="subline"></p>
+    {% if data.error %}<p class="failed">Today's update failed: {{ data.error }}. Showing the cars from {{ data.lastGood or "the last good run" }}.</p>{% endif %}
   </header>
 
-  {% macro badges(c) -%}
-    <ul class="badges">
-      {% if c.is_new %}<li class="b b-new">New</li>{% endif %}
-      {% for b in c.badges %}<li class="b {{ 'b-good' if b in ('Off-lease', '1 owner') else 'b-plain' }}">{{ b }}</li>{% endfor %}
-      {% for b in c.warn_badges %}<li class="b b-warn">{{ b }}</li>{% endfor %}
-    </ul>
-  {%- endmacro %}
+  <details class="panel" id="panel" open>
+    <summary>Search settings</summary>
+    <form class="panel-body" id="filters" onsubmit="return false">
+      <div>
+        <div class="field">Models</div>
+        <div class="models" id="models"></div>
+      </div>
+      <div class="fields">
+        <label class="field">Years
+          <span class="pair"><select id="yearMin" aria-label="From year"></select>to<select id="yearMax" aria-label="To year"></select></span>
+        </label>
+        <label class="field">Price
+          <span class="pair"><select id="priceMin" aria-label="Lowest price"></select>to<select id="priceMax" aria-label="Highest price"></select></span>
+        </label>
+        <label class="field">Max km<select id="maxKm"></select></label>
+        <label class="field">Max distance<select id="maxDistance"></select></label>
+        <label class="field">How much distance matters<select id="distanceCost"></select></label>
+        <label class="field">Powertrain<select id="powertrain"></select></label>
+        <label class="field">Drive<select id="drive"></select></label>
+        <label class="field">Sort<select id="sort"></select></label>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" id="requireBsm"> Blind spot monitor required</label>
+        <label><input type="checkbox" id="requireRsa"> Road Sign Assist required</label>
+        <label><input type="checkbox" id="onlyOffLease"> Off-lease only</label>
+        <label><input type="checkbox" id="onlyOneOwner"> 1 owner only</label>
+        <label><input type="checkbox" id="onlyRealPhotos"> Real photos only</label>
+        <label><input type="checkbox" id="hideExRental"> Hide ex-rentals</label>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn" id="reset">Reset to default</button>
+        <button type="button" class="btn primary" id="save">Save as default</button>
+        <button type="button" class="btn" id="refresh">Refresh from Toyota</button>
+        <button type="button" class="linkbtn" id="connect">Connect GitHub</button>
+        <p class="status" id="status" role="status"></p>
+      </div>
+    </form>
+  </details>
 
-  {% for s in sections %}
-  <section aria-labelledby="m{{ loop.index }}">
-    <div class="model-head">
-      <h2 id="m{{ loop.index }}">{{ s.name }}</h2>
-      <p>{% if s.total %}{{ s.total }} {{ "match" if s.total == 1 else "matches" }}{% if s.total > s.top|length %}, best {{ s.top|length }} shown first{% endif %}{% endif %}</p>
-    </div>
-    {% if not s.top %}
-      <p class="empty">No {{ s.name }} matches today. Widen the price, year or distance in config.yaml to see more.</p>
-    {% else %}
-    <div class="grid">
-      {% for c in s.top %}
-      <article class="card{% if loop.first %} best{% endif %}">
-        <div class="photo{% if not c.photo_is_real %} stock{% endif %}">
-          <img src="{{ c.photo }}" alt="{{ c.title }}, {{ c.color }}" loading="lazy">
-          <span class="rank">#{{ loop.index }}</span>
-          <span class="tag">{% if c.photo_is_real %}{{ c.photo_count }} real photo{{ "s" if c.photo_count != 1 }}{% else %}Stock photo{% endif %}</span>
-        </div>
-        <div class="body">
-          <p class="price">{{ money(c.price) }}{% if c.price_drop %}<span class="drop">↓ {{ money(c.price_drop) }}</span>{% endif %}</p>
-          <p class="name">{{ c.title }}</p>
-          <p class="facts"><strong>{{ kms(c.km) }}</strong>, {{ "hybrid" if c.hybrid else "gas" }}{% if c.drivetrain %}, {{ c.drivetrain }}{% endif %}{% if c.color %}, {{ c.color }}{% endif %}</p>
-          <p class="deal{% if 'below' in c.deal_text %} good{% endif %}">{{ c.deal_text }}</p>
-          {{ badges(c) }}
-          <p class="dealer">{{ c.dealer }}, {{ c.city }}{% if c.distance_km is not none %} ({{ c.distance_km|round|int }} km away){% endif %}</p>
-          <div class="links"><a class="stretch" href="{{ c.url }}" target="_blank" rel="noopener">View listing</a>{% if c.carfax %}<a class="above" href="{{ c.carfax }}" target="_blank" rel="noopener">Carfax</a>{% endif %}</div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    {% if s.more %}
-    <details>
-      <summary>Show {{ s.more|length }} more {{ s.name }}</summary>
-      <ul class="rows">
-        {% for c in s.more %}
-        <li class="row">
-          <img src="{{ c.photo }}" alt="" loading="lazy"{% if not c.photo_is_real %} class="stockimg"{% endif %}>
-          <div class="meta">
-            <p class="name"><a class="stretch" href="{{ c.url }}" target="_blank" rel="noopener">{{ c.title }}</a></p>
-            <p class="facts"><strong>{{ kms(c.km) }}</strong>, {{ c.dealer }}, {{ c.city }}{% if c.distance_km is not none %} ({{ c.distance_km|round|int }} km){% endif %}{% if c.carfax %}, <a class="above" href="{{ c.carfax }}" target="_blank" rel="noopener">Carfax</a>{% endif %}</p>
-            <p class="deal{% if 'below' in c.deal_text %} good{% endif %}">{{ c.deal_text }}</p>
-            {{ badges(c) }}
-          </div>
-          <p class="price">{{ money(c.price) }}{% if c.price_drop %}<span class="drop">↓ {{ money(c.price_drop) }}</span>{% endif %}</p>
-        </li>
-        {% endfor %}
-      </ul>
-    </details>
-    {% endif %}
-    {% endif %}
-  </section>
-  {% endfor %}
+  <main id="results"></main>
 
   <footer>
-    <p>Source: certified.toyota.ca, {{ meta.province }} inventory. Ranking compares each car's price with similar listings (year, km, trim, hybrid, AWD), then favours lower km, newer years and shorter drives. Badges like Off-lease and 1 owner appear only when the dealer's description says so. Prices exclude tax and fees; confirm details with the dealer.</p>
+    <p>Data comes from certified.toyota.ca, refreshed every morning. Filters change instantly. <strong>Save as default</strong> makes them the daily search, and <strong>Refresh from Toyota</strong> fetches new data now (takes about 8 minutes). Ranking compares each car's price with similar listings of the same model (year, km, trim, hybrid, AWD), then favours lower km, newer years and shorter drives. Off-lease, 1 owner and Ex-rental appear only when the dealer's description says so. Prices exclude tax and fees; confirm details with the dealer.</p>
   </footer>
 </div>
+
+<dialog id="keyDialog" aria-labelledby="keyTitle">
+  <h2 id="keyTitle">Connect GitHub</h2>
+  <p>Saving settings and refreshing need permission to change <strong id="repoName"></strong>. Create a key that can only touch this repository:</p>
+  <ol>
+    <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub's new fine-grained token page</a>.</li>
+    <li>Name it "Toyota finder". Set an expiration you're comfortable with.</li>
+    <li>Repository access: <strong>Only select repositories</strong>, then pick <strong id="repoShort"></strong>.</li>
+    <li>Repository permissions: <strong>Contents</strong> to Read and write, and <strong>Actions</strong> to Read and write.</li>
+    <li>Generate the token, copy it, and paste it here.</li>
+  </ol>
+  <label for="keyInput" class="field">Token</label>
+  <input type="password" id="keyInput" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+  <p class="fine">The key is kept only in this browser. It isn't sent anywhere except GitHub. Use "Disconnect" to remove it.</p>
+  <p class="status err" id="keyError"></p>
+  <div class="row-actions">
+    <button type="button" class="btn" id="keyCancel">Cancel</button>
+    <button type="button" class="btn primary" id="keySave">Connect</button>
+  </div>
+</dialog>
+
+<script type="application/json" id="data">{{ data_json }}</script>
+<script>
+(() => {
+  const DATA = JSON.parse(document.getElementById("data").textContent);
+  const D = DATA.defaults;
+  const NAMES = DATA.names || {};
+  const STORE = "toyota-finder-filters-v1";
+  const KEYSTORE = "toyota-finder-github-key";
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const money = (v) => "$" + Math.round(v).toLocaleString("en-US");
+  const kms = (v) => Math.round(v).toLocaleString("en-US") + " km";
+
+  // Repo this page belongs to: owner.github.io/repo
+  const REPO = (() => {
+    const owner = location.hostname.endsWith(".github.io") ? location.hostname.split(".")[0] : "";
+    const name = location.pathname.split("/").filter(Boolean)[0] || "";
+    return DATA.repo || (owner && name ? owner + "/" + name : "");
+  })();
+
+  // ── filter state ─────────────────────────────────────
+  const clone = (o) => JSON.parse(JSON.stringify(o));
+  function loadState() {
+    try {
+      const h = new URLSearchParams(location.hash.slice(1)).get("f");
+      if (h) return Object.assign(clone(D), JSON.parse(decodeURIComponent(h)));
+    } catch (e) {}
+    try {
+      const s = localStorage.getItem(STORE);
+      if (s) return Object.assign(clone(D), JSON.parse(s));
+    } catch (e) {}
+    return clone(D);
+  }
+  let F = loadState();
+  function persist() {
+    try { localStorage.setItem(STORE, JSON.stringify(F)); } catch (e) {}
+    history.replaceState(null, "", "#f=" + encodeURIComponent(JSON.stringify(F)));
+  }
+
+  // ── controls ─────────────────────────────────────────
+  const seriesCounts = {};
+  for (const c of DATA.cars) seriesCounts[c.series] = (seriesCounts[c.series] || 0) + 1;
+  const seriesName = (s) => NAMES[s] || (DATA.cars.find((c) => c.series === s) || {}).series_name || s;
+  const familyOf = (s) => seriesName(s).replace(/\s+(Plug-in\s+)?Hybrid$/i, "");
+
+  function options(sel, list, value) {
+    const vals = list.map((o) => String(o[0]));
+    if (!vals.includes(String(value))) list = list.concat([[value, String(value)]]);
+    sel.innerHTML = list.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("");
+    sel.value = String(value);
+  }
+  const years = DATA.cars.map((c) => c.year);
+  const yLo = Math.min(2005, ...years), yHi = Math.max(new Date().getFullYear() + 1, ...years);
+  const yearList = []; for (let y = yHi; y >= yLo; y--) yearList.push([y, String(y)]);
+  const priceList = [[0, "Any"]]; for (let p = 5000; p <= 100000; p += 2500) priceList.push([p, money(p)]);
+  const kmList = [[0, "Any"]]; for (let k = 25000; k <= 250000; k += 25000) kmList.push([k, kms(k)]);
+  const distList = [[0, "Anywhere in " + DATA.province], [25, "25 km"], [50, "50 km"], [75, "75 km"], [100, "100 km"],
+                    [150, "150 km"], [200, "200 km"], [300, "300 km"], [500, "500 km"]];
+  const costList = [[0, "Not at all"], [100, "A little ($100 per 10 km)"], [200, "Some ($200 per 10 km)"],
+                    [500, "A lot ($500 per 10 km)"], [1000, "Very much ($1,000 per 10 km)"]];
+  const ptList = [["any", "Any"], ["gas", "Gas"], ["hybrid", "Hybrid (incl. plug-in)"], ["phev", "Plug-in hybrid"], ["bev", "Electric"]];
+  const driveList = [["any", "Any"], ["AWD", "AWD"], ["FWD", "FWD"], ["4WD", "4WD"]];
+  const sortList = [["best", "Best match"], ["price", "Price, low to high"], ["km", "Km, low to high"],
+                    ["newest", "Newest first"], ["closest", "Closest first"]];
+  const CHECKS = ["requireBsm", "requireRsa", "onlyOffLease", "onlyOneOwner", "onlyRealPhotos", "hideExRental"];
+
+  function renderControls() {
+    options($("yearMin"), yearList.slice().reverse(), F.yearMin);
+    options($("yearMax"), yearList, F.yearMax);
+    options($("priceMin"), priceList, F.priceMin);
+    options($("priceMax"), priceList, F.priceMax);
+    options($("maxKm"), kmList, F.maxKm);
+    options($("maxDistance"), distList, F.maxDistance);
+    options($("distanceCost"), costList, F.distanceCost);
+    options($("powertrain"), ptList, F.powertrain);
+    options($("drive"), driveList, F.drive);
+    options($("sort"), sortList, F.sort);
+    for (const k of CHECKS) $(k).checked = !!F[k];
+    renderModels();
+  }
+
+  function renderModels() {
+    const chips = F.series.map((s) =>
+      `<span class="chip">${esc(seriesName(s))} (${seriesCounts[s] || 0})<button type="button" data-remove="${esc(s)}" aria-label="Remove ${esc(seriesName(s))}">×</button></span>`).join("");
+    const avail = Object.keys(Object.assign({}, NAMES, seriesCounts))
+      .filter((s) => !F.series.includes(s))
+      .sort((a, b) => familyOf(a).localeCompare(familyOf(b)) || seriesName(a).localeCompare(seriesName(b)));
+    const add = `<select id="addModel" aria-label="Add a model" style="width:auto"><option value="">+ Add model</option>` +
+      avail.map((s) => `<option value="${esc(s)}">${esc(seriesName(s))} (${seriesCounts[s] || 0})</option>`).join("") + `</select>`;
+    $("models").innerHTML = chips + add;
+  }
+
+  $("models").addEventListener("click", (e) => {
+    const s = e.target.getAttribute && e.target.getAttribute("data-remove");
+    if (!s) return;
+    F.series = F.series.filter((x) => x !== s);
+    renderModels(); update();
+  });
+  $("models").addEventListener("change", (e) => {
+    if (e.target.id !== "addModel" || !e.target.value) return;
+    F.series.push(e.target.value);
+    renderModels(); update();
+  });
+  const NUMS = ["yearMin", "yearMax", "priceMin", "priceMax", "maxKm", "maxDistance", "distanceCost"];
+  $("filters").addEventListener("change", (e) => {
+    const id = e.target.id;
+    if (id === "addModel") return;
+    if (NUMS.includes(id)) F[id] = Number(e.target.value);
+    else if (CHECKS.includes(id)) F[id] = e.target.checked;
+    else if (id in F) F[id] = e.target.value;
+    update();
+  });
+
+  // ── filtering and ranking (mirrors finder/score.py) ──
+  const W_KM = 0.5, W_YEAR = 0.5, FB_PER_KM = 0.08, FB_PER_YEAR = 1500;
+  function median(a) { const s = a.slice().sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; }
+  function keep(c) {
+    if (!F.series.includes(c.series)) return false;
+    if (c.year < F.yearMin || c.year > F.yearMax) return false;
+    if (F.priceMin && c.price < F.priceMin) return false;
+    if (F.priceMax && c.price > F.priceMax) return false;
+    if (F.maxKm && c.km > F.maxKm) return false;
+    if (F.maxDistance && (c.distance_km == null || c.distance_km > F.maxDistance)) return false;
+    if (F.powertrain === "gas" && c.powertrain !== "gas") return false;
+    if (F.powertrain === "hybrid" && !["hev", "phev"].includes(c.powertrain)) return false;
+    if ((F.powertrain === "phev" || F.powertrain === "bev") && c.powertrain !== F.powertrain) return false;
+    if (F.drive !== "any" && (c.drivetrain || "").toUpperCase() !== F.drive) return false;
+    if (F.requireBsm && !c.bsm_ok) return false;
+    if (F.requireRsa && !c.rsa_ok) return false;
+    if (F.onlyOffLease && !c.badges.includes("Off-lease")) return false;
+    if (F.onlyOneOwner && !c.badges.includes("1 owner")) return false;
+    if (F.onlyRealPhotos && !c.photo_is_real) return false;
+    if (F.hideExRental && c.badges.includes("Ex-rental")) return false;
+    return true;
+  }
+  function dealText(d) {
+    if (d == null) return "Ranked on price, km and year (few listings to compare)";
+    if (d >= 300) return "≈ " + money(Math.round(d / 100) * 100) + " below similar cars";
+    if (d <= -300) return "≈ " + money(Math.round(-d / 100) * 100) + " above similar cars";
+    return "Priced about like similar cars";
+  }
+  function score(cars) {
+    if (!cars.length) return;
+    const mk = median(cars.map((c) => c.km)) / 10000, my = median(cars.map((c) => c.year));
+    for (const c of cars) {
+      const dist = (F.distanceCost / 1000) * ((c.distance_km || 0) / 10);
+      if (c.deal != null) c._score = c.deal / 1000 - W_KM * (c.km / 10000 - mk) + W_YEAR * (c.year - my) - dist;
+      else c._score = -(c.price + FB_PER_KM * c.km - FB_PER_YEAR * (c.year - F.yearMin)) / 1000 - dist;
+    }
+  }
+  const SORTS = {
+    best: (a, b) => b._score - a._score,
+    price: (a, b) => a.price - b.price,
+    km: (a, b) => a.km - b.km,
+    newest: (a, b) => b.year - a.year || a.km - b.km,
+    closest: (a, b) => (a.distance_km ?? 1e9) - (b.distance_km ?? 1e9),
+  };
+
+  // ── rendering ────────────────────────────────────────
+  function badges(c) {
+    const out = [];
+    if (c.is_new) out.push(`<li class="b b-new">New</li>`);
+    for (const b of c.badges) out.push(`<li class="b ${b === "Off-lease" || b === "1 owner" ? "b-good" : "b-plain"}">${esc(b)}</li>`);
+    if (c.safety_warn && (F.requireBsm || F.requireRsa)) out.push(`<li class="b b-warn">${esc(c.safety_warn)}</li>`);
+    if (!F.requireRsa && !c.rsa_ok) out.push(`<li class="b b-plain">No Road Sign Assist</li>`);
+    if (!F.requireBsm && !c.bsm_ok) out.push(`<li class="b b-plain">No blind spot monitor</li>`);
+    return out.length ? `<ul class="badges">${out.join("")}</ul>` : "";
+  }
+  const title = (c) => `${c.year} ${c.description}`.trim();
+  const dist = (c, long) => c.distance_km == null ? "" : ` (${Math.round(c.distance_km)} km${long ? " away" : ""})`;
+  const drop = (c) => c.price_drop ? `<span class="drop">↓ ${money(c.price_drop)}</span>` : "";
+  const pt = (c) => ({ gas: "gas", hev: "hybrid", phev: "plug-in hybrid", bev: "electric" }[c.powertrain] || "");
+  const dealCls = (c) => c.deal != null && c.deal >= 300 ? " good" : "";
+
+  function card(c, i) {
+    return `<article class="card${i === 0 ? " best" : ""}">
+      <div class="photo${c.photo_is_real ? "" : " stock"}">
+        <img src="${esc(c.photo)}" alt="${esc(title(c) + ", " + c.color)}" loading="lazy">
+        <span class="rank">#${i + 1}</span>
+        <span class="tag">${c.photo_is_real ? c.photo_count + " real photo" + (c.photo_count === 1 ? "" : "s") : "Stock photo"}</span>
+      </div>
+      <div class="body">
+        <p class="price">${money(c.price)}${drop(c)}</p>
+        <p class="name">${esc(title(c))}</p>
+        <p class="facts"><strong>${kms(c.km)}</strong>, ${pt(c)}${c.drivetrain ? ", " + esc(c.drivetrain) : ""}${c.color ? ", " + esc(c.color) : ""}</p>
+        <p class="deal${dealCls(c)}">${esc(dealText(c.deal))}</p>
+        ${badges(c)}
+        <p class="dealer">${esc(c.dealer)}, ${esc(c.city)}${dist(c, true)}</p>
+        <div class="links"><a class="stretch" href="${esc(c.url)}" target="_blank" rel="noopener">View listing</a>${c.carfax ? `<a class="above" href="${esc(c.carfax)}" target="_blank" rel="noopener">Carfax</a>` : ""}</div>
+      </div>
+    </article>`;
+  }
+  function row(c) {
+    return `<li class="row">
+      <img src="${esc(c.photo)}" alt="" loading="lazy"${c.photo_is_real ? "" : ` class="stockimg"`}>
+      <div class="meta">
+        <p class="name"><a class="stretch" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(title(c))}</a></p>
+        <p class="facts"><strong>${kms(c.km)}</strong>, ${esc(c.dealer)}, ${esc(c.city)}${dist(c)}${c.carfax ? `, <a class="above" href="${esc(c.carfax)}" target="_blank" rel="noopener">Carfax</a>` : ""}</p>
+        <p class="deal${dealCls(c)}">${esc(dealText(c.deal))}</p>
+        ${badges(c)}
+      </div>
+      <p class="price">${money(c.price)}${drop(c)}</p>
+    </li>`;
+  }
+
+  function update() {
+    persist();
+    const groups = new Map();
+    for (const s of F.series) if (!groups.has(familyOf(s))) groups.set(familyOf(s), []);
+    let total = 0, fresh = 0, drops = 0;
+    for (const c of DATA.cars) {
+      if (!keep(c)) continue;
+      groups.get(familyOf(c.series)).push(c);
+      total++; if (c.is_new) fresh++; if (c.price_drop) drops++;
+    }
+    $("headline").textContent = total ? `${total} ${total === 1 ? "car matches" : "cars match"} your search` : "No cars match your search";
+    const bits = [];
+    if (fresh) bits.push(`${fresh} new since the last run`);
+    if (drops) bits.push(`${drops} price ${drops === 1 ? "drop" : "drops"}`);
+    bits.push(`distances from ${DATA.home}`);
+    $("subline").textContent = bits.join(", ");
+
+    if (!F.series.length) { $("results").innerHTML = `<p class="empty">Add a model above to see cars.</p>`; return; }
+    let html = "";
+    let idx = 0;
+    for (const [fam, cars] of groups) {
+      idx++;
+      score(cars);
+      cars.sort(SORTS[F.sort] || SORTS.best);
+      const top = cars.slice(0, D.topN), more = cars.slice(D.topN, D.topN + D.moreN);
+      const beyond = cars.length - top.length - more.length;
+      html += `<section aria-labelledby="m${idx}"><div class="model-head"><h2 id="m${idx}">${esc(fam)}</h2>
+        <p>${cars.length ? `${cars.length} ${cars.length === 1 ? "match" : "matches"}${cars.length > top.length ? `, best ${top.length} shown first` : ""}` : ""}</p></div>`;
+      if (!cars.length) {
+        html += `<p class="empty">No ${esc(fam)} matches these settings. Try a wider price, year or distance, or switch off Road Sign Assist.</p></section>`;
+        continue;
+      }
+      html += `<div class="grid">${top.map(card).join("")}</div>`;
+      if (more.length) {
+        html += `<details class="more"><summary>Show ${more.length} more ${esc(fam)}</summary><ul class="rows">${more.map(row).join("")}</ul>` +
+          (beyond > 0 ? `<p class="beyond">${beyond} more not shown. Narrow the filters to see them.</p>` : "") + `</details>`;
+      }
+      html += `</section>`;
+    }
+    $("results").innerHTML = html;
+  }
+
+  // ── GitHub: save as default, refresh ─────────────────
+  const getKey = () => { try { return localStorage.getItem(KEYSTORE) || ""; } catch (e) { return ""; } };
+  function setStatus(msg, err) { $("status").innerHTML = msg; $("status").className = "status" + (err ? " err" : ""); }
+  function syncConnect() {
+    const has = !!getKey();
+    $("connect").textContent = has ? "Disconnect GitHub" : "Connect GitHub";
+    $("save").disabled = $("refresh").disabled = !REPO;
+  }
+  async function gh(path, opts = {}) {
+    const r = await fetch("https://api.github.com" + path, Object.assign({}, opts, {
+      headers: Object.assign({ "Accept": "application/vnd.github+json", "Authorization": "Bearer " + getKey(),
+                               "X-GitHub-Api-Version": "2022-11-28" }, opts.headers || {}) }));
+    if (!r.ok) {
+      let msg = r.status + "";
+      try { msg = (await r.json()).message || msg; } catch (e) {}
+      if (r.status === 401) msg = "GitHub rejected the key (expired or revoked). Connect again with a new one.";
+      if (r.status === 403 || r.status === 404) msg = "The key can't change " + REPO + ". Check it has Contents and Actions set to Read and write for this repository.";
+      throw new Error(msg);
+    }
+    return r.status === 204 ? null : r.json();
+  }
+  const actionsLink = () => `<a href="https://github.com/${esc(REPO)}/actions" target="_blank" rel="noopener">progress on GitHub</a>`;
+
+  function q(s) { return JSON.stringify(String(s)); }
+  function yamlConfig() {
+    const fams = new Map();
+    for (const s of F.series) { const f = familyOf(s); if (!fams.has(f)) fams.set(f, []); fams.get(f).push(s); }
+    const models = [...fams].map(([f, ss]) => `  - name: ${q(f)}\n    series: [${ss.join(", ")}]`).join("\n");
+    return `# Toyota Certified Finder: your search settings.
+# Saved from the page on ${new Date().toISOString().slice(0, 10)}. You can also edit this file by hand.
+# Series codes: RAV = RAV4, RAH = RAV4 Hybrid, RAP = RAV4 Plug-in, CAM = Camry, CAH = Camry Hybrid, ...
+
+province: ${q(DATA.province)}
+
+home:
+  label: ${q(DATA.home)}
+  lat: ${DATA.homeLat}
+  lon: ${DATA.homeLon}
+
+max_distance_km: ${F.maxDistance}           # 0 = whole province
+distance_cost_per_10km: ${F.distanceCost}     # farther cars rank as if they cost this much more per 10 km
+
+price:
+  min: ${F.priceMin}
+  max: ${F.priceMax}                 # 0 = no limit
+
+years:
+  min: ${F.yearMin}
+  max: ${F.yearMax}
+
+max_km: ${F.maxKm}                    # 0 = no limit
+
+models:
+${models || "  []"}
+
+safety:
+  require_blind_spot: ${!!F.requireBsm}
+  require_road_sign_assist: ${!!F.requireRsa}
+
+filters:
+  powertrain: ${F.powertrain}           # any | gas | hybrid | phev | bev
+  drive: ${F.drive}                # any | AWD | FWD | 4WD
+  only_off_lease: ${!!F.onlyOffLease}
+  only_one_owner: ${!!F.onlyOneOwner}
+  only_real_photos: ${!!F.onlyRealPhotos}
+  hide_ex_rental: ${!!F.hideExRental}
+
+sort: ${F.sort}                  # best | price | km | newest | closest
+top_n: ${D.topN}
+more_n: ${D.moreN}
+
+email:
+  enabled: ${!!DATA.emailEnabled}
+`;
+  }
+  function b64(s) { return btoa(unescape(encodeURIComponent(s))); }
+
+  async function needKey() {
+    if (getKey()) return true;
+    openKeyDialog();
+    return false;
+  }
+  $("save").addEventListener("click", async () => {
+    if (!F.series.length) return setStatus("Add at least one model before saving.", true);
+    if (!(await needKey())) return;
+    $("save").disabled = true;
+    setStatus("Saving…");
+    try {
+      const cur = await gh(`/repos/${REPO}/contents/config.yaml`);
+      await gh(`/repos/${REPO}/contents/config.yaml`, { method: "PUT", body: JSON.stringify({
+        message: "Update search settings from the page", content: b64(yamlConfig()), sha: cur.sha }) });
+      setStatus(`Saved as default. A new run started; this page will have fresh results in about 8 minutes (${actionsLink()}).`);
+    } catch (e) { setStatus("Couldn't save: " + esc(e.message), true); }
+    $("save").disabled = false;
+  });
+  $("refresh").addEventListener("click", async () => {
+    if (!(await needKey())) return;
+    $("refresh").disabled = true;
+    setStatus("Starting…");
+    try {
+      await gh(`/repos/${REPO}/actions/workflows/daily.yml/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }) });
+      setStatus(`Refresh started. Reload this page in about 8 minutes (${actionsLink()}).`);
+    } catch (e) { setStatus("Couldn't start a refresh: " + esc(e.message), true); }
+    $("refresh").disabled = false;
+  });
+  $("reset").addEventListener("click", () => {
+    F = clone(D); renderControls(); update();
+    setStatus("Back to the saved default search.");
+  });
+
+  function openKeyDialog() {
+    $("repoName").textContent = REPO; $("repoShort").textContent = REPO.split("/")[1] || REPO;
+    $("keyInput").value = ""; $("keyError").textContent = "";
+    $("keyDialog").showModal(); $("keyInput").focus();
+  }
+  $("connect").addEventListener("click", () => {
+    if (getKey()) {
+      try { localStorage.removeItem(KEYSTORE); } catch (e) {}
+      syncConnect(); setStatus("Disconnected. The key was removed from this browser.");
+    } else openKeyDialog();
+  });
+  $("keyCancel").addEventListener("click", () => $("keyDialog").close());
+  $("keySave").addEventListener("click", async () => {
+    const k = $("keyInput").value.trim();
+    if (!k) { $("keyError").textContent = "Paste the token first."; return; }
+    try { localStorage.setItem(KEYSTORE, k); } catch (e) {}
+    $("keyError").textContent = "Checking…";
+    try {
+      await gh(`/repos/${REPO}/actions/workflows`);
+      $("keyDialog").close(); syncConnect();
+      setStatus("Connected. Save as default and Refresh from Toyota now work from this browser.");
+    } catch (e) {
+      try { localStorage.removeItem(KEYSTORE); } catch (x) {}
+      $("keyError").textContent = e.message;
+    }
+  });
+
+  if (window.matchMedia("(max-width: 700px)").matches) $("panel").open = false;
+  renderControls();
+  syncConnect();
+  update();
+})();
+</script>
 </body>
 </html>

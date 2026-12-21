@@ -127,3 +127,14 @@ Distance uses the dealer coordinates already in the data (haversine). `home.lat/
 - Exact regexes and weights (tune against today's data).
 - How to verify the 400 cap (first build task).
 - Template styling details.
+
+## Addendum 2026-12-21: filters on the page
+
+Decided with Mark:
+- Distance no longer hides cars by default. Each 10 km counts like `distance_cost_per_10km` dollars (default $200) in the ranking. `max_distance_km` stays as an optional hard limit (0 = none).
+- Whole cards and rows link to the listing; Carfax links stay separate.
+- The daily run saves **every** certified car in the province (all models, years, prices) with precomputed: family (e.g. RAV4 = RAV4 + Hybrid + Plug-in), safety status (blind spot ok / Road Sign Assist ok / warning), deal ($ vs fair price fitted per family over all its listings, null when < 25 listings), badges, NEW and price drop. It's embedded in the page as JSON.
+- The page has a filter panel: models (add/remove any series, with counts), years, price, max km, max distance, how much distance matters, powertrain, drive, blind spot and Road Sign Assist toggles, off-lease / 1 owner / real photos only, hide ex-rental, and sort. Changes apply instantly in the browser, are remembered in the browser, and are shareable via the link.
+- **Save as default** commits the filters to `config.yaml` through the GitHub API (which also starts a run). **Refresh from Toyota** starts the workflow. Both use a fine-grained GitHub token that Mark creates (only this repo; Contents + Actions read/write) and pastes into the page once. It's stored in localStorage only. Visitors without a token can filter but not save or refresh.
+- Home stays fixed from `config.yaml` for now.
+- Cost: the daily run reads about 400 detail pages at 1 per second (~7 min).

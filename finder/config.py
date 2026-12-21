@@ -36,6 +36,15 @@ def load_config(path: str | Path) -> Config:
     c.require_blind_spot = bool(safety.get("require_blind_spot", c.require_blind_spot))
     c.require_road_sign_assist = bool(
         safety.get("require_road_sign_assist", c.require_road_sign_assist))
+    f = raw.get("filters") or {}
+    c.powertrain = str(f.get("powertrain", c.powertrain)).lower()
+    drive = str(f.get("drive", c.drive))
+    c.drive = "any" if drive.lower() == "any" else drive.upper()
+    c.only_off_lease = bool(f.get("only_off_lease", c.only_off_lease))
+    c.only_one_owner = bool(f.get("only_one_owner", c.only_one_owner))
+    c.only_real_photos = bool(f.get("only_real_photos", c.only_real_photos))
+    c.hide_ex_rental = bool(f.get("hide_ex_rental", c.hide_ex_rental))
+    c.sort = str(raw.get("sort", c.sort))
     c.top_n = int(raw.get("top_n", c.top_n))
     c.more_n = int(raw.get("more_n", c.more_n))
     c.email_enabled = bool((raw.get("email") or {}).get("enabled", c.email_enabled))

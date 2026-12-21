@@ -47,6 +47,15 @@ safety:
   require_blind_spot: true
   require_road_sign_assist: true
 
+filters:
+  powertrain: any          # any | gas | hybrid | phev | bev
+  drive: any               # any | AWD | FWD | 4WD
+  only_off_lease: false
+  only_one_owner: false
+  only_real_photos: false
+  hide_ex_rental: false
+
+sort: best      # best | price | km | newest | closest
 top_n: 5        # big cards per model
 more_n: 20      # extra rows under "Show more"
 

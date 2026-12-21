@@ -28,6 +28,13 @@ class Config:
     ])
     require_blind_spot: bool = True
     require_road_sign_assist: bool = True
+    powertrain: str = "any"       # any | gas | hybrid (hev+phev) | phev | bev
+    drive: str = "any"            # any | AWD | FWD
+    only_off_lease: bool = False
+    only_one_owner: bool = False
+    only_real_photos: bool = False
+    hide_ex_rental: bool = False
+    sort: str = "best"            # best | price | km | newest | closest
     top_n: int = 5
     more_n: int = 20
     email_enabled: bool = True
@@ -50,7 +57,7 @@ class Car:
     description: str            # e.g. "RAV4 Hybrid XLE AWD"
     package: str                # e.g. "Standard Package"
     hybrid: bool
-    drivetrain: str             # AWD / FWD / "" (unknown)
+    drivetrain: str             # AWD / FWD / 4WD / "" (unknown)
     km: float
     price: float
     dealer: str
@@ -66,6 +73,13 @@ class Car:
     features_text: str = ""     # feature list + specs, lower-case
     dealer_text: str = ""       # dealer description, HTML stripped
     detail_ok: bool = False
+    powertrain: str = "gas"     # gas | hev | phev | bev
+    series_name: str = ""       # Toyota's name for the series, e.g. "RAV4 Hybrid"
+    family: str = ""            # series name without Hybrid / Plug-in, e.g. "RAV4"
+    bsm_ok: bool = True         # blind spot monitor present (or assumed by rule)
+    rsa_ok: bool = True         # Road Sign Assist present (or assumed by rule)
+    safety_warn: str = ""       # shown when blind spot is required
+    deal: float | None = None   # $ below fair price (negative = above); None = too few to compare
     distance_km: float | None = None
     model_name: str = ""
     badges: list[str] = field(default_factory=list)

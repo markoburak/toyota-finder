@@ -37,6 +37,29 @@ def test_camry_2020_dropped():
     assert safety_check(car(series="CAM", year=2020, description="Camry XSE"), Config())[0] is False
 
 
+def test_rsa_switch_off_keeps_2020_camry():
+    cfg = Config(require_road_sign_assist=False)
+    assert safety_check(car(series="CAM", year=2020, description="Camry XSE"), cfg) == (True, None)
+
+
+def test_extra_filters():
+    from finder.filter import passes_extra
+    assert passes_extra(car(powertrain="hev"), Config(powertrain="hybrid"))
+    assert not passes_extra(car(powertrain="gas"), Config(powertrain="hybrid"))
+    assert not passes_extra(car(drivetrain="FWD"), Config(drive="AWD"))
+    assert not passes_extra(car(), Config(only_off_lease=True))
+    assert passes_extra(car(badges=["Off-lease"]), Config(only_off_lease=True))
+    assert not passes_extra(car(badges=["Ex-rental"]), Config(hide_ex_rental=True))
+
+
+def test_family_names():
+    from finder.fetch import family_of
+    assert family_of("RAV4 Plug-in Hybrid") == "RAV4"
+    assert family_of("Camry Hybrid") == "Camry"
+    assert family_of("Corolla Cross Hybrid") == "Corolla Cross"
+    assert family_of("GR86") == "GR86"
+
+
 def test_camry_2022_le_without_bsm_kept_with_badge():
     c = car(series="CAM", year=2022, description="Camry LE", features_text="lane departure")
     assert safety_check(c, Config()) == (True, ASK_BSM)

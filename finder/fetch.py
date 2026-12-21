@@ -66,11 +66,30 @@ def _get(url: str) -> str:
 
 
 def fetch_search(province: str) -> list[dict]:
+    return fetch_search_full(province)[0]
+
+
+def fetch_search_full(province: str) -> tuple[list[dict], dict[str, str]]:
+    """(results, {series code: Toyota's series name})."""
     page = _get(f"{BASE}/en/search-results.{province}.html")
     model = extract_model(page, "results")
     if model is None:
         raise RuntimeError("Toyota search page had no results data (site layout changed?)")
-    return model["results"]
+    return model["results"], series_names(model)
+
+
+def series_names(model: dict) -> dict[str, str]:
+    names: dict[str, str] = {}
+    for cat in (model.get("searchForm") or {}).get("categories") or []:
+        for sub in cat.get("subCategories") or []:
+            if sub.get("all") == "false" and sub.get("subCategoryId"):
+                names.setdefault(sub["subCategoryId"], sub.get("name", sub["subCategoryId"]))
+    return names
+
+
+def family_of(series_name: str) -> str:
+    """'RAV4 Plug-in Hybrid' -> 'RAV4', 'Camry Hybrid' -> 'Camry'."""
+    return re.sub(r"\s+(Plug-in\s+)?Hybrid$", "", series_name.strip(), flags=re.I) or series_name
 
 
 def fetch_detail(vin: str) -> dict | None:
@@ -115,7 +134,7 @@ def is_real_photo(url: str) -> bool:
     return bool(url) and "scene7.com" not in url and "/content/dam/" not in url
 
 
-def to_car(r: dict, detail: dict | None = None) -> Car | None:
+def to_car(r: dict, detail: dict | None = None, names: dict[str, str] | None = None) -> Car | None:
     """Normalize a search result (+ optional detail JSON). None if unusable."""
     price = _num(r.get("price"))
     year = _num(r.get("modelYear"))
@@ -129,13 +148,19 @@ def to_car(r: dict, detail: dict | None = None) -> Car | None:
     desc = (r.get("modelDescription") or "").strip()
     drive = d.get("drivetrain") or ("AWD" if "AWD" in desc else "FWD" if "FWD" in desc else "")
     lat, lon = _num(r.get("latitudeCoordinates")), _num(r.get("longitudeCoordinates"))
+    series = r.get("seriesCode", "")
+    sname = (names or {}).get(series) or (r.get("tciSeriesDescription") or d.get("tciSeriesDescription") or series)
+    pt = (r.get("powertrain") or "").lower() or ("hev" if r.get("hybrid") else "gas")
     return Car(
+        powertrain=pt,
+        series_name=sname,
+        family=family_of(sname),
         vin=r["vin"],
-        series=r.get("seriesCode", ""),
+        series=series,
         year=int(year),
         description=desc,
         package=(r.get("packageSuffixDescription") or "").strip(),
-        hybrid=bool(r.get("hybrid")) or r.get("powertrain") in ("hev", "phev"),
+        hybrid=bool(r.get("hybrid")) or pt in ("hev", "phev"),
         drivetrain=drive,
         km=_num(r.get("odometer")) or 0.0,
         price=price,
