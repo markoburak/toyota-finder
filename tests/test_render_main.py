@@ -29,7 +29,7 @@ def test_page_embeds_all_cars_and_defaults():
     html = render_page(main_mod.page_data(CFG, cars, {"RAH": "RAV4 Hybrid"}, "Sun Dec 20"))
     data = _embedded(html)
     assert len(data["cars"]) == 31
-    assert data["defaults"]["series"] == sorted(CFG.all_series())
+    assert data["defaults"]["series"] == ["RAV", "RAH", "CAM", "CAH"]
     assert data["defaults"]["yearMin"] == CFG.year_min
     assert data["cars"][-1]["description"] == "Evil </script><b>x</b>"   # escaped, survives
     assert "Search settings" in html and 'id="save"' in html and 'id="refresh"' in html

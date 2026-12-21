@@ -104,7 +104,7 @@ def default_sections(cfg: Config, cars: list[Car]) -> list[Section]:
 
 def defaults_for_page(cfg: Config) -> dict:
     return {
-        "series": sorted(cfg.all_series()),
+        "series": [s for m in cfg.models for s in m.series],   # config order = section order
         "yearMin": cfg.year_min, "yearMax": cfg.year_max,
         "priceMin": cfg.price_min, "priceMax": cfg.price_max,
         "maxKm": cfg.max_km, "maxDistance": cfg.max_distance_km,
