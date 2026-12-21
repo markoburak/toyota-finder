@@ -98,3 +98,13 @@ Then open `site/index.html`.
   "update failed" banner, and GitHub emails you that the run failed.
 - Prices exclude tax and fees. Listings can take up to 24 hours to disappear
   after a sale. Confirm with the dealer.
+
+## Phone notifications (ntfy)
+
+After each daily run you get a push on your phone when a car matching your search is new or has dropped in price (nothing is sent on quiet days), plus an alert if the run fails.
+
+1. Install the free **ntfy** app (iOS / Android).
+2. Pick a long random topic name and save it as the repository secret `NTFY_TOPIC` (Settings → Secrets and variables → Actions).
+3. In the app, tap **+** and subscribe to that same topic on `ntfy.sh`.
+
+Anyone who knows the topic name can read the messages, so keep it random. Delete the secret to turn notifications off.

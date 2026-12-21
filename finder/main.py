@@ -22,6 +22,7 @@ from .config import load_config
 from .filter import apply_safety, haversine_km, passes_basic, passes_extra, safety_check
 from .labels import apply_history, text_badges
 from .mailer import send_email
+from .notify import send_push
 from .models import Car, Config
 from .render import Meta, Section, render_email, render_page
 from .score import score_cars, set_all_deals
@@ -190,6 +191,8 @@ def run(config_path: Path, send: bool = True, log=print) -> int:
     total = sum(s.total for s in sections)
     log(f"Page written: {SITE} ({len(cars)} cars in data; {total} match config.yaml)")
 
+    if send and not error:
+        log(send_push(sections, page_url()))
     if send and cfg.email_enabled:
         meta = Meta(updated=updated, province=cfg.province, years=f"{cfg.year_min}–{cfg.year_max}",
                     price=f"${cfg.price_min:,.0f}–${cfg.price_max:,.0f}",

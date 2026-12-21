@@ -43,6 +43,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python -m finder.main
 
       - name: Save history
@@ -62,6 +63,18 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      - name: Push a phone alert if something broke
+        if: always() && (failure() || steps.run.outcome == 'failure')
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -n "$NTFY_TOPIC" ]; then
+            curl -s -H "Title: Toyota finder: today's update failed" -H "Tags: warning" \
+                 -H "Click: $RUN_URL" -d "The page still shows the last good data. Tap to see what went wrong." \
+                 "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+          fi
 
       - name: Fail the run if Toyota could not be read
         if: steps.run.outcome == 'failure'
