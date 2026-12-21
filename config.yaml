@@ -13,7 +13,7 @@ max_distance_km: 0           # 0 = whole province
 distance_cost_per_10km: 200     # farther cars rank as if they cost this much more per 10 km
 
 price:
-  min: 25000
+  min: 20000
   max: 35000                 # 0 = no limit
 
 years:
