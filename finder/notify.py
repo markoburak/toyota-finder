@@ -15,8 +15,8 @@ def _line(c) -> str:
     return f"{c.title}, ${c.price:,.0f}, {c.km:,.0f} km, {c.city}"
 
 
-def build_message(sections: list[Section]) -> tuple[str, str] | None:
-    """(title, body) when something is new or cheaper; None when nothing changed."""
+def build_message(sections: list[Section]) -> tuple[str, str]:
+    """(title, body): what is new or cheaper, or a short "nothing new" note."""
     new_total = drop_total = 0
     parts = []
     for s in sections:
@@ -36,7 +36,10 @@ def build_message(sections: list[Section]) -> tuple[str, str] | None:
             lines.append("• more on the page")
         parts.append("\n".join(lines))
     if not parts:
-        return None
+        total = sum(s.total for s in sections)
+        return ("Toyota finder: nothing new",
+                f"Checked. {total} car{'s' * (total != 1)} match{'es' * (total == 1)} your search; "
+                "nothing new or cheaper since the last check.")
     bits = [f"{new_total} new" if new_total else "",
             f"{drop_total} price drop{'s' * (drop_total > 1)}" if drop_total else ""]
     return "Toyota finder: " + ", ".join(b for b in bits if b), "\n\n".join(parts)
@@ -47,10 +50,7 @@ def send_push(sections: list[Section], page: str) -> str:
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not topic:
         return "Push skipped: NTFY_TOPIC secret not set."
-    msg = build_message(sections)
-    if msg is None:
-        return "Push skipped: nothing new or cheaper today."
-    title, body = msg
+    title, body = build_message(sections)
     try:
         r = requests.post(SERVER, json={"topic": topic, "title": title, "message": body,
                                         "click": page, "tags": ["red_car"]}, timeout=30)

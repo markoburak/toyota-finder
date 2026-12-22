@@ -3,8 +3,8 @@
 Every day around noon (Toronto time) this checks Toyota Canada's official certified used-vehicle site
 ([certified.toyota.ca](https://certified.toyota.ca)) and publishes a page with
 the best matches for your search: the top 5 per model as photo cards, then up
-to 20 more behind "Show more". When a matching car is new or drops in price,
-it sends a push to your phone.
+to 20 more behind "Show more". After each run it sends
+a push to your phone with new cars and price drops.
 
 **Live page:** https://markoburak.github.io/toyota-finder/
 
@@ -68,7 +68,7 @@ Far cars aren't hidden by default: each 10 km away counts like
 
 ## Phone notifications (ntfy)
 
-After each daily run you get a push on your phone when a car matching your search is new or has dropped in price (nothing is sent on quiet days), plus an alert if the run fails.
+After every run you get a push on your phone: which matching cars are new or have dropped in price, or a short "nothing new" note. You also get an alert if the run fails. If a day passes with no push at all, the run was late or didn't happen.
 
 1. Install the free **ntfy** app (iOS / Android).
 2. Pick a long random topic name and save it as the repository secret `NTFY_TOPIC` (Settings → Secrets and variables → Actions).

@@ -11,10 +11,11 @@ def car(i, **kw):
     return Car(**base)
 
 
-def test_nothing_changed_sends_nothing(monkeypatch):
-    monkeypatch.setenv("NTFY_TOPIC", "t")
-    monkeypatch.setattr(notify.requests, "post", lambda *a, **k: (_ for _ in ()).throw(AssertionError))
-    assert "nothing new" in notify.send_push([Section("RAV4", 1, [car(1)])], "https://p")
+def test_nothing_changed_still_sends_a_note():
+    title, body = notify.build_message([Section("RAV4", 28, [car(1)]), Section("Camry", 1, [car(2)])])
+    assert title == "Toyota finder: nothing new"
+    assert "29 cars match your search" in body
+    assert "1 car matches your search" in notify.build_message([Section("RAV4", 1, [car(1)])])[1]
 
 
 def test_message_lists_new_and_drops():
