@@ -1,68 +1,73 @@
 {
  "009d889554529f97a385000cbb5612af8ab2aa1d8466d1ecbf69fdd8020484aaab08f07bd84e43eac5bcd3a2fc6ed4e7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 25479.0
  },
  "011f285beb574f2024616b7246c6b551e04131c9b4939dddda3a1026a99eaeeb2771a81914d05707837a2d64a2d87f20": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 31748.0
  },
  "012804217a94752471e9d501528abd101f33724c3eaa8e462d292345e046372c1af8f538eee3d17fcd6a160bcd5ea7b9": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 31827.0
  },
  "0180f53cbe26a56e6910ff598e3913f00e0488a882b2738120936ac855f9ea8863bcbba5d3bad5508d7bf2296a5b23c8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54479.0
  },
  "01e65f7106fe6e3ebd77d5a5bc8ee218b0be8a78759aa5cc484dd1b85a310b8d907c92f9419939c59e11a84796a14bfd": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 40888.0
  },
  "0231abbb31cf27d2b091c08e3e08e6dedd0aa12040645417baee7e53dcb5a8344312edee0690b8b9b81b04ce6363abbc": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 22456.0
+  "last_seen": "2026-12-23",
+  "price": 22444.0
  },
  "03c8b6a3c6ac738b7872c11cf937f469212c1364537ad8cf5fc247b8d082b1f9f6bcd8ed1fea80e243105a28dfce75d0": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 64900.0
  },
  "03ed6798d1e9f3e4028608b17a59a55167da4eed56e3b9c7f6ef8342af07fa5569d7372ef75ecf33d9d82a40894f0477": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 23555.0
  },
  "043daf3b1edfe3d892e92c650aed995e23663500e3f5619ce16796aee3434cb4ee4b00b6f11031abe19d7faf857836e2": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 70678.0
  },
  "045391b171bdc1848daf525ab9b4d1509fb7e5784c75d093ec10b594925254197cc9008e4abe5c1f749842991aaa26cf": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 58479.0
  },
  "073c12531847c1535800d4c3c90e6f09d025c23923067af114d9273bd48a5a25d4b718f895eea77decb7826ed804f2f1": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 25745.0
  },
  "07b4bfc2f00eed29d2a7cdd5ac2c9d731bb07504fc7084c4dd6c75576c1fcf1290a286fa9548077f5391e9fbd127c013": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 33900.0
  },
  "07e30772e7f40734ddf0ab219b288d70dc8133c405956260cb0d1d0e0fc9cfe4f011d4eba49bddeaa44233b8b6c6f3a3": {
   "first_seen": "2026-12-21",
   "last_seen": "2026-12-21",
   "price": 32998.0
+ },
+ "081666bc2bf512b376d3101dcaef11e0630c9c2e73f9963f028e2d9d21a205cd0aabe5a7982f90647cae6a335a691dec": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 43500.0
  },
  "088a1866b40206d94ef678420e2ac864b61ad0d88963903096a19fa5d048b2dc807b98784a274c38bdbe1210f72a8d43": {
   "first_seen": "2026-12-21",
@@ -71,67 +76,77 @@
  },
  "09767a621a9271345c35b88dc77fb5d022593c18db01cee7c11e82e36e67dbd9dcfb30018cf247f47616a337094ecd1f": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 39380.0
  },
  "0ab5c7a29e188fc344b57b966c131b4733dff087e8fcf311ea1714eda231776a0eb95ab7a4410966c504f2d35abb963b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 34888.0
+ },
+ "0b45a0d02a179742c8451e87641a8f6ec67ba43a6df3fee039d8a3e16dcb1b24b1ba2e0c5d4bf3b35aca100b906f8157": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 59488.0
  },
  "0b5991ac1fd3e503912427fa053e2c1c72c3ee0e44b3bef7a3fec549eb0582565a105214f494d1846d0af3105c6fdad4": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 60479.0
  },
  "0c859837ff9d787169e33671616111912e3336b87ebb904bd6e1bb56371bac4e8f1f9761675df6c7ef751f522eadbaf4": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 30973.0
  },
  "0caeb608d8aa6e2d5df92b730547434ecc5fa1f16fb8954a0cc8f3c5ed4709cf6f7a483492b21fa317c662ec15fadd01": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 33988.0
  },
  "0d12fb75450e5060434b77ca37725ed95cf9383b5cc6d58dc2408098d8927588d19d924bcbf4c642b524e962676d0932": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 44031.0
  },
  "0e30aca982e039fa19b15f6f3a9dd9b3c66accb8994f978e8cf08383c1b11bac916ea5b8e152968812708467160aa283": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56888.0
  },
  "0e5bc7576f6a0a2c7256fb7c4d6f0ad01a43168eaa489c70800fec6c1fc8f8416454681c0b740a0583f2235ddc91e1a6": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 27998.0
  },
  "0f3cfd76d5bc2db438ad3ea9269154aca8b0dad5b3f884a2be00e76da344852522ec8cd8d405deaba8451bcf05c60923": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 40556.0
+ },
+ "0fc19170a82a090da5ae6f6c665f80a2d7f77faa01623940d940a2572fd608463dbb7b39e487d5ec54edba4a4d39323f": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 57998.0
  },
  "0ffa817263e5d8f95d6940a33a3eb690ff2a38f9f50b3a3f73e8eccfe8610e289cfcea02280b5e3ddd066f82d38ca08a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53531.0
  },
  "10aa1092a0b713ce8a88019d52f4c81d514ee217f78c41279c115e29ca80bb70a9b950a2045e2be4e9f3b6a36e4c0f32": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 36416.0
  },
  "1157c6c84dee294ab1bb733d787bed1bd38e0ee7761f774d22a278d23090485cb20e8ec78150a57bc69654769e24d07c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 41178.0
  },
  "12552b1cbc8e63e4d5d8ab2adae994a64f2ce2f1e62292b033f494160a55ca505508b937f2c58a064447eff5596b3529": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 23973.0
  },
  "13944b5e683b00f747cefd5fdd601d0707eab470d709e21d755efb841127cdd24fbec545b8275b9d2ac12d1aa99da1fd": {
@@ -141,12 +156,12 @@
  },
  "13b773371a74bb6afc5d1cb3018abddf61f9d8acedbe35d5e40cfe68cd17938323e8d20546adafe389e3348b77aa26cd": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 60178.0
  },
  "13c805477a9e20af3765c61c2196332b1e291f978c1deddd465da0397e431a909492baf1d82eed517f2a4d0d746e93dc": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 30888.0
  },
  "13e1b3d1f10607b9bb475986f156e1abc0cc9a06107c127b646e8aae525c6da43a33c551300005933dea311d3e44db2d": {
@@ -156,42 +171,42 @@
  },
  "13eccde0b7f7c4652980d5f8872304863622f50259841270bdbd823781381182efb25d1ae7fef79a78821f728ed3a7ac": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 42798.0
  },
  "1411b34f765c06ea740baa842c313eb99cd3f8009a8563185f3057404ac1d0b826ad5f720f8a6655b6b74138545f970a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 48998.0
  },
  "14cb1831ec425bc3b26a1de099e187b95275d5399f745c811a7d329e54457af83683cad92f8611cfc8ea212d66befdfb": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 49427.0
  },
  "14e71b485e674649792d79208dc243511af29daa2bcc6769fbda2e8206dd1d7ad5e9cfd136f263ef668b0411dd22f5f8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 34678.0
+  "last_seen": "2026-12-23",
+  "price": 34278.0
  },
  "1570d6512e983e0a688d1e19359deb7c65f578c5ea26418f8dc1b2c28fa674b076774a2102330d95d71abc9e18600157": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 28900.0
  },
  "15d30ebc4b84be4918f7e426ae72dd6c36aff350ebe1f2063474d64b475e07fbcd81d697f492407110885364f4f220d6": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 72998.0
  },
  "1694da8a768c501c67daf2f3e5733c0bbe6b6a012b780bed438b151e48481fd1bf389aef176416b73e0e8212d9eb2731": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 29988.0
  },
  "1707de1829bb9a71ac3b31cd31a6e4f26b8b2a036e2a34023d241410cae51cd35e283ad1476d2c870e7d9056781e769d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 74500.0
  },
  "1871a71f221c3b4d717804c63809d4541cae69d32688d30dca0c9d35730daab9f27a5cdb4aea422edc1ecf582ae6607a": {
@@ -201,7 +216,7 @@
  },
  "18724077cdc4cde58249638a0ef0ac49715dab9821e4913ab1c2bf11ab9d2f3134527ea81bc68a839444c98836f83c19": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 21388.0
  },
  "18a8431fabd70cf91c9d0f4575ad9e55ccfd796b2eab6616a1f8d8c6d9be3019b8fd9b34d92d4f4ff292c6854eb3cbbb": {
@@ -211,8 +226,8 @@
  },
  "18ec6a9d996bbba0b52b5e7be5f4ed6b8dd72c54faf186078975468ea6facb5d71cee420d200c0b627711b426fa65592": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 56888.0
+  "last_seen": "2026-12-23",
+  "price": 54888.0
  },
  "195968d2645937af9c4a2be4d47fa2512da97d22c53cd137048402e06d576b695205244c18b13da349cf1ede04e8fed1": {
   "first_seen": "2026-12-20",
@@ -231,8 +246,13 @@
  },
  "1a711142c792752938389ea2ea21cfaf187585b25ea8ae694411f82078acedf12c5ff15aaab00a2de305b560616ec376": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54396.0
+ },
+ "1ba7ed91a352f16e4d9a508658de14c506ba09923668a2596cd2376df45df7cfd00ed817b83974728f955569eb048d46": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 44887.0
  },
  "1bb19e0718d2ff2475709c8636ea48cbdaf62f5e870dc7b9ee08f4e73fff818d1c93b87b1e0013ded23d0755db748a70": {
   "first_seen": "2026-12-20",
@@ -241,37 +261,42 @@
  },
  "1c389d6f0bc168e55f030b6f22fd391d7e316aaf296ee591136f7d9522fb3e1f80c3b5d74936496f97e93bb2e6c78207": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 32871.0
  },
  "1cbb9ff59b1821e1909289dd9e114e1bb18a31df5e8fcc52dd079fdd8434e5acd88397f9a3789d2b1bb2fe404d567aa5": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 39876.0
+ },
+ "1d69d67db861244e6b4dc2162d68140f41d1b47655b1e890bf4a719b4f04bf5ffd0798e60aee3b5d35a994eb5032bdcb": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 36998.0
  },
  "1d9115780e80ecf8bcccee6c8382b584785bdf2151927326f9c66e91019667bf25c97a3d4fe0dcd6fcb2433e71f4c0bf": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 57888.0
  },
  "1e25491880c0477fc5c620857ea75310c5250d509f4ae4c29aadf371e7e6cb4a51900d836cd7bdbde60d542fe38c836c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 82525.0
  },
  "1eb8b4953c3f62d0870a579a9316fa83aace4311b1bec63bf13ac0daa6b6932044b3355fa42fcb7b9105513769d74b56": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 46954.0
  },
  "1edbfea024ac342d8206f8143562a0571a8b85217154d1583fe834cc3221d5dd4f63ea71bcd15a17de1d0bfd7bbd819e": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 61995.0
  },
  "1f196053ed67f91ff1f90172d362c7d5e0d4434037aff87505ec8995e8fb05ef377b9c5c5508dc57a5b0d5a83db68de9": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 39973.0
  },
  "1f5dd4ae440a6682cb0172813125a2586a8e6a55b8b443063ad9aac49280c16648505690757637309561f14a9c38008e": {
@@ -281,17 +306,17 @@
  },
  "1f756469cbd98a1c1f7a0e4faf416f9623d5e5ea40748a9262960d81341eddcd73330e9ce55ebe51db56d2f55e7f3b77": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 35388.0
+  "last_seen": "2026-12-23",
+  "price": 34998.0
  },
  "1fa4aa1837bb639ebd09040adf7c6f7db6349af4e3b4f9885c92d5babd7fa55b93205e6ac8fd6bdd00e23fa4603c8d89": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 55678.0
  },
  "202ff31995eeb484dcf524016728cc7b58adfc1c1f0bdf5e88999f60b9c192c879a52870d0a6cf67e89c9b550c1fadc0": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 46750.0
  },
  "205bfe66dce5b1d610813975909b2b67945f6506be8c55f2ba65a3fedd74ceb3bc100139692e9352f355cbd10faf9b10": {
@@ -301,12 +326,12 @@
  },
  "20a385eba68082ea0da3a4403453f1a60d0811b17ebac5fe68f4ad6506f51231de041f467591e62928d56c6a447d1dbc": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 29996.0
  },
  "20e01174ce0223dc2edccfbef3c926a6a4aaa8e02e66477887d7917f6feeb4eaa6c374710fceb3f779ff40d4c36c5aa7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 34500.0
  },
  "2100357cf244453cb673453daf51d0d150466256d95d6b92c6b97f3a666c3377740b682a1c192561dd7257f9d80649a3": {
@@ -316,42 +341,42 @@
  },
  "2180a92aaf6f52031cf00b0da559657dd6b22e1edbfdf08cf80dfed4a85afed0c08b4390d23218b6b985040dce78ba2e": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 27998.0
  },
  "220d43a53fa7fa4002d774492ebcf3643a0db68b70017fdc1e3b656fb250fc3401212d00ca56257f7562f188dcf5e900": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 39678.0
+  "last_seen": "2026-12-23",
+  "price": 39278.0
  },
  "220eae7e6515fe4c41ec51f70657d5983b6c7d0066a2693590c1c31a2d8edf22a8df8e4b4d66f8410a5c216aab754db7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 47558.0
  },
  "22825e2dac4b93a45bd30d42c0f1db735d2f6f1027e6d0e747e5494f09bc984779f3e79fe4c5b6f6014593a066b70367": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 32811.0
  },
  "2314f7ca1f44203818d2acc7fc61d687fe9d48aa6c09607571a165e7ea2c9fe6effc92f547cff4336e52f99cfc0f2c12": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 64479.0
  },
  "231c3cced7cbeb36712f480432679b61068c77a2556168987bd65ba9697840dfa0a007615e884ede12618f06acbdb3a1": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 38930.0
  },
  "2372f6c9e92e1a3de21caed8264eaa5aa58ab8c163d2fc881fa0f649cbd5d0f305d8fc58c7c7aec4b874b3c6cd32a61f": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 51973.0
  },
  "23d35a4fb94beac68804723c1b63f1b8e21db9da28515a8220ed842a778e8f28516a220b63fbbc4984a7d45e36893733": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 86973.0
  },
  "245ef741f86ff528cf7143b19afde247b4e6756045d7d278a52298c8b652c3643b5ea11a34925150d5f1a533c5a62852": {
@@ -361,32 +386,32 @@
  },
  "248b4c97730c786af99db24ffc0da9c10b85e6ebd2ca508f4864997534daba7de1c6f65e5be74213a69cbb44e09e3543": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54588.0
  },
  "258ad7021285093aabbb981b973601c67f66d5a5fd26cf16f7e7c6e860c2ea6fec02bd7f980f860117a996bad6839249": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 61498.0
  },
  "25b7890e4273b1cc17118027a71025afc926cbec8a046df447c794ba122c7795842f28b35d31bcd9c80e158f96a6cac8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 40500.0
  },
  "2686b8baa5d3b3792c98505693878a730900f2ae5b083ecb9b91b8450b498264d018cc5d2b7fe1c2c86f9183d5b28dff": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 28517.0
  },
  "2702465107b638598c1bfde992513a00a20ce00d4d2d048fe69c3d69d48c19ac1e38ad7d27e30ec44d07279ae3b3759b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 29588.0
  },
  "278e4eb9922c4bde36d43be124de65cfa916817bbb1a239ba5907f344c5f76d183243fa85a54c7f6ec73db5e9244d938": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 65973.0
  },
  "27b46415c5ec9caf6ce1144f9a9081eeff97241dbdef62490800eed72e7f49599d2cfcb7c8fba5a82d776dd9c934f61f": {
@@ -396,57 +421,67 @@
  },
  "27f00b084f53f848f1560edafe0b7bda7393c7c07de4734b2119cbc6a6ad49424bdb9f963f5b5ec42b8a25ccbb35cda1": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 52995.0
  },
  "285554f19fffca5ab74fb8a6ebf95104f5f7826c166a0c26f5ba0e04c6121256a1918ffcca8397b91de433067b6cc4ba": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 39700.0
  },
  "28a4c0011ee741ed50ebdcce00d4e45b7ec892dd6cdfd37d48e57ed35710732cef032f38b4beb93f9b897fe8053a9f15": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 52971.0
  },
  "28d0417f98acd55e601a5acbc06b08dfca3583ce248fc34006b7e8591c8956b3e689a239e8fa3bce430741fff83fb0e7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 52973.0
  },
  "2996a1a504aab5fc1a3ad23718a040e8394bbdc0ed44aa96a6531a9947a15b31d4435d8b7d8b7592a221ae2a9b5d7ed7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 37973.0
  },
  "29a458ef862b94db739d2c3b6a4372a4dfd2d809e52c31e63ebeb9827dd1fea3b32c9a2ab3a918649e9c1aae30d5003b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 42500.0
  },
  "29fb7dadccd82b34eae2ce0b03ca4c94cf68367525a1bf2858a241a81639fc9eb3f8620c7cd5de812a50b0a2db51ea45": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 42800.0
+ },
+ "2a53faecebf43145c6dadd265f6947fb4589566c70aa0fae65f8957a9159677008eccf1dee140220b533fef6b2cfc12f": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 63998.0
  },
  "2b72cd1507f4476bae185efa47f5ec278e837e649e63d26badfa4ea95bbf125e311ac3d5432e4cdb811ee5fa8f5d4c51": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 45449.0
  },
  "2bc4895738a20a4e4dccee55d430d4bfc19c28160fb1befe3631ef7c65f12f1e6cd2329b48a77c338906e0df81e3bf9d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 43973.0
  },
  "2be537f596f97b611206476ab63414a760cc26a4c199cce5f51a4f1f5afa57ae366e5c7518fcf856ee853676725b94f0": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53973.0
+ },
+ "2cc17cd66c61dfc0e4f985fa5c6475d7ce4558cbc8040b14af449c9cb2e527b7d891c6cb1a0d02bade8219d4405dba1a": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 26800.0
  },
  "2cf33a835e11e0060269d7e2cf6c6ae8dd1415265cd8ad07604b58ed394c99cd38b8842c05ebc7a35cd04be5d1a20d7b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 42999.0
  },
  "2d111d9a8a4fb416f5ec706af4d4a0b7a95bbad80c7a3f7873375013fda1b770e6d15af15bf7d888da17d59ee5c76086": {
@@ -464,20 +499,25 @@
   "last_seen": "2026-12-22",
   "price": 26858.0
  },
+ "3064db82f180b1ce95c4975c13180d2a7c98bc8fa4d12589362db693068ba066871d7819f3e69e03646b264393542738": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 29488.0
+ },
  "3075022bda4acb8cdec389306cdfd9d5053f08b52793f4c43b908e9c8c67dab06aac2b51a049045651e2b3fa3aaec40c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 78000.0
  },
  "309d1f3f8b5885ab7609ab30c666c89d36ef40c6c0d1aa8fd03b695d705c26f17c3f4de9ee8c0edb87ca82e96a9f99f8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53888.0
  },
  "314ee5d5de9c1cf5e7c0c48c6bed7640b3f3baf73aaa0bc2fcb2b9a91bca3778df659a01a5b0ceaff6cf08874a3eaf0b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 54031.0
+  "last_seen": "2026-12-23",
+  "price": 53531.0
  },
  "3163b0af93fee610f385f3090c2698414ad221d5e46c5d364b000d41e396012b0c4c7c446b1b1dc8243c64986cc91642": {
   "first_seen": "2026-12-20",
@@ -486,12 +526,12 @@
  },
  "3225aef55339d2c7d26afd4c8079521a65f14988cdea124ab4da7c4363e646a1e586eb674862b8ba0332ac6867b18463": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54031.0
  },
  "3260a5a4270e7aad53088e45c9a2fbc19f960f29eabc8d1d7ec254a6eb17534ce1ddf587f5c6e4a48a41601d940eb656": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 30999.0
  },
  "327543fc42a68352d428280044266caeec5babfe8f9c1e054824d40f5ed6b77ec64982b970151a60cde4896594e644d2": {
@@ -501,12 +541,12 @@
  },
  "32c70bb8ac2bc9c4618184055b28f3174733e95d2f4ba39dfa1641de079e0665c00d2dc297408150d617b4eafefadab1": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 59735.0
  },
  "32d0664384e7308274ea9a0f5f808efd5d9eea42c4dc2b4c568554e709de22c6edeb4ee5b57868764e950dd710c1545d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 58973.0
  },
  "334d473149b3e5d0ef8e1d3d0682dc898aea7a66cee6bb6553a85e739f450dead5cdc65de88232f2901869cb1aafdd9e": {
@@ -521,42 +561,52 @@
  },
  "348a1e853563118e0cea6ac391deefbf374cccda3493db325e8efab8490a9c71fdc9c6a8bcc54a0bbf9a92c2e905be1d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 48973.0
  },
  "34faeb3b40a1366c0b70c6805645db2241ebedaa61dc83712e3393464ae8b0fa21bd54978460bda34e7748b7ae00baf4": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 32988.0
+  "last_seen": "2026-12-23",
+  "price": 32977.0
+ },
+ "3505d9a4f127fea8a37be0e33389dfafcfcc59f9f28b875aa006dcddcfa1c926e7022aa41e59e8491c05c2dff55dde48": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 31709.0
+ },
+ "3536cead362fedfebf9a164fc6c1d90d5cf084693bc1612046be18dc29e8d42172ba502a6f7dfc5f8705919047dccff9": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 49988.0
  },
  "3635f0bb3d2bbd8ce6d8d750e4026311f71b97d2aa21cf4a2352ba5cac5294376f8a66990a7666ddc3e83024d74905da": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 49973.0
  },
  "36acacaebf165e4bc99cf32b2be38b3e3c93e6b67e98e1f0f73ae90448ce652a8be53513d960fd12a0cdd72b9456b7a4": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 72596.0
  },
  "37d1f8ea42345721a749a82866cd9d6e8cf5f1ba471f75a3a8c843ddfa75cba7e6fa26483f29322a7cd1b0d5d57e3f0f": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 57400.0
  },
  "38d93587d1ac8066063c23b8b14aa2c34b656b179c62e7a2f2a5c48e9b9e3ddb09f9b1f7665b91b585e05eab5301c3f8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 38473.0
  },
  "39098fb63b29ce01734868ad6b9f87c44f2f714ad57c1a134639b5943f882305b2899b518170ec8f8844dae5248910d4": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 59484.0
  },
  "39450df1765d77929363b423dec1e1697ede1e5e0c1a4b744b4e48c6aba91b5ebe2ea6b534a38ca7483bd937f44c5c79": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 23999.0
  },
  "39959b8609d89002103232fdbaf4eddb50016aa6e4f6213bc7dcf255ba0054970a14a3b10339331b7a2d5c0611af1d61": {
@@ -566,52 +616,62 @@
  },
  "39f291c165e442dfac27579dc0a3eb664bcffe2983539e93b68d11c97cb768b55be74ca2a30e554583c102bb21b11cf0": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 33286.0
  },
  "3b039a6ba413cb97ebe72a078c5bc10a624242e066bfc5fe25bc9cdaf96ea1a3252852d3a7bed8da5866a07165cb596d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 46987.0
+  "last_seen": "2026-12-23",
+  "price": 46977.0
  },
  "3d215c3a4f6eec19dbb24ddcb9e3cc2744976bf672ef8c5fae2d613f26eea2c0fc5d8e28f6947615db4df73fbcf1ded2": {
   "first_seen": "2026-12-21",
   "last_seen": "2026-12-22",
   "price": 42998.0
  },
+ "3d63d0add79e330206e6c67b34302baf0f63c4c0b24d8d3caada47e986c965f1ec5d935612080eeeca20894e06e8d5db": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 31988.0
+ },
+ "3fb3ac10a48b0b3a5fb5364754646d0a1c2a341abfbb7af9e9c6cfe3da47be688e1ec5dc367e76f3b9cd5653114d3626": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 48998.0
+ },
  "40c0fed603816cff15fbe1f287da7cba6cc208612bad9052bf85961d240f824bb5f62e49a3d6a3b709b3c674b64c9f5f": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 29973.0
  },
  "40db8e618fd25d81f814ff094435d80b84d4e5eab98e65a3ca68722bbe9b6b1e2b478645d4ac77597f75fab1782afe81": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 50871.0
  },
  "410c13d482bb016902556b1c875600fd72f22e6151fc48a77aeca3f29f8116dda6f2670a4bc8a83273d53bdbf31078df": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 32900.0
  },
  "411ba6dbd76e676f2f43956316e705a64a47ea16764038a5ad671fa04dbfbcea487f291b83e8b7d009d1cb8d8c459363": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 25976.0
  },
  "413c7a77651d28e5362fd297ad9315d8404859803874ca4a0a05228f5b0f1d62c4f9d9bf8dfa59f374f5be200ff9dba7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 30888.0
  },
  "42607a117919c74f548212a7da378386e8b272192ff5b2c1654a1099493c4b5e3b4b0a7daff46e607151c6e79f2124f9": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 59588.0
+  "last_seen": "2026-12-23",
+  "price": 59577.0
  },
  "429897ab879cdc251dd1f595eec44efc0246a163596ecfb711d8031aa182dce488948ce240de78a1845154f39ef32b46": {
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 40998.0
  },
  "42e41f43f53f4e20af4a5a7d81afb233451e0c6d4d564783b889db754e976875dd5c5c586703c2d147d8f403d117b179": {
@@ -621,12 +681,17 @@
  },
  "432354661a776f43489e9b186966be94f112a70a4bdf7c12068533ef8c37de4cace7e6f14ce407bc4c7ece8703d69067": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 30499.0
+ },
+ "43c53630dff70d45e24b8d6a6437de4bdaf2a8c9862e37581019d9e028172b69bafefa217aaba007e568e4b3ccd2e36d": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 33500.0
  },
  "4443a0369c05e83bee315de75653c91905a1c16c736218f479794b9d190c789edfb65c6c74f46984f91a8a36eb3d6905": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 26266.0
  },
  "453875271f8d5974f2ce286e8ed64f37e249d235b30bd52a709e8af1e138ce71baceafe8341f7604542b3e204b3b2eda": {
@@ -636,7 +701,7 @@
  },
  "458c62c823c3b9e2932fb3f9ce2df8018c8b2c2f4c5dd98095918875eb5358d55c7c139f3241bbc485e4045d2cb1bed5": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54300.0
  },
  "46477b2b3cb91f133aabe32372641d586cb5cb20cce84d69c50963f231b0047f805fdcb57de0a4bba26202eb7ea6980e": {
@@ -646,17 +711,22 @@
  },
  "4683d0101d3e688ec77a9ebecbc71c2942c5738d639a8d08cd5f2bce93d1fb109f80dc195fb559baf7b7a5e1e9156f05": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 41325.0
+ },
+ "469ec2dc46be768cc1974a8e8e422841d398f6a9206cee6016c15fbc702fbe1c9016c2fc43aaa9fdc38f2f1ab342f61a": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 41988.0
  },
  "476ab42dfd5b75ba27eb29c86c7c40112ab954e0ae394c2c6d94b5933b6bc66c2e79ade212fd6050a0d9e3a1f597f040": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 26900.0
  },
  "4793c8fa91c3e35eb7ed1e5959a8eb7b88bb99b81490a1fa7a01bac129553d72c4fb575b0ad9ce8daf05dcbc2e539053": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 74388.0
  },
  "47dd81baeb26d8b594a02f5f59e83b077e4afe458400f631c7353fb4215ceb3165afd36968f8cd2fbf4192964378b04e": {
@@ -666,7 +736,7 @@
  },
  "4918b564bf9b27489769bf1052ba0ca2770eaa31eeec99836cf160f68e4854ac648c345b805e7b1e756d3034144dc852": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 32188.0
  },
  "4988cdd3d348ab578856a6c20c3d78736a4b7c99b3f4f16882659b6496df1b8b2d6be15dc28b6fbe909cb98a069bf4d0": {
@@ -681,12 +751,12 @@
  },
  "4aa473975f32ed2f566c223c6d5722e25560105e0be755c5fa272e62a744681221a594265ebb6c6d39b3f0750c0ad68b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 60973.0
  },
  "4c27bfc022acf144aa7944c1c07ca564a84f83d127391ed865707bc7e364f4a1e4081d86b08cf9ce031b27e7fad00756": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 35973.0
  },
  "4c83eaee082440cf98d9965307a20744a3b25e1d42020c5894aa014172e0323deae41950778564407d9cd2c22105efae": {
@@ -696,12 +766,17 @@
  },
  "4db617e16b73ae5ae4147bf238f62634a9d9976aed5c64f90fad595e996b4df453b04191cae3f84548d881ecc6492b8f": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 24800.0
+ },
+ "4e2a1edcdbeba2089c3807e89db14f610c12d6507770a9e667991e842277cae9fdf667297eb6bc2787ba4fadfd7e76f9": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 26700.0
  },
  "4e4abe133c01fd3f239242905e2c1806e8f946665af0efc99604a7dd02b7f3768d278b6ad33acd88c022a14daba8a985": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 52999.0
  },
  "4f2b70cbbad4f33f3e40b0b5e4210145ea8a0ba10ec79ce5665be0e8c919b3dc9a181e91ff30e3900aecec1019e5698a": {
@@ -711,32 +786,42 @@
  },
  "4f5152852ab1447c43f95eae2d52b91f9dbab8c939c5952ab40fa7368e72e4e121ecfaf9fbe98f370990a42cac3e90ba": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 43031.0
  },
  "4fe365fbb1e34798e3f6ebea84ea806653fb5582d6e885d520617274944c1fea891725968a284d447a5032184edd0ee5": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 46973.0
  },
  "50c1c49f5598f876b56141d81842c2bb2ff428416bef427afac36a6c9fa84ee601efdedbbc5ecf6dedf864c57a37638b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 62031.0
+  "last_seen": "2026-12-23",
+  "price": 61531.0
+ },
+ "50c4168801aa9122dd63736d1da4597d262d27be69ec2963a3c8336cc92b6495274f052c95b895f206e1d39f9344b2fd": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 26988.0
  },
  "512e29fda9420da702dd3078b56fbc418d0e2b9a030c3198d203add32f036bdad83ed91d94f2900c21168b84fe02fa83": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 60178.0
+ },
+ "519c5e7dcb585d992824f84c336a0f5ef4d7bf6b377660cb892f9e1da575de068032df0fe1de8f1307f2e80f0a33ee8f": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 61988.0
  },
  "51de5ce9b59adc578b2a8a592d2bb58de178df26ec9ddee51545c6cb312c186fd5b1d38afbfba80fdd2dd1263d9f50fd": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 49900.0
  },
  "5211a60238ae1273c61bed3389f2c80566ed4c81cd7226429f15a2e207a2ec724ffe86e5995a0619a71e334bd7c8ebef": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 51888.0
  },
  "52676e97e4640b07274f62660283dec71efda03270810e11aa47f11983678c2f460ee08818a7f4b34a8092b190feef52": {
@@ -746,13 +831,13 @@
  },
  "528dcab5bdbac57a2a22db70da648fb081fb6808b45736ffbe1e18ed7079787a3d9f6bd0f47591db17e8d3fc5e4dcaaa": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 68947.0
  },
  "52e5deb4ee319fd33a42089ac679575387e80a021153019a36770b0cb2e1f22740db01064b7ac9bd2388ddae3837a094": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 15388.0
+  "last_seen": "2026-12-23",
+  "price": 15377.0
  },
  "531ead1621cbe1b4ea92eb539333925e7aadbd8022199a9e6a597dabe7c734b61aa6834f2ef5aaa84aa38ed54aa1b605": {
   "first_seen": "2026-12-20",
@@ -771,33 +856,38 @@
  },
  "551a9447e03e343f5f0db691e2f7dcaf6806f290acee7b67bf42f540b979a45465d2093c6e77268159a528c791636e9e": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 70599.0
  },
  "562c578aa9f973e608f5c3833ec20ffa5420c3b87452dec33acc31db46f62b1f30c101dbc119e9c67e15564b8000d29b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 63531.0
+  "last_seen": "2026-12-23",
+  "price": 63031.0
  },
  "563eaf7f0f756948483b4f479a29f3a30acbaca76d542171adb448d5f87aae4a919d106bf7102ea744b62b1e65254eff": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 48387.0
+  "last_seen": "2026-12-23",
+  "price": 48377.0
  },
  "570d646d136d4e17b828ffab537be232edf70d822cdacc14ed27af43e98ff95ff8afbb12634496faa40a730a432027e6": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 50394.0
  },
  "5863f164e3ee278debc3332928cc18035be3fe32dbf55f34f154c6048003972f4a7f3b9c87a3eb1c54e0c68fb3f0fdcc": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 49888.0
  },
  "58b3ca6f298148175f362d6e2b6b5de640b38870cdf691a6c1d8ca4fc4ec4e4cc40b943af368520a2beecfe11cf596eb": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56088.0
+ },
+ "590c5af30eb0f11430783dfd11852b6c351929349cbb15d54d078ba443b6f59bb0d36c4252f554e91d43a3e660217c49": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 57042.0
  },
  "594cc9cd8e16c847482799e2cd454af005aaa366e590703527a1df8de0cf1eeb79ed6729e91b9d2826653e5fe46e981c": {
   "first_seen": "2026-12-20",
@@ -806,12 +896,12 @@
  },
  "59f8a3e6e7a8644891171f34b63fd4592f821370eb47f9b0c90a08f8a0610ccc47a0f1061e0973da2330d6c422a3df9a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 63479.0
  },
  "5a638e149e99f7943a3846703d59d1b9affb2cdd73227f58ea7ed64d482cdaa72940c57d427fe1e8e17edc85e944b42c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 48973.0
  },
  "5aaa623929cc27ba8bdbbe69341ad1111c2da8351a1b622ce17430c1a77995ef2d76ca2a34018a360107c7352579a6fc": {
@@ -821,62 +911,62 @@
  },
  "5c2d92dc26d1d628048b803e31b9602f3a0f369c931d8e7d2a633bb8034c47d79a9e39b4e75f892641d3801b5322a579": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 67888.0
+  "last_seen": "2026-12-23",
+  "price": 67887.0
  },
  "5cabeb72249b173a115fd7db97fdeb8eaf7d730273ace298d0906726c44d95575a4fa9b82de3b6a0615206ad9f7950ff": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 46799.0
  },
  "5ccf1d0b6d302100ed966ee3e5b4a9bcc67616780bd7b8879f074d92280606bdf62afb59e2309b22bef7197fe8c29e1d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 51656.0
  },
  "5d211d38327e6f8f318aeedb2c41e3dc97750905271045489ccf3f301dd3d272182336aaf371ff075465bcb56ce0c266": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 33874.0
  },
  "5d639d3fe0a28cd66bf8411bb383ac3db0772bd0057083c39ed8e62ded5537fc4c1e5597a8985aee463b04eb47fe42ab": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56536.0
  },
  "5e9d80b3d475e10ecf4c7ede0cd0df522d7dad3919ee28c02f6ffe4ed128245a2edd6303770d5d22001f2b316d823452": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 47887.0
  },
  "5eccfa0a9393d89eb710fbde0ccde72a9c6bb417e0964c0e96dadc0297aa2b3376918914a4806cd58297d763e25a3990": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 45988.0
  },
  "5f464eef78180094cebb3a5692a30a6e105a310e1b3385b1d2c1d88b13e4c71a705ded6f733eb8959246729685cf4267": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 85688.0
+  "last_seen": "2026-12-23",
+  "price": 85788.0
  },
  "601d528eaf721ca854e40ef1cb8c4fc4434d2ce0be5676b175571328fb33de4fea3334a1872863f0760b897f0070d51b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54400.0
  },
  "603971cbeb5b32743826181dbe3e6d2d9f5fe38e087a0afdb91d8a6e2b444f60b323eca2bd00afa68944526e12ceabb8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 32900.0
  },
  "6126912c45f87dfd5814eec5ab71728454b64d291fec4fcb42d968ece282e85147195bc6b47cabe2c0fd20c49466d997": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 41707.0
  },
  "628ddccc80f0cf16d38d4135be8e9a71b6127332f1abd53f134b6edb12f5b182d690ca3861395094ca9837786ef92215": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 22994.0
  },
  "629184dbbc03e6caea121e1b66b48cf8e8041113e4b4295af1dd0b0ecd38d0d2ff7179d4e503a55e24d8fd08a95accb6": {
@@ -886,17 +976,17 @@
  },
  "62e666b234712c47c36d96efd6f584aaf0e6d41af21ebd8dbe7fa26afeb9e80979180c4108469b56d1b19b0fa54d825d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56031.0
  },
  "64dd6e810dce1f06cac811f78c1c528737a0b545c96bc50a78c033c57423f915cda4959ad862398004c4d69a54bdad00": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53500.0
  },
  "657d1b6081b079032595a6d138b8e2d622198f691249a34ea619e97dd66dc22af8684ad574b23a00eb9ed7050c68ba14": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 34995.0
  },
  "66f0a39419460bfa4c637c5a2827698880f910407e99774015606fcce361379d9e03b0910a36bdbb250549d42e6c61bd": {
@@ -911,22 +1001,22 @@
  },
  "6ad360303922cbb9ed28b3205602b229b022c91cee72beaf415a8cfcfee981db35417b37dba6c8e7db40b7be12ee61aa": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 97791.0
  },
  "6b95ecd92b05b6fd27f302c6b90dcae8e6ad07564a8a8ea199dc86cd691b5e2a2b6764ec184dcbb36d4f6f9e30bf05fc": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 47750.0
  },
  "6d5977e56a43ab69f5d11d6708d2c013a419cff76110ddf97d670880f1cdc752db33ad777759de09b71f0e9091a051b8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56887.0
  },
  "6dc5851d6deb91c357126f26f0c4b6d426d25962cf0427cdc1df30cdede7219d1ddfc0da3ecac66d75cdae392136b8a8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 29900.0
  },
  "6e6e14806bd39968664992dfe57907fa7035dcfd9065b3a5331cca1466cea32688cf46162e22cffb489a277959b88661": {
@@ -936,12 +1026,12 @@
  },
  "6f6bba498e38b55b7aa7fbaf777a882fb14efcb7ae03cc0f53a660de81619e74f8e19798a16f42044d9f48e7cf6e73ed": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 27400.0
  },
  "702bc9c52f43861eac97f8e36eb9a7f45a4bf5c1a4ca07a21456cf839508559e172bd1f2a7f1ced9802c66aa388ea0ad": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 75468.0
  },
  "70a5455bed1a1bd78e89ced716583fba339882d0d747b04472c006f6b6b5d47220df36b67ae073a0808b9078ee7c7fe8": {
@@ -951,12 +1041,12 @@
  },
  "72147decd9ad6f5bddc3b967c5a0611bd908ee4acde76b85f44e7517de4c329b34485f85a124079744bb85323259afc6": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 38973.0
  },
  "73192a351e069b181ba868c266e303f815c1c8ec5adc6be6804159c95955ed2cc8916c9cbb12b83464df4bbcc033d53f": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 69750.0
  },
  "7379c086c6120c4ffdf0d76e0a31495edde2154e8704e93a4c165de4765cf11a24bdbfb2f0525b49ed4669cdf5ed1990": {
@@ -976,7 +1066,7 @@
  },
  "7587fb6b4303c242461bf25bf1e8ec632347deceab6bdf224aeb5d54f7c6fbf4e210372c6624663dd6c9b465a90fa22c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 38900.0
  },
  "75efdefe0a87f89603673ca03348c7a66e11a94708ca8246d363b0c5702b86b345f418eaa9d02ee0e5f8ca6add3e21fc": {
@@ -986,17 +1076,17 @@
  },
  "765e5cd1358b6c542490484403cd342c04519d0dc21dc93396f56f1a06ef5eca520ec31ec96c303730bdf0d5fbb680b7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 44588.0
  },
  "7691c8046f7c3dd87755fd1e577fc9cf703631c3baf5d863f8a4567cde7559070a248a698bab0d927aa8cd8b568ce803": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 70195.0
  },
  "76997da4037f8672a06691c047e6b68178a717ca342bdcac7839ebd6efec8ea183796b3e39406225482ae0ec9b375574": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 52478.0
  },
  "77140c87fcb13a056b9fcce36474e6e9462297eeea31f6ba10fd25a01317831c23584cc1bc696866edf79190fbedaeca": {
@@ -1006,12 +1096,12 @@
  },
  "7734e25c273a1583ebcfd68d7b5b9ceac6d5e71ec631998e3f5b30168a9d9c5a9840e633e31bcdc152c6505bee5dbcf4": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 52973.0
  },
  "787a23e61f81dfa18064aaa5cc8b3b5108d5b293e103bc221cded88ef9800a53b639d935ff6b3bcaacd3af37511ffee9": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56973.0
  },
  "78ac64c0bf9f6b5d61f7263c9fc09c0daf977e4ad5e0b4e52beb39171470b90cc8cc9e20862d4f5879e24f90f8fba1fa": {
@@ -1019,35 +1109,45 @@
   "last_seen": "2026-12-21",
   "price": 41988.0
  },
+ "7996615432b648d7b347a4e868ddb544370f18f75079a2c280feda21c5a264de08e8b5e885304b91385017ac5ed60f57": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 52998.0
+ },
  "79d0082d68d7a48b878d2bc084fc9959492dd367a166efbab1ee428d27bf6ceac5a10d8c72a200679025701b51d06e6c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 68995.0
  },
  "7a045f9015b1ae02f0fb9d022e0b80db629c53ffafff168e20ff73e089f93186f6d53ab561e9f50ad56db0fd056c69fd": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 59973.0
  },
  "7a400825f29c362bffee22b271e7ef0203fdc103c79c5beeffc6d15d271a6d2b5ca6c8890ca433cedb5a51e17a225f9c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 30900.0
  },
  "7a6bfb8b789785c6c14014ba6d47e9e9bdd3b826e546cac7b34b074956e295a69291440e0f5256ca4234e0be9695d51b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 24490.0
+ },
+ "7af18e7c4682657537349c736fc8a2d0bde8cd4606ee9c12326453ab992f7186abab6fbd6453ed6b7be617a26af4ff0c": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 19998.0
  },
  "7bcdf6bc12a3b67ce3ceb670349145bbcc0da739efdc95a7c9b5ab847350b328484efd96b3dfaba227792ae940ad2b31": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 44031.0
+  "last_seen": "2026-12-23",
+  "price": 43531.0
  },
  "7c033402da75c08a758d78a270042fa9af3908ea6cad3a2d9af404e6503b6f4c0b7e5642970609ea94e9f98402386b73": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 44031.0
+  "last_seen": "2026-12-23",
+  "price": 43531.0
  },
  "7d1dab6ec03de847eaa0db01800dcedb0a7debfd9c70cad0bad244aaeac1ae17b9c14c4cf9759853928867d3e0569e31": {
   "first_seen": "2026-12-20",
@@ -1056,17 +1156,17 @@
  },
  "7d9b349e539bfd01c374b8b60c2200575df1dbc91224431212f1e58959642686ad6065d2099278a2aab185597f58dbe4": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 52888.0
+  "last_seen": "2026-12-23",
+  "price": 52887.0
  },
  "7dd3bdb7fccb3cce3cd16207de40607971f8295f10ab1b366c666c8c72c3873a5ffc098c4ace2c71d4ed865b4d2f6d53": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54400.0
  },
  "7df92a6ce995378f3951f89645b3ee5c971e42f38637181df1bf8d594e7d435adaa269085596bb0de4f725a39380494b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 44900.0
  },
  "7e056e58a5b6cf91ceb080c698ecc3c52f557577112bcc652fd94e70af217d4f345a66ef6d6f3e7f6110470ad73d0fb9": {
@@ -1076,7 +1176,7 @@
  },
  "7e11ddd6b5f1cdb0ce0d62748cf21d8b707b75d5ef8ccde817bbbd3d59dd396acba587b9a7c48687db0608bcfb964085": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 35900.0
  },
  "7e887726d54bf7ac3f78ad9c2fe2efd750c85032c52ceca91da9e7700744c0151c533af7675aa0b7fde540952323dd74": {
@@ -1091,67 +1191,72 @@
  },
  "7f6f7153ac12d3568d4dd023326b0159ad382473bf3b5a38f11b727688d11aa45a0eefca0f3f394dfed1293863167d42": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53586.0
  },
  "80e969ff483f689846323013e8890df1ff80f9d8a49c24e66ea1c44f28b8760ad0eb63480b1cef31851b79f65773d7bf": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 55997.0
  },
  "81522ed36055b879d84b8c713a8954663419e7f97d241bfa29c5249dcab45dc2230f7c1035230c078db926162b1caf02": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 23711.0
  },
  "81f81e32008147560166b911c17b76e2689383a05d569810b19d8465b6e47a08b544bf817d865d945d6f5af2550ef57a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 49031.0
+  "last_seen": "2026-12-23",
+  "price": 48531.0
  },
  "825d6ccbf938e3647c59903e56a27dd40387cec8a1377374474ccfe3fab4742eb5e19892c55d17daa25a617728b841f4": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 34989.0
  },
  "837c72f9d804825f8e5ca67fb3aa315172f9d9a8df4cfe525c1771be2860dd9fd88b53c39ae2f16187b0e5aed45ab1c1": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 51100.0
+  "last_seen": "2026-12-23",
+  "price": 50600.0
  },
  "83ed4c6318091328a355589eea9134f8b7c23be2040646c86f72a50d78eebe8f627f9cc1d2e64d07e7df660239f168b8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53973.0
  },
  "840c1a5b8fb50ef6105807380bae8d94f260692eb74e84fab65e675d2ce113c1b65a748a0cb77149b8d6544d557ab7c0": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 29900.0
+ },
+ "8444f94b8fc1a38deb63dae66e478345f9c4cc9982046bea332480d09ad9f2e269548ab020027542d596c6cf053e6c66": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 35988.0
  },
  "84c6786a5b9d3690f1ab8dcad40834e808a9bcb731a58977e3fcc06b4d999cb0179189d193b37ad730cb2b34db0c2656": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 85388.0
  },
  "850c167aebc1f0a8ac1155fa96dfc7ddf3576109b6191e277afe3250d8fc0d5707e2c2687363e5417ab35aa6df194595": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 39500.0
  },
  "8520354d41f41b16dd02212bb240d9df12a48d7679fea8269020c32bc059bf45162ca953fb92a610921bde91b362df30": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 28888.0
  },
  "8544f5bf1ff5a3fd431406d69a1e3713f60a67c3babe8f7f156e3096c92e00fa7c14b03a70574562a2f52cde497e432c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 41200.0
  },
  "85732b6c4b7d2f1a5bab7b9d9d0c822e7e1c9107890b53885037e78c64e1eb522c610b2c837cc0c65145b9eb77020a40": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 36678.0
  },
  "8585d67ca10681172097ae2b65c2bd0eef4c3ee6a44dac7177387becfd3983c3d874088f2d1a685dab32f3ac65642119": {
@@ -1161,17 +1266,17 @@
  },
  "858a7b2bf83df41ccaef55dc296fa9af2b027afeac360c2c954cc6243582a1d59a3d2406dc1f83c24c4cc1ae18f5c7c7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 38800.0
  },
  "85d79ed3ef5295b6080383ee1dbed65df1682f74b9ccc66aa4d99dfc63d3402de32fa6e4d035a52d680fc80061cae244": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 55000.0
+  "last_seen": "2026-12-23",
+  "price": 54000.0
  },
  "85da75377b5dcd64b2aead90936cf7ee7264836b5c96c2fac58ce669eddfeded946d428f6112879c36144f184d928c25": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 26966.0
  },
  "863055be8eea31124590e28d04c1ea1afc3f1cc9bea43cbea47f121da66931d8b425da105a54497957ee29632286bb75": {
@@ -1181,18 +1286,23 @@
  },
  "86338a65d0c3a2984db2f83ca37fe9d31b6734399f6743b68add67e48349a0d8df560d00f36d44d11d1c98c7ebd3bac3": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 34995.0
  },
  "87353feba9d5ebe9929aa42dae89892d49a34b07815f0d82574044f797daa866a5ec5ed40512cf50f81933109b00474c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 70973.0
  },
  "875ca37a93e1cf2ba44652286debca5f349dca29b8227cbdd0f2b58b366b524c07ffe38cc4115a937ef7f4b82c719470": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 63490.0
+ },
+ "87ce83a138a3a982858c261c9fb96678780c97b6327ee3d018793f9b51298011d0b9e7ba9429c74ab50a96aa59271636": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 61988.0
  },
  "89157a0e25cb150957f64129addbcbfe5a3f5d50bbd79ebbd0e8dfc333a3f14bdd986c31e4e41b4e962690869b6a1371": {
   "first_seen": "2026-12-22",
@@ -1206,12 +1316,12 @@
  },
  "8a2702125b066de01e296297c412df72cc103758d16f94d3bfee784fd0ea56e1eebc4e9005a002e1a1259d5a188e9dd8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 38500.0
  },
  "8ac57150901ae1582baa6133c4bef980062cf182b168a1d7a9bef8751c0553bc983f3bc3c1ee6617881e92ae32582195": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 39225.0
  },
  "8bc79b17f6721a12bcad88693a7f42fd94279af71c362f1a7d998e05c886c343d45d7e1c5fd210b5aba3b1c81b7998b6": {
@@ -1221,37 +1331,42 @@
  },
  "8cd6415e4f3c2712d7b9efaed4042094434b7a65a00a12345cfe47b99cb7a292b48645713610ba35dbe67a4401dc5f6c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 57031.0
  },
  "8d5571c105de2c25b929ea9d3f149faf9e51799932e992cd158efb24ee86a7e438d3ac578b2dc30539447c8630c5b10e": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 32800.0
  },
  "8fc9309f1de516158e7de7bd35ed0fe390ab1f6fc69ecaca3ae163eb0e03c11163602fe967ca57bb8d218a84021f8741": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 70178.0
  },
  "906208fbb820b1da9b16206b32c90d499ca2d3f27a69062e75092a3e213fbf33e1202e22debe9af223fd74cb57b5461c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 32588.0
+ },
+ "906f4ced52ca2af0ddacd072e9e89e78b6ce2216eb5b60c0bb7928d171cc21cb01b5e5c3923bb8b5562775264ec752a5": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 48500.0
  },
  "90d1e73fbe4f259734ae5b773b389e2942f739f9a5761b51448559c71cb9582abbce0436d29d863cb992c4edfd76ead8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 88031.0
+  "last_seen": "2026-12-23",
+  "price": 87031.0
  },
  "91035b33515beb2fb75417d29990b09d9d1d4c3ceef00472ccec852d0ff8cb601d978dc66f723edeb3072f5f0bdc6a7d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 77558.0
  },
  "9325a9f1aeeddf7251761beabb2e17ee19d3aa15b9afb6223e62c4058fa818f8b2a7c467586d6fde2391df92bf3f267c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 57031.0
  },
  "93c933eca758bb7b2d759918734ebcc73b705f17d0ec38f0ec06061f7ae78f4d95cd9b957e0b04515c1786f99b771776": {
@@ -1261,7 +1376,7 @@
  },
  "941e16b8dd9a238def4a965c64144ed945ecd175d8d83d24bb30a9f6e0e4278beb2e943588dadfa0fbd6f2ec7830f53b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53400.0
  },
  "944886ef5ce4b05898655b30b5ef6c16e2adc27415c9df35cf39efc1085e40cd7248628e52e16d6d0bfe03af3c4b5e90": {
@@ -1271,58 +1386,63 @@
  },
  "950b7b0eb4d567c6256082ef34b3481734886f8bc82b90fc7a4378fb043ff8d9f681497ad3fe604fd0be269fe59bc985": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 36488.0
  },
  "954f46a0320acf3608107ac9cf8e2574fbd263e33cb5855fdd76fe3a76eebf6d3e4fab2843637a4f8180bb8ad7dd709b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 41798.0
  },
  "957ed80b20dbca33d6c54918c1a16a0d8fdb8efc1dd07037ee2f82f0befdea4aea441bbc68f267451349969db72c0ba7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 81973.0
  },
  "95c754e55bd06c060ba7101d46e518bd8046e5495a1abcec3faf095c282553e1e064d01eee342c31dd9fa90b9bf6f227": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 28479.0
  },
  "95f158419a4379ed105b6055f95c523b48b99581dfc2707bee537e6dc085c9383854b7234d2af27575dbb78b452383b0": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 39599.0
  },
  "9619301fd7747919f537ecfaf11afb35e459d5d0a5b8c229b28eefcbc5125bd259f9538e5ce26545fdb1ddbf3f19ca2b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 54885.0
+  "last_seen": "2026-12-23",
+  "price": 54886.0
  },
  "9658a333bb08aa564083ec50c29f928f44ac3b8808fdd4d55debe2054e5837d895dc57092755cef4c617e8f06260b17a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 46973.0
  },
  "97f7e975be650061aae3e3f88c4aada19bf7f77d09aeaae35f5e1413ccd99c6a78bf82f2ebe5c79297e0a50aca8a0623": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 36388.0
  },
  "98c44bcf6a9ad348f0777d22828810dbc666d69ec56ef7d39061609348f16853a21ca1096a4a53609dff5ce360dd700b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 44999.0
  },
  "9907c9c5c7b66b0400b5b65d378521968a8bd2bfaf8277bb0ad705a7d0f0b064f404fe94fb74cda79ae5df9a309640dd": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 37973.0
  },
  "99fa229d19143c88a4045bc948657145e8b09613b99186b8e3b764a2b1d1cb20c88b0734aca5692b12f813ee6079ea89": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 55973.0
+ },
+ "9a221e1537f408cfbe100e3128dac450cfa4ea38af7b5875b0b1bd3a18368300242114b045d5ac86eea79985deef6e7b": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 30997.0
  },
  "9a8d584e4c9ef40ce1247c6a8e4dd970143593aacd47d9528e1a38e367cf9f2322a83bdcc8564fda01fc6eff8d3adf99": {
   "first_seen": "2026-12-20",
@@ -1336,28 +1456,33 @@
  },
  "9ac48c4405225fec694b9c2916816d1be886ae721e816bd8f6882e065274c2a349a6f49116e44dc077427d1392092af4": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 31900.0
  },
  "9b40217445c81e8ab9cf118bb8ab7f7894d84a5cefcc47806b202f775b21bfbf4569a8fdd3c98114654e6861df451b0d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 24888.0
  },
  "9cd49325783891c64715fe36dd1198522f6f8a844652fa50b4316910561b936f9e519e99b4459365e624f3464c8bd961": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 58973.0
  },
  "9d5f41eceb40cf06ecd8a5e7e52f0fe85b829745d1bcd10f88ae9b6686189b0f32bb491ea84e3d1d2aac1cf24c37ac2b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 30888.0
  },
  "9dc1e5bccd747ff6bbe4b09f2d4c05c759f43c9f3757e98331ec1a6a662026a8f3a8800ac0e8ae0ec1be0cbbdfedca65": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 48995.0
+ },
+ "9dcaab5058b04d5facf95a57c60d5a44eb8aace9947f338c89eba8979a6cda7aa6ada1ef3e1cd523f9a0423529fab2a1": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 26887.0
  },
  "9e84bb2a88488f9bc4450960484fb19c747b8cc2cd57c055a9c6429a0ddbd9a7382e90184a5a460d08c0eb6558a3cd0c": {
   "first_seen": "2026-12-20",
@@ -1366,22 +1491,27 @@
  },
  "a0034ada422e7def0e99cb16517412cc5dad5f83e4a11605415ff23d2356b22d20ca66605c0269fba0ecc532fa0a83c1": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 34160.0
  },
  "a0a1bf621aa9cfc74cf4eb9a97a44790ca1d7bf11ae3b6e4ae25a1dbac554ffeb3404322ccdc1194958a8f5db65cf2e5": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 43999.0
  },
  "a139a91ad5c7ad1b28a128addb72cdf182f3bacd76c9f2e517eb68c99e39b72fcf3ac02fa5930b3b9b6c20d8ce0a48a5": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 68998.0
+  "last_seen": "2026-12-23",
+  "price": 68888.0
+ },
+ "a17ad178bee847e4435a7a8e539e838113e519b4580d246415f2853c27645e7f2f9d66b9d850b83d7193c2b845d7f30a": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 42988.0
  },
  "a19c15fde841a7c65ddb3e7ddf13e645434c27cd99126ed259576c28f610b431afc23d728f4ec181dcad53499881bfa7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 44998.0
  },
  "a32b4ae0bff7756497e71d69058f1ef5f47214b7ad870f7d659eb7c184c9895172da708337e75a6e0c36744df804b937": {
@@ -1401,7 +1531,7 @@
  },
  "a4624af6adbb4ee118bcbbcb5b80cc5343d92fa22d66b2ab1aeedc07cd213b7b0e70fa382496c619464db0568edac561": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 25998.0
  },
  "a4d5d7fd6a1b6334d36e3df4e06f30672425d685af76d71aebd3fd1bb0462fe2141856c4bc6231a62bb0b39d0739cdf2": {
@@ -1411,17 +1541,17 @@
  },
  "a56279f36cc8d9b4e916a5d1e86765cb35a0ab0c13a9a5befcf3263023fb1fbd006d5759b7d55cc4fe9d556c38871ece": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56400.0
  },
  "a6447908ad4f0885d1fb92d04ae36436610b9d555b18e1cf77c1dbd01215c9b24efc344db90fc4c0521c0dce18b097c9": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 43678.0
  },
  "a65e079df3612aa2c675010b7cdfe91dc7a42ff583d3fa99272d491e533f8a4ba4fd8e2d5f440555f5325b5843747902": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 36888.0
  },
  "a6e4ee332f5850a367382ded799934a0358f79906676c0a394bf7c737a07c1aec57f356ff2e7b8e58285bb7a9876064c": {
@@ -1431,62 +1561,77 @@
  },
  "a757150b0da0c05719b66cd77357364d384b3b3341c51500044bb4756454c7bf5f9b8a201411e97283a9526bed6a80be": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53497.0
+ },
+ "a94517b030f1b47bec7835ab04eac11f6bdbe32305a3bfe4ed2c2d63573c8b16803fde7ff409c045fe6579ba322fbd7b": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 23488.0
  },
  "a9ce60979d36f51b3eff5f4984facdd0f3fd68b3fcab822d4474869199378e80dd90ab6c3b01d48335fe16226de25efc": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53282.0
  },
  "aa4b821fa76bab5ed5168c144dbc05a808851da405d2345f39d7ffc70004517a93e8cf86b02446c7b4920d10612ce129": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 63500.0
+ },
+ "ab1364d6bf8e18159b6e3ea05a3baa915271f2a797006c5cab351cef944029f931d9d41bec3fbcfe4f379901df03f2ac": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 49988.0
  },
  "ad44e0584c5132be2b67c61eb637de0fd7caec5c8b473f6c83ae0521fec6e3ebc843c8b23234c0899e1268a5f3559228": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56900.0
  },
  "ad546ec2c2c67a12daaa8fa8f89f450f14c37c997e0a61b75a5521d2acfc5b7e8802c546da00db505494cca15ce87e69": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 50680.0
  },
  "ad808584e8327fea873697cb5c23e6d0d9258fd48f57dc876405ffe4468853d0bd8c99b205162144f93f1aa08c16c56b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 77998.0
+ },
+ "adfd0ec4ff90da4e93fa508966e1a07d562088e393ce01f4249a67854313dd18ef11b9f0c6df98af51ac0925dfa1e0e0": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 35998.0
  },
  "ae245858e882617172420148548d698bf93f7dbf580d032c7124980700c64e261ed38712a24b4989a28722328939df98": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 87920.0
  },
  "aea9703dead8fcaacacf907bfc36247f691119b471251a87bb1ac8d8eddca04390be780cf3525e6936f9d546eafea565": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 37400.0
  },
  "aeb7376ed03da116beb63eb1dbd73bfec1d9b58e674b5ce57297dfe39a2bbaed2b0847f0428742a99d8a1078db7018bb": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 29419.0
  },
  "aecd58b6c8abb8bb70b4e79bb944d34f5dc159c552a248ea4d4fed99a247348d2e9a506bb6b0636541dc772addab8abf": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 63099.0
  },
  "af74728bcb62aca5f7c23dc7680ea174d15d9547ecffe0b9017b760d8e7120784142b3a1e96d77150726634438504f03": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 79885.0
  },
  "b1c2fe7e0c30fe9f3d81d4a7be20e9c7c5dd7d8e733380836e3933e9c9e4de0560f79ca8ab8fe840b021101f23d98581": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 48739.0
  },
  "b1dfe4237cf18b285d08ac79253f0f9b05719f27b14b984ee6899b77a48e3ff76c5e7c106fec5606918c5da9541e37e5": {
@@ -1496,18 +1641,18 @@
  },
  "b2f4645f337832eb8e5d12ef4bafb1d022d31b925c504625f9c9f993ba6a08f49c6a21a453e41529dba04b156bb0b857": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 35900.0
  },
  "b3c6afa7772bac0ca38240b46ad2c2a498918c371897ab78498e2692a73f7e26eef2f2e9372a5d6826a65229870d5667": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 45299.0
  },
  "b3eb892f0e82f9bc25758339fc4531cf8c0b23d305d3bb0e02bd89ad08774dd72dcca1fccf18702c2f65b883d4b89e02": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 31531.0
+  "last_seen": "2026-12-23",
+  "price": 31031.0
  },
  "b4638939c5a6be2823eaf177f490033b7f17464ebb47ca430938be3a3325480ae865cf155cc309a1b4f94c30d73fa1bb": {
   "first_seen": "2026-12-20",
@@ -1516,7 +1661,7 @@
  },
  "b47e7908a82b76484a83e13b25fe3c6e67d6800d309e9418314d42ea3b2ec3c4a3218cd65f1f77599c8e716090d8b6fa": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 32591.0
  },
  "b493701a7dc77e4f0feb7bde84f6b09e21c19ec72f64619ca7db9480f9a1832494f01f21c4b4cb43e50bc129d96364c2": {
@@ -1526,7 +1671,7 @@
  },
  "b558da13b33fbc57afebf015752d9f57b8632b5485848fed14e19c3e8f7aaa87847ba76d43534c852bebc9e41c6391be": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 42499.0
  },
  "b5ed67b54f25b2f442df97ad5baf9fd0afaded57e615f2acb0c65773a3495fa2daddf484f87fef8cee3452698e587253": {
@@ -1536,27 +1681,27 @@
  },
  "b611b408e11d6f7a6d247725eff3c6e11802ff567970a75888b0b41d09ba104e70e38c193dc32f07e93c3e2c58f6a34a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 34762.0
  },
  "b629ea79ea36f5ba4b21160bb4abb5d7132000155b9188f8946e15692b4c4df051191cd3c1972c9aa9099ab6befd55a7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 49500.0
  },
  "b6da7b7729bbedab47c9adae1f93d3c80e60ea380753299e1479ae3210a0267d6a887a36309d5d900b825bb8e8a2c8c3": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 52500.0
  },
  "b7369bd8c0ae54d40f3010f77b052230139e424548a8c59f5698438cda6c2a20401210fba5ee59fce90da6ada2dfe31f": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 51000.0
  },
  "b79383f59180195d7587fe3279bc4ffb43cd85104743b679b6ba5cf5a742bddc284abf7f16056bf82c4393d565ab7e27": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 33558.0
  },
  "b794fef188202fee8df555d1e9accf843b8461129dc073c6c030069200332772e110b6a2c45420c3d437b71ed34435e1": {
@@ -1566,7 +1711,7 @@
  },
  "b8eeda6e14284a4e034178c906c9481cc65bfd61eecaf3f53f51e66c7cabb340e209c32d718e8ab0bf0f8c1ce6dc79c8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 50900.0
  },
  "b92c2bc7c119e1041cde020d7732c0daf861a121dd42da3b539365cd08ecce0c4cfbb2367c296b42d0c414ed43f6f62c": {
@@ -1576,27 +1721,32 @@
  },
  "b937c3efaa4ece5d1220ffe7a5c9a3fac032ed72298f790f1e6697b64ac6ca46632677f76508e55debcaa32ee73b4ba8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53697.0
+ },
+ "b98bbbc173aa9ba263caa2b4a292dfee3dfb89491a7916cc71cae52771e7eb3cd6284faa4be907e0466501026c719af9": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 39995.0
  },
  "b9f3b18988ce5ec4d6060ca9e43d0e5eeaa140ac20f6201129f6e0b8cc494ed7b7f5502d814f5f9b4a9e7b992d2e1984": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 42488.0
  },
  "bba5bb6f91e5782b301216fc606fca723534d40df2e2c979ea64be7f958b6a361f616cfb2f62f871f85f8c2115da724e": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 43678.0
  },
  "bc2e312b4382e6e66de1db47e61aac6822db57e976fd5f377859e18ef55df1e5b0e6a9d3ae6a20a1eed0bc7c9f6606d1": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54973.0
  },
  "bd7a7174f4dffe705647673354363f4ee33eb3435bf70b3983768560466fd9fe990b06acd801937e5aac94e7b0c6a735": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 40199.0
  },
  "be4efb7c0308edd8eb232bc534be9edccda7493bbb2adbe9c906fcc35df6e6f79eecade9f7b500b5f0656650e62f6a64": {
@@ -1606,7 +1756,7 @@
  },
  "beb24ce365446c6488a0eddbed0fd0ffd5261dfeeb971e1cc1d0e4bb93fa161598c4f0d2dc1b1746150829256ab2fb98": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 31995.0
  },
  "beba8b1a94a5ff978a6d9cefb3d870775da42e5a295d11c1f1e931a7aba8b8026e6b351333070cc567a36834a82977f3": {
@@ -1616,22 +1766,27 @@
  },
  "c0944edf9da95d94a3d6e9e8b249b56e29931558536b8dc07152167eb9818cae2b4ec129eac483c747f98f7ab1be1745": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 69973.0
  },
  "c0d974ad38a6fb40c1ae0c64c6d1ea58ec3f4806f2cd27dbb25f208d708fda465ad701d2f468a8c6ff259bc98ed6a903": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 44355.0
  },
  "c142fa3fcc13a7d1874d42519a60d370407f4b6bd1c5a593b25b0be5ea75e693ec9e5e452fcfcc9f1274d0e123d3339b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 59650.0
+ },
+ "c21de7b3a649e59d8f5675589b60bd6da31c3eb3c7f6271d0b65a5378f7e6dd01e5fd89a93c0b3f7195421690e916ce3": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 28973.0
  },
  "c24a17cbe3030ef76b077e04a4eba5a795d2d9c79c4eb49879909a43476033045ff5d35786578eeb4694a0fdcf231f20": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 28964.0
  },
  "c2a73d69e71f80754880a5fe2c1574ae3a688d17ce01f6830df612454ca22e25dd8cf46b0f2a5c6c14e0a6864b7a88e8": {
@@ -1646,12 +1801,12 @@
  },
  "c3cfbddc2aa1dcf69a54e162d8162c836fb38b3724c619c713ca1ca0cd56eee6703259d37f1d26c139fae02d7753a847": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53888.0
  },
  "c412418a346ae03723e72b4679eb937396eca7888554821ea65ed75f69c7b954dfa5c91145dc9318a5099ef385261b8b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 40888.0
  },
  "c4291c4f4a5de52d7cd73074fe8e8714778e11feda295cb98c0e8fe8c472dc9c004ba80446e264363bfc3526a7cbaa82": {
@@ -1666,48 +1821,58 @@
  },
  "c533c8e1152326e92a9251bd625140b650f6e25d90742c6d953060f98fabef2e5323ccf70005dcb674d7a874aa51fed2": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 58888.0
+  "last_seen": "2026-12-23",
+  "price": 58777.0
  },
  "c6905779f2a3d7b6cf206f9575f5cb83997611e5bba14a0477f0acde999256dae2901abb3ce276e7ffdc65e7c4a5a185": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 38752.0
  },
  "c6afd5cc786cbcf7cde6184a5275f427dc8876991c958bbdc713eafea07b9ca15a0042aa8dca4e94602509d4276bf24a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 26900.0
  },
  "c71abd36c4b8c00f326aee16ee8d6240429af1aacbc22be3e28738656916502531ad3328d051913ba242704fc7e782bd": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54897.0
  },
  "c8950f938f66e43cb215d260c3990563b0115b14c13324e1bf3c53e268a4e7bff100e96e19568e011def9711acc59347": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 40998.0
+  "last_seen": "2026-12-23",
+  "price": 41588.0
  },
  "c91825f4eebed804d3a60e005f1b9cea9853fff48eca613fc12e4f361defbb3d11aab7ecb51380f51255564718a0db67": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 42998.0
  },
  "c949eb1fe83e2f3e63d7c57f1dbd47e21536eda238c8c247f73b244b62e3d6391107b8cd75e143f6c6d5f71869350fef": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 48031.0
+ },
+ "c9b550856b15a4f00354a7e91b4350e60931b5c417c5b42de3dff1a0e8afc5be7c1822d18ad7fb7f627e37845d84341a": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 46973.0
  },
  "cabf4adbaef700f931546673755ce8bf03fdd800ec5f4e3d341938177bbb5611c10da847f53fdf46a70b85e290887682": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 43031.0
  },
  "cb2bd78124c5a45f4d7f17b2dd8814d989608f404346cf7a2f17dc59abac82774f760c334fa8fd2a79e52514b163bb76": {
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-21",
   "price": 33973.0
+ },
+ "cc1fbbc7f4c0d1f26da7ad209ba0315e58d7644c2f3f748a2cdcf651ecc73b9bb358e558331b65efc77b1944a5b0e321": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 40427.0
  },
  "cd64d92198b1da4f7e7d43430770324a2564232d1ee2b7b5cb3b4824acc5794b9ac3d22b45288e5d6644355f00e6e66f": {
   "first_seen": "2026-12-20",
@@ -1716,22 +1881,22 @@
  },
  "cd81934020de9b3310899a115a2964cb0a700f83ac50579f0704aeffda4b48ef5abde36c8a695d8e84d101db32b91a3d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 35995.0
  },
  "cfe6ab87062dcee12a7f6ac6844334b7b58762da7be3beda02c350a05ab7e2aea6bb952c9ce977fb351d5163da2f1533": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 69888.0
  },
  "cffa6964c76fdd3f37271a19c155534bbc8222ab61355b8d673e47618eae73f32ac97d7249bf9e1a80c20b57038e94bf": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 60652.0
  },
  "d075ec5900049fad9a0927e17e23e793cfc2505a5653e58891856ddb210a481c78bec9fd104182cd80d43a7763d361ff": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 41812.5
  },
  "d0d890a5bf369c37b727c417a22e0fa885d6b5285e556afa21a40234a4c671ab2f6882e89d4d966009a006959fce9f53": {
@@ -1741,37 +1906,37 @@
  },
  "d13f8cca99631479cd1de58054c894205b36db14d6b3dd081d73985178b41922418984d076d2b4a6b4aba40e1a6a6a44": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 25479.0
  },
  "d16d5f67ffd3230226326a461ff0fe9f46f51c07adffa4860076393d1f987fa0b2cf152a8a3987e83246f3f6c342ba52": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 37499.0
  },
  "d2a800af79114145600649781721c05f7852ff72f7f2c2f5be3d28ca0e68cdf7df70568af2ec2a3eedf499f997f1b1c7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 42500.0
  },
  "d43ad572d721e2c311a1ce6b2455e0ba71749dea15dff04a524232631bf73a6b363b994542b8267b96ce615da13cdbd0": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 51070.0
  },
  "d4644c000d2e49c9c31ea9bcc0bae48024674a69faa1c5770c6ef50802229c6dc753b079cc4f9e23eff9f207fe68c045": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 63222.0
  },
  "d48f02d9cf19b7dc079f4e2284d691f7f2da5ca97e276eb36fedc797fca5b1a66c280a61998355e8495af67a2417b63a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 49500.0
  },
  "d4d4e2f2ee93f214bc88cbfcb9929cecfbcb6efd226cc31525a88f18072bce7bf586b1f3012b4baf26211468a895c95c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 30688.0
  },
  "d5272e1e734679f41025d83b0ba0fc502409d3e1ca16ba16018a65b0931bf46fe333b42fe49af4eb6e3c2b935a84aa34": {
@@ -1786,17 +1951,17 @@
  },
  "d5a67743e1971e8e3c88737bf8d4cf81c4df039a37bc1d8b6394c01db8ba584bdfdcf615d5791e71c0bbaae39ab246a5": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 44595.0
  },
  "d5e9902d26d8d1277cbea5b3b9d1e1db7a956ee1937576873bc8db1478860d645e5cdf85cbb19b7f66a31dbc03575123": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 37800.0
  },
  "d620f580eb057736da0673181213913eeb20c78053db1ae2c2f79eda0142a87aaec6ceed0d9e78482a7def251ac1434a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 43777.0
  },
  "d67cb95ca473630ac122e9cdd703c5f9fa595ea6608f21255d1d14d14bd92e4fe945d674b77337913cde160ea4eeec5c": {
@@ -1806,42 +1971,47 @@
  },
  "d722d2a13a54bcd5d3b3ca87779221f83fbbe06180981ea64a218f2309b69cf11b0c2033576be49cc38a4b3146253441": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 49973.0
  },
  "d749e65b2ea9fed079c149069582938fea71cd123dd64835317c125568e9c2d8494bc63a24289002ae7316271690aa25": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 34995.0
  },
  "d82df78f4c33bd213ba4ec03ecc0fb2e65113267bc11621cb9b5e97f702df23f0b9a55a93affa698be59237e95227c9a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 52998.0
  },
  "d8738d6325c72bda3e8798c0af403ea15254317cad2ce16cb762aff0dde9d42bccaa0f6a76cdf949f26349afb33ed711": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 55780.0
  },
  "d89b10a36e0c0234e00762e457b67dc06f207cd68abe80cdea1447aafecd19d46e0efc0b7384d6037477246eae53eb62": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 64800.0
  },
  "d8d315f8482d1d3b6e575926362bb76841820fafb4a4a46c763611d820c66042a28eb2f4edcf580a88aa965eddaa93ee": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 36588.0
+  "last_seen": "2026-12-23",
+  "price": 36577.0
+ },
+ "d8d83bf099af5d6523fd5c84c510ca780324f5393672d6b6b9ddeb67e7a50cf8cc49cbfe88902720b7325a791df0b2fe": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 35998.0
  },
  "d8f14b1f44c1e2d3a7d3dd6928f2c4f3055b254fcd1ddd7ad65dcb6fb01db7ef80ee79b8d135a9bea9fe057a7b3f30e6": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 67500.0
  },
  "d955f77be5e59ec6c0039857666e6cfcf275c37489b2ffd0d7b26056fde2fc54a0b6dd106ae60acbc8c522585a6c5c68": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 45222.0
  },
  "d96bdb0b6919bccb246239877f042390a0e5fec473dd3261c0b36ad9d66a8b3abcf325d352201e6c0624a013954f29d6": {
@@ -1851,22 +2021,27 @@
  },
  "d99fbf21e6fa9c2ae215c6fd45d12d396004bc4f95418b4fc02b7773b3adde11dd59c1c3d1cb002142ded303496e9bfc": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 48888.0
  },
  "da9bf03397c6ff2d26dcf352ce0b925b8d7ab7c8d6fcc72e3636a2caf4eb2984ae3dd3e787a7ff3db538a4eeab64ccdd": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 40558.0
+ },
+ "dc8edf90480ebeec1d12bce2a1e7fff7785e95db76fb04e8a597f9115c33e45f8590973d314416808f286ba7bc3c8888": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 29988.0
  },
  "dcffbef3f4d4000df5db9996d351f489292665a1379284bab42c942f97d23507124eea33bf8bc77aeb827119e2428d0e": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 50288.0
  },
  "ddd7a384cbfe2a536e4e56f7243123e95f060f2796406cc1fafc334ece00851843de7d6764f917a45a1c71e905b47df1": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 48695.0
  },
  "dfdb31e31f5b28006d1412bdbf5517dacb528347379a38f2c1a8d1fbd48e65b339579e8726d1ccadd0bc01824f47ec97": {
@@ -1876,12 +2051,12 @@
  },
  "e01830251f2f7808d5a46a05a56bdb50298eec8470409af4f902325cc3ffb778f7b737d15de0a79149bf3c2645fe74d7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 31822.0
  },
  "e290c1cce6c2b97442b049cf63e34fe471ffe97d3db01936e169ef85535a62af7b217044ff76bc5d5ef5d787f0d87953": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 25800.0
  },
  "e2e61d10835ef88a8946f6f9e8ec62fb1a6b55141bd4eb969480d81f2e888f1d500a1fb116936e19d920e2fd5eff25ad": {
@@ -1891,12 +2066,12 @@
  },
  "e39f945dd7e650cd46b3021be3e8bee152c3a468c3d76c9f391ce261ce6de9f71259529b2ff15aa396a7f9bc9651c75d": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 47900.0
  },
  "e41cafb3bc6db1345503ab0c7b7c9aee0eed3137157ee1b1696d57db42be681d57778c707eed1b708ba568cdd58e2252": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54899.0
  },
  "e45af4c905e46ac36b12f0adfd664501774b6874aa1cb0b4aa0c78d5633232ebd954a9ba5ab9f8d7e48254a3cd6a866f": {
@@ -1906,47 +2081,47 @@
  },
  "e68ad6c6c4ced057bc2977dcca0877d1e2e2b144efbcf286ccc8115ce22da5a36814b320b7dc0fb081c8e33901348880": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 49888.0
  },
  "e6b9017e3b7cb8640ddd66dd49b33abff8ac6b0fdf723d569d8e4833ab51879449397fc538a68f63c12a7e79b6998e6b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 45973.0
  },
  "e772387c982028a4c4b80c7e2deefa4ea1effdc1c5d06dffd4cccf9fcc3fd14a6e2be1231baab09230fd94a5676deb01": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 33995.0
  },
  "e7f7d0c35f569b086ee02150a5059e22db39ab9c7a5ab1e0b97f7d23f32fe72b5111b8edebc5a780612f602828d6c28b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 28500.0
  },
  "e8027881e15bd0565f177e3f6faf339fdfde6797d114490d29126f46bc19486a42889169ae71587bda7e20af2cb1536c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 32795.0
+  "last_seen": "2026-12-23",
+  "price": 32495.0
  },
  "e8094a53c2ae10bf4457911392401e4f86a00b3e242c2fbb37f377d4241cb7187141a53760dfcef36e032c2e21ddf3e7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 26973.0
  },
  "e82be0cf8eb1ba3c300a6e694bcaed492a060a65bfa074836f0ac727b7f0d36a6911979235a19a7f65d24667444fac8b": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 52588.0
  },
  "e83369b6948491771969150c25b9981a3e5e8eb422ee0394c5f252d70645a482c1d195bbe4e76ebbad3e9df2f3a23683": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 50388.0
+  "last_seen": "2026-12-23",
+  "price": 50377.0
  },
  "e86c04fe65122d7b206f02430c7d281e2b82fe7aabf32c47e48fbd773c3aeebe5cca15777c8422e8043a5f4ef916ad68": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 43100.0
  },
  "e8ce34bce5917f819e1e7a4735cba9e56166e2804dc2e9dde1ba132541664528902dc070eb9041578dc2e75af2896dde": {
@@ -1961,132 +2136,137 @@
  },
  "e9f31e136f9f93d30a14b3ff6254261285e393492dfa19fc5b09080faf8366258a87afd1a39888e2164c68903a7badb7": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 27778.0
  },
  "e9fefe3a1efbfc9c6f7dba15b7ce67cb27159f7bd88de6b11b780d237bf79a69de1bef61ce8abcc049b680533e3cd435": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 19995.0
  },
  "ea8e2c1be9db840fbf9a0c3b0f67b4a545dcc901175511018e10258a4528808645cfcd16e040bb03c9acca8c0bc6acb8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 53588.0
  },
  "eac5ee4984629748065224838951d404081f4711cfe388f3660870d9096cb750eaa4f83ec4f2a78f842f88c92e125d3a": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 39388.0
  },
  "eb4b19d96149824f6286773657b4bed3d465527deeca5e68841bf7316433478d64ba61ee27361670edb87f9540f508e8": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 54973.0
  },
  "eb6c9b24ec772c982c96a8546ae4b0664628027d6ffc2c3957f11f6c486ea501cebf211d072d03349e890fc4b9f00934": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 49488.0
  },
  "eb9f9c48cdde504ee5276f51ced2459b11437e061ce8943477d79559f45beefa456b7c07468f0c91671bd2377225a0fc": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 48973.0
  },
  "eba39ba514678f0517275faf45fe8ab000c42dd0b12231f4997735fbe3cdf81a2b8319e1b6c234f197cad49946af79be": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 20588.0
  },
  "efc9ccfa7aeba9f33caff0d53ee559fd634bfe7ce4cb6007e92a5410aea3033163760d35d58fb29803809e75fd3c6132": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 67588.0
  },
  "f1045ff0de31d20d958a54a5876246bff3679bbc87d2385ab47c4c341a093154ae1cbe4ddecfb6e55f4d79986445eb3f": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 77258.0
  },
  "f163a73a61508641597e8e8018a8ef11c984b4a5b9f95ec8efd34578f00eb8e9348c95b9747ac1f32e3409f3d4539e66": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 39588.0
+  "last_seen": "2026-12-23",
+  "price": 38998.0
  },
  "f1f1e868fa27c12e90e4520bc4ad12e5ceb8a089894020c9b3ecaf57ad65dd7e1b410242f180a2d5d397ac6423ff3324": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 40998.0
+  "last_seen": "2026-12-23",
+  "price": 40997.0
  },
  "f3951112dc395bc22382812e55be6525ad589a46e6b08d266127b08162c9c087b8051f2df094d4cb0aef02c84c7d1eee": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 46973.0
  },
  "f39f9d1625d68a1bee534b60d5196d637fe3efe4327cb4664b854235d78bd481338b9e7e842bb23ae09607f9cad596db": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 24973.0
  },
  "f47a83616677c595a0ce24eefc8c10dc59458ab1c0a07204d8df037a3747233ff1a17ebcb89d98650a5c5f0c714dc890": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 66031.0
+  "last_seen": "2026-12-23",
+  "price": 65031.0
  },
  "f4ac09300fb31da7ae508c0e96b025147e5d538b2be3718eeb689d642de78fe2dd0eabbe06c134be8ad6ab3b8d26b4da": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 56900.0
+  "last_seen": "2026-12-23",
+  "price": 56500.0
  },
  "f4d837066777557a64e7bc0caca92c968775d7a35b7319a57a58d86686e65d022709b3e78c0a2f3701f45e4a13e371e7": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 70988.0
+ },
+ "f4ee8b44f9f32c9234b5bf7e1ca58333fd027064b9118797028986be34104d14dba404485a5328086d0c2dcac65e5e6e": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 36288.0
  },
  "f5472e0861d03d7e923731165ab74d99d10db0be2d6b20a9f68c6052875a1c1ac31da154d3acfeba77521878ad6105ec": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 41500.0
  },
  "f569e1c55a5f8c73288386a76bd0fee1ff1380bd3abfa735493b3e81c38bffd613ea3ad8a8a7cbbcb33c60459db9a01e": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 65994.0
  },
  "f593876c123dd250fdbde4fd61b967e51c05a9c0dca311d3cc40021af0fd7f07feaff3914d859a10a213a2a20811dd6d": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 58159.0
  },
  "f5baa7f25ed6ddfdc7183abd26d2d1ceb3df1cbdfdccf869def46291a3170795fe7eb22d2e03d55369db81c975d96a4b": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 47988.0
  },
  "f61ee16bf73160881cdc4979d6803c4671d8d58b01c870f343acd8c9e3fd8fbf5e538e3466b45741212b726a3bb29a76": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 36250.0
  },
  "f66633c8fa6b66eb84bf503cd972e762abd8dcd00477613692aee472f76947a4ce1a9071eff24869a7545784db0002f6": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56973.0
  },
  "f7607778586a6061dc071672a32ebf70b3b0c163c6543bf1c7ff0a2e2ddabc34e138f8916f5d1f2f049ea7141a4e95c9": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 56588.0
  },
  "f793318dfb02e6adea988dbc0a5a15faacdfa96d09602123d6086db3e4ac782f5c6297964e1bb557af315eb80c50acc8": {
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 33488.0
  },
  "f7f3589d430d7f7537be12307e0532fa07aedd6986ece1ec383298135d0e3c48b79248e2268e2fdca64b784d15bb38f6": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 37588.0
  },
  "f80d772cd9994c9ed905124628faa6b6d065e12ca41e523fa13296e6806e495ed90663f1855f50ab98830a4100523ee7": {
@@ -2096,7 +2276,7 @@
  },
  "f8357a4e23ec7355cac3c8f13c166f7e66da962904b33b70ef4d7ca9071b69334d0b27fcf5f2317817cfd25868ba9d05": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 24278.0
  },
  "f9a904d1fe7c20f7d5299bcc22cec996080261218ee2cdb2d01e54e7c5461d9617a2672bf46f56ccda786a574365c050": {
@@ -2106,57 +2286,62 @@
  },
  "fa5fd6e73643bea7b0c325de68b7047869b31be3e3a6e9aa472b1c219bc5c0f0a0a782880e60f100b5efbdea14123042": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 55900.0
  },
  "faefc2700ad0a3584218b01db979969a2dddf7f5e0eb4f7d6c89984cf0e018cfbbbaffb06c3ce943427756d4194ebe14": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 36888.0
  },
  "fb4462fc520e7e9c53b9188b0989b4e1ba650ec0dd06bafabbfb4d31933232862b3db467eea10a49fabbced47adafec9": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 45427.0
  },
  "fc07cdfb0486c9592f2facddf56c59ae3860343f3f9573477014e72289463e3ea2e65fc4136beebf530c34f3e49b567c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 55499.0
  },
  "fc427beb69dba60019fcb9f0b8e3a2cc2415cffe6d5acdbfe67a216fc6223445efd389fe5e915c18edaaa8792bd1fb2e": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 55995.0
  },
  "fc45d7dba2686213b3ffea10e7116fc598e2d40ebaec9a6a386090280c49f522d599f1d4b6064b4da98965c725777c88": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 64999.0
+ },
+ "fc8d15ba45d44baa50edb77c2ff2134486bce2d03125b17fc460acee0f846ca34fd1a52de8753527b3b3b3c8b6b8564b": {
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "price": 55988.0
  },
  "fc974d2284f61398cb5b2715d55b22adcc82f1354805373f1ba10b5c4537dab8ba3041afce394e1aa97c3e5d8ddae369": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 38871.0
  },
  "fcdd57893408b9a0702a5a898a297302689e613f3e3e2ff76942c24beb55ba70c534d34858949a0aa14a3654a37eaf59": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 43973.0
  },
  "fd8e70edebb1dd98d252be1a0b31b4cc606b407507b5bfed609ca2a8cbcd929bc83f9bc05e31ad57fc813ae0058d327c": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 44888.0
  },
  "fe23ea7ba9547e3e419a7c6bec86df35300eaa7e1ee7ce2db071e1fc0ab6eab6568560316826a2e071421fdc63531434": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 21395.0
  },
  "fe81d2ddd46a847a65cd1c96923d9b620cefb721594b161e030bb0695b6bfe3559b0848d78eb0a8708469cb68d3963ce": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 41665.0
  },
  "ff07a0534f71c8bd34546bf6b47f6ec44037349015eea0eed94b6e9c56f5f76b78dcefc508f2c27255408e8415583038": {
@@ -2166,7 +2351,7 @@
  },
  "ff96c108499309a8bc75c94a39cc6705ca20a819ad6acab5358e6f230f65a8aee85200240b1e93bd0d2bc912f4d318a2": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "price": 39500.0
  },
  "ffb7dea25cf63ed7e852d8381f07982f68b84276bd3ec772715615adf4fec1fa7b46f6a4a395f7e747f490f3965e0a04": {
@@ -2176,7 +2361,7 @@
  },
  "fff10e14703f686c65c0cf105a4eeb299a89c00d1177a6fc116abbb018db5086e26f88c7d80a6b3b5e55fea55ceb7f67": {
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "price": 29388.0
+  "last_seen": "2026-12-23",
+  "price": 28888.0
  }
 }
