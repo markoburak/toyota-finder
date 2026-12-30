@@ -17,15 +17,6 @@
 "photo": "",
 "photo_count": 0
 },
-"012804217a94752471e9d501528abd101f33724c3eaa8e462d292345e046372c1af8f538eee3d17fcd6a160bcd5ea7b9": {
-"carfax": "https://vhr.carfax.ca/?id=qZwx1q/ZlkIieMoDinMyYRYJl4fggMR3",
-"dealer_text": "POWER DRIVER SEAT | HEATED FRONT SEATS | HEATED STEERING WHEEL | SOFTEX-TRIMMED SEATS | DUAL-ZONE AUTOMATIC CLIMATE CONTROL | POWER MOONROOF | SMART KEY WITH PUSH-BUTTON START | HEATED POWER MIRRORS | AUTO-DIMMING REARVIEW MIRROR | GARAGE DOOR OPENER | WIRELESS PHONE CHARGING | LED HEADLIGHTS | BLIND SPOT MONITOR | REAR CROSS TRAFFIC ALERT | SAFE EXIT ASSIST | BACKUP CAMERA | PRE-COLLISION SYSTEM WITH PEDESTRIAN DETECTION | FULL-SPEED RANGE DYNAMIC RADAR CRUISE CONTROL | LANE DEPARTURE ALERT WITH STEERING ASSIST | LANE TRACING ASSIST | ROAD SIGN ASSIST | AUTOMATIC HIGH BEAMS | PROACTIVE DRIVING ASSIST | WIRELESS APPLE CARPLAY | WIRELESS ANDROID AUTO | HYBRID | FWD Every pre-owned vehicle at MISSISSAUGA TOYOTA receives an exhaustive inspection including battery health, fluids, tire and brake wear checks to ensure peak performance. We offer a 7 day / 500km NO HASSLE EXCHANGE POLICY. WE WANT YOUR TRADE! Thinking about financing? Our finance managers specialize in negotiating approvals for every credit situation, and work with the industry's top lenders to find the solution most comfortable for you. Our FLEXIBLE TERMS and MULTIPLE FINANCING OPTIONS will make getting behind the wheel of your next vehicle a HASSLE FREE EXPERIENCE. Call us to book your appointment at MISSISSAUGA TOYOTA today. Our vehicles are MARKET VALUE PRICED every day to ensure you are getting the BEST VEHICLE at the BEST POSSIBLE PRICE! Mississauga Toyota has proudly served the community for over 34 years. Now, driven by Performance Auto Group, we're building on that legacy with expanded resources, exceptional value, and a commitment to five-star service. For information on any vehicle contact us and browse our online inventory. Would you like a custom video? We would love to send you one! Don't see the vehicle you are looking for? Let our professional sales staff find it for you. We understand that life is busy so if you need us to we will happily come to you to show you this exceptional opportunity. Don't miss out! MISSISSAUGA TOYOTA is driven by Performance Auto Group, southern Ontario's leading automotive retailer since 1964. You'll enjoy working with our friendly teams, who are always available to help you make an informed decision. Purchase confidently with our industry-leading transparency tools that provide unprecedented information about the history and condition of our cars. Drive with confidence knowing that we have the most rigorous inspection and reconditioning process in the country, handled by our team of factory-trained technicians. We invite you to experience the difference - at Performance Auto Group.",
-"drivetrain": "FWD",
-"features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
-"fetched": "2026-12-20",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/25437178-c45a-4475-9198-084125d50907_d091acd9-1720-4594-9f78-399e106d3189.jpg?w=800&h=600",
-"photo_count": 26
-},
 "0180f53cbe26a56e6910ff598e3913f00e0488a882b2738120936ac855f9ea8863bcbba5d3bad5508d7bf2296a5b23c8": {
 "carfax": "https://vhr.carfax.ca/?id=G7CClTc6KCkUfXG3GykH6uRIrDQi2Yrw",
 "dealer_text": "",
@@ -52,15 +43,6 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/5a55ca78-cdf6-420b-97d3-cbd5942dc238_fe2579d5-3de9-4b74-89a3-e955102e5826.jpg?promo=195d280a-c7ab-4dfc-975a-fd7eddaade9e_1&w=800&h=600",
 "photo_count": 32
-},
-"027a4e85d131e577fa1c9f371280fcc32b893da94895c8f135bab3f7dcff94a346bc8ee42b39ae8e74428ad9972713e4": {
-"carfax": "https://vhr.carfax.ca/?id=U4lnlFGmxH/CHEu3wRceSIW+1iqkAS+U",
-"dealer_text": "",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-28",
-"photo": "",
-"photo_count": 0
 },
 "03c8b6a3c6ac738b7872c11cf937f469212c1364537ad8cf5fc247b8d082b1f9f6bcd8ed1fea80e243105a28dfce75d0": {
 "carfax": "https://vhr.carfax.ca/?id=uVH81gKSnqix8C3bobrC9fDnoL4fdwmI",
@@ -134,15 +116,6 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/b62481a8-eeb4-450f-841e-1d568383e6ed_54b7ad18-abd5-4922-b1cf-baadeb5748e2.jpg?w=800&h=600",
 "photo_count": 11
 },
-"096ad10804d7176fe4f33950fb48cbf5484163b93c145701b61592a5317e6c7559a8a4e94c1aba77a9b4b8604aee7a45": {
-"carfax": "https://vhr.carfax.ca/?id=/5jtj3PvCpSE9uXrmnkuyFtIk94iJ8io",
-"dealer_text": "",
-"drivetrain": "AWD",
-"features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
-"fetched": "2026-12-28",
-"photo": "",
-"photo_count": 0
-},
 "09767a621a9271345c35b88dc77fb5d022593c18db01cee7c11e82e36e67dbd9dcfb30018cf247f47616a337094ecd1f": {
 "carfax": "https://vhr.carfax.ca/?id=9zFjOYcPpWd9iolpC4FwdYq/IDoLsaMi",
 "dealer_text": "",
@@ -205,6 +178,15 @@
 "fetched": "2026-12-20",
 "photo": "https://1s-photomanager-prd.autotradercdn.ca/photos/import/202509/2714/0926/54daa782-c3d4-4e1f-8c04-97b868a0d597.jpg?w=800&h=600",
 "photo_count": 30
+},
+"0f8196cd04b67524995c6c1f93045d1a95155c8ca96efc9f573f6ba92d2d18aa3cb13b0cfb6934e2673694e5c0da9ea3": {
+"carfax": "",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoad.Loaded, low mileage, accident free RAV4 XLE PREMIUM with moonroof, power tailgate, power driver seat and more!Our gorgeous Rav4 XLE Premium is the perfect family vehicle. It features a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient features including an 8 way power adjustable driver seat, a dynamic backup camera, heated front seats, dual zone auto AC, push button start with keyless entry and Smart key, a power rear door with jam protection, 17 inch alloy wheels, fog lamps, power moonroof, USB audio input, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, keyless entry, cruise control, and more!Safety is of the utmost importance and this Rav4 is equipped with all of the latest top of the line safety features - Pre-Collision System with pedestrian and bicycle detection, Auto High Beams, Dynamic Radar Cruise Control, Blind Spot Monitoring and Rear Cross Traffic Alert, Lane Departure Alert with Steering Assist and Road Edge Detection, and Lane Tracing Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"drivetrain": "AWD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/9caa3b71-722b-4ed9-acfa-d29479136a9d_318a4d51-b9fb-4293-aa8d-709fca1832b1.jpg?w=800&h=600",
+"photo_count": 20
 },
 "0ffa817263e5d8f95d6940a33a3eb690ff2a38f9f50b3a3f73e8eccfe8610e289cfcea02280b5e3ddd066f82d38ca08a": {
 "carfax": "https://vhr.carfax.ca/?id=xPlMyU7t2A1ZnNF5/yKX7UV6iWjtbyn2",
@@ -332,24 +314,6 @@
 "photo": "",
 "photo_count": 0
 },
-"173f559b3f17a91657b80d7be0873e301b660750cbe42e04ab2b9345191ca40f3205fef6eae63e8c2240606b276bb276": {
-"carfax": "https://vhr.carfax.ca/?id=5NKZfp5vVARB4CyypxUjW/xIzaaRX4BB",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLow mileage, accident free Corolla LE with backup camera, heated seats, and more!Well equipped with a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient options including an 8 inch display audio system with touch screen, a backup camera, heated seats, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, 16 steel wheels, wireless Android Auto & Apple Carplay, keyless entry, windshield wiper deicer, and more!Safety is of the utmost importance and this Corolla is equipped with Toyotas Safety Sense system - Blind Spot Monitor, Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, and Lane Departure Alert with Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!Along with legendary Toyota quality, durability, and reliability, the Corolla is exceptionally sleek, sophisticated, and fun to drive. With the Corolla, youll find comfort and versatility for all the roads ahead. Over 80% of Corollas sold in Canada in the last 20 years are still on the road today come see for yourself why!We offer a wide variety of finance and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "FWD",
-"features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
-"fetched": "2026-12-26",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/b90c6f92-02fe-4091-85d2-60f457d280ae_4b0c42ba-705e-414f-90e9-62db591a3824.jpg?w=800&h=600",
-"photo_count": 20
-},
-"17a739f3f563ea4a293167aff057132c95690bba41971adb76c0f29afaf972e62158bf8ee58c4f3b70eefd779a303c52": {
-"carfax": "https://vhr.carfax.ca/?id=BmGsYV/T8fc+Hb0IvpJK8xiQgXkO8xEQ",
-"dealer_text": "Thornhill Toyota Proudly Presents This White 2025 Toyota RAV4 with XLE AWD Package, Featuring an Ontario Safety Standards Certificate. ** [Equipment]: ** ~ Mechanical Specifications: > 2.5 Litre, 4-Cylinder, DOHC > Dual Variable Valve Timing with Intelligence (VVT-i) > Direct Shift 8-speed Automatic > Horsepower-net power: 203 > Total Torque (lb-ft): 184 ~ XLE AWD Package Key Features: > Wireless Apple CarPlay & Android Auto Compatibility > 8 inch Toyota Multimedia > Heated Front Seats > Premium Fabric Seats > 8-way power adjustable driver Seat > Dual-zone Automatic Climate Control > Heated Leather Wrapped Steering Wheel > Leather Wrapped Shift Knob > 7 inch Multi-information Display (MID) > Power Slide / Tilt Moonroof > Backup Camera > Push Button Start > Smart Key System > Power Rear Door > Multi-Terrain Select > 17 inch Alloy Wheels > Front Windshield Wiper Deicer > Power Windows with Auto Up/Down for All Windows > LED Projector Headlights with Chrome Bezels > Black Roof Rails > Heated Exterior Mirrors > Rain Sensing Wipers > Glove Box Lock ~ Safety Features: > Blind Spot Monitor with RCTA > Automatic High Beam (AHB) > Lane Tracing Assist > Lane Departure Alert with Steering Assist > Pre-Collision System (PCS) > Right/Left Turn Oncoming Pedestrian Detection/Braking > Left Turn Oncoming Vehicle Detection/Braking > Full-Speed Range Dynamic Radar Cruise Control *** TOYOTA CERTIFIED USED VEHICLE (TCUV) *** A Toyota Certified Used Vehicle (TCUV) Provides You Unrivaled Peace of Mind, Benefits Include: ~ Complimentary First Oil Change (6 Months/8,000 kms Whichever comes first) ~ 6 Months/10,000 km Powertrain Warranty & Roadside Assistance Coverage ~ 160 Point Inspection, Extensive Mechanical & Appearance Reconditioning Performed by Toyota Factory Trained Technicians ++ This Vehicle Comes Fully Certified with an Ontario Safety Standards Certificate, Detailed, and a Full Tank of Gas at No Extra Cost! ++ ^^ Call us now to check the availability of this vehicle and schedule your test drive today! Check out our Inventory, we have many similar vehicles In-stock. Visit our website to view the CARFAX report, 360 walkarounds, and Higher quality photos of every vehicle. ^^ >> Have a vehicle trade in? Not a problem. WE ACCEPT ALL MAKE AND MODEL TRADE-IN VEHICLES. We pay top dollar for your trade-in. >> 4.7 Stars Rating on Google with more than 6500 reviews.",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-24",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/a9a94eaf-2275-43a1-93ad-aaffb41b0383_56654fbd-b2cf-4c84-a73c-209375f255ad.jpg?w=800&h=600",
-"photo_count": 19
-},
 "18ec6a9d996bbba0b52b5e7be5f4ed6b8dd72c54faf186078975468ea6facb5d71cee420d200c0b627711b426fa65592": {
 "carfax": "https://vhr.carfax.ca/?id=qNdnD2XN8xYQTdcNfl0ubMw5fV53chji",
 "dealer_text": "Thornhill Toyota Proudly Presents This Black 2025 Toyota Sienna with XSE AWD 7-Passenger Package, Featuring an Ontario Safety Standards Certificate. ** [Equipment]: ** ~ Mechanical Specifications: > Toyota Hybrid System (THS) > Electronic On-Demand AWD > Direct Injection D4-S > 2.5 Litre 4-cylinder DOHC 16-Valve > Electronically Controlled Continuously Variable Transmission (ECVT) > Sport-tuned Suspension > Horsepower-net power: 245 > Seating Capacity: 7 ~ XSE AWD Package Key Features: > Apple CarPlay & Android Auto compatibility > 12.3 inch Toyota Multimedia > 2nd Row Long Slide Captain Seats > Sport SofTex Seats > 4-way Power Adjustable Driver Seat Lumbar Support > Heated Front Seats > 8-way Power Adjustable Drivers Seat > 4-Zone Independent Automatic Climate Control > Heated Leather Wrapped Steering Wheel > 12.3 inch Digital Gauge Cluster > Door Sill Protectors > Leather Wrapped Shift Knob > Auto-Dimming Rear View Mirror > Power Windows with Auto Up/Down for All Windows > Drive Mode Select (Sport, Eco and Normal Modes) > EV Mode > 18 inch Alloy Wheel (Dark Finish) > Black Roof Rails > Sport Front and Rear Fascia > Sport Grille > Power Slide / Tilt Moonroof > Premium LED Headlamps with Black Accents > Premium LED Rear Combination Lamps > Windshield Wiper Deicer > Backup Camera > Push Button Start > Wireless Charger > Smart Key System > Power Back Door with Kick Sensor > 2nd Row Sunshade on Sliding Doors > Power Sliding Doors with Kick Sensor > Advanced Rear Seat Reminder > Tire Pressure Monitoring System ~ Safety Features: > Blind Spot Monitor with RCTA > Pre-Collision System with Pedestrian Detection and Bicycle Detection > Auto High Beam > Full-Speed Range Dynamic Radar Cruise Control > Lane Departure Alert with Steering Assist and Road Edge Detection > Lane Tracing Assist *** TOYOTA CERTIFIED USED VEHICLE (TCUV) *** A Toyota Certified Used Vehicle (TCUV) Provides You Unrivaled Peace of Mind, Benefits Include: ~ Complimentary First Oil Change (6 Months/8,000 kms Whichever comes first) ~ 6 Months/10,000 km Powertrain Warranty & Roadside Assistance Coverage ~ 160 Point Inspection, Extensive Mechanical & Appearance Reconditioning Performed by Toyota Factory Trained Technicians ++ This Vehicle Comes Fully Certified with an Ontario Safety Standards Certificate, Detailed, and a Full Tank of Gas at No Extra Cost! ++ ^^ Call us now to check the availability of this vehicle and schedule your test drive today! Check out our Inventory, we have many similar vehicles In-stock. Visit our website to view the CARFAX report, 360 walkarounds, and Higher quality photos of every vehicle. ^^ >> Have a vehicle trade in? Not a problem. WE ACCEPT ALL MAKE AND MODEL TRADE-IN VEHICLES. We pay top dollar for your trade-in. >> 4.7 Stars Rating on Google with more than 6000 reviews.",
@@ -403,6 +367,15 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/b6b1c724-df0a-4ce3-8c01-6450ca3c1f83_634afceb-74ac-4224-b42e-19d87a815255.jpg?w=800&h=600",
 "photo_count": 20
+},
+"1da10f8b0420405e3dfb2fcf15b4f432b480be0d73210605f333377528f1c1d1bc773da5e88ac95c546fdf3e7ed387af": {
+"carfax": "https://vhr.carfax.ca/?id=0OlTkAMvPc46nm1ysc4Hu98OpugmflTn",
+"dealer_text": "",
+"drivetrain": "4WD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
 },
 "1e25491880c0477fc5c620857ea75310c5250d509f4ae4c29aadf371e7e6cb4a51900d836cd7bdbde60d542fe38c836c": {
 "carfax": "https://vhr.carfax.ca/?id=gKdLc5gnIDpJYvOo2HlT4XD5Veq8yugs",
@@ -557,6 +530,15 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/83957242-dc52-4c11-89d1-e66d8f78f726_9048f37c-deb9-4a08-b37a-c8233a777afe.jpg?w=800&h=600",
 "photo_count": 22
 },
+"248a98c1719271d59de0be22d15f548c8870cbc6d9072fde788931ddeb20f4a83ad089dc8f7cdecbdaa15c1be5dcd6c4": {
+"carfax": "https://vhr.carfax.ca/?id=7kacVd9oR6Hq9oa/Mp22VnP08sKUgL8K",
+"dealer_text": "",
+"drivetrain": "4WD",
+"features": "blind spot monitor with rcta | road sign assist (rsa)",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
+},
 "248b4c97730c786af99db24ffc0da9c10b85e6ebd2ca508f4864997534daba7de1c6f65e5be74213a69cbb44e09e3543": {
 "carfax": "https://vhr.carfax.ca/?id=49mAXry/jcHRVAKeYBrvupRkv22sMDlW",
 "dealer_text": "",
@@ -710,15 +692,6 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/a07bf2e3-fb7b-405d-8f18-4cc7e48440fa_659437db-549f-45a7-a7ae-742040f77ad1.png?w=800&h=600",
 "photo_count": 2
 },
-"2cc7b4a40f9a4947c29e6370bd7814ab699f284808e348efaf9a747b6483f1e0acf9a2d790cd6f8f93604a57e4cf7ec7": {
-"carfax": "https://vhr.carfax.ca/?id=ckPkxs19za+F7JfQ1PrkcQLKfVbqMxFQ",
-"dealer_text": "",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-28",
-"photo": "",
-"photo_count": 0
-},
 "2cf33a835e11e0060269d7e2cf6c6ae8dd1415265cd8ad07604b58ed394c99cd38b8842c05ebc7a35cd04be5d1a20d7b": {
 "carfax": "",
 "dealer_text": "",
@@ -727,15 +700,6 @@
 "fetched": "2026-12-20",
 "photo": "",
 "photo_count": 0
-},
-"2e757edf5d0870a7a1b78dc782c919d716d0a26fec68f1816183f72eb011ddc29e94a4e10976411bafa003561387265c": {
-"carfax": "https://vhr.carfax.ca/?id=gnsRQbzPnwr9Nv5IZ5sDTMNEezfmkZpp",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoad.Loaded super low mileage Prius Plug-In XSE PREMIUM with Panoramic View Monitor, 8 Speaker JBL Audio, and more!Our beautiful Prius Plug-In XSE PREMIUM features a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient features including 8 Speaker JBL Audio, 8-way Power Drivers Seat w/Memory, Rear Heated Seats, Power Back Door, 1Digital Key, Advanced Park, Panoramic View Monitor, Camera Washer, 12.3 Toyota Multimedia, 19 Alloys, SofTex Seats, 6-way Passenger Seat, Rear Heated Seats, Smart Key (Driver, Pass, Backdoor) and Push Button Start, Wireless Charger, Traffic Jam Assist, Glass Roof, PKSB, 8 Toyota Multimedia, Heated Softex Steering wheel, Smart Key and Push Button Start, Rain Sensing Wipers, Toyota Safety Sense 3.0, Blind Spot Monitor w/ Safe Exit Assist, Front Cross Traffic Alert, Driver Monitor, Lane Change Assist, Traffic Jam Assist Capable, and more!Wow! low mileage Prius Plug-In XSE PREMIUM with Toyota's Safety Sense 3.0! Safety is of the utmost importance and this Prius Plug-In is equipped with all of the latest top of the line safety features - Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, Blind Spot Monitor with Rear Cross Traffic Alert, and Lane Departure Alert with Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "FWD",
-"features": "road sign assist (rsa)",
-"fetched": "2026-12-28",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/28f0f171-04d4-426d-b7ec-a0b9db04b3c3_601b8b0c-f121-46ad-8201-ae7bb55aaec2.jpg?w=800&h=600",
-"photo_count": 20
 },
 "2ee802cdded0389901c0e4eb57ff6d750492aca08582bab15e8d610fc0faffba93fb7b80e9c4dcdeaba8a17d17c719ac": {
 "carfax": "https://vhr.carfax.ca/?id=dpSIa+e9HX3O8lgpHuntd4DFFqRo8fsl",
@@ -773,14 +737,14 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/356df7cb-03f8-491f-9c3c-5d63b191747f_d13834a9-11f9-410d-9248-85d5fd4effc3.jpg?w=800&h=600",
 "photo_count": 20
 },
-"309fd3b7943072157b8e303959b310ba05b37bd1211b0e3908e26985afd8bce996dacc915536dace6e66242babb7f027": {
-"carfax": "https://vhr.carfax.ca/?id=z6ieXVvmocLEElPA9qmv09M4vloDoK3U",
-"dealer_text": "",
-"drivetrain": "AWD",
-"features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
-"fetched": "2026-12-29",
-"photo": "",
-"photo_count": 0
+"30e28a99feabe48808a84e2a6aab83a524ac6d0ca782e58883837f74554fbb6b5104985e1f8075bfdc110b487194f778": {
+"carfax": "https://vhr.carfax.ca/?id=vHt8OKcLjkdYgu1PBJGHYcYidmbfHOPo",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLow mileage plug in Prius Plug-In SE with backup camera, Safety sense and more!Well equipped with a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient options including 8 Toyota Multimedia, Wireless Android Auto & Apple CarPlay, 6 Speakers, 17 Alloy Wheels, Fabric Seats, 6-way Driver & Passenger Seats, Heated Front Seats, Heated Softex Steering wheel, Smart Key and Push Button Start, Rain Sensing Wipers, Toyota Safety Sense 3.0, Blind Spot Monitor w/ Safe Exit Assist, Front Cross Traffic Alert, Driver Monitor, Lane Change Assist, Traffic Jam Assist Capable, and more!Safety is of the utmost importance and this Prius Prime is equipped with Pre-Collision System with Pedestrian Detection, Lane Departure Alert with Steering Assist, Dynamic Radar Cruise Control, and Auto High-Beams. Please come see us for a test drive wed love to demonstrate these features for you!We offer a wide variety of finance and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"drivetrain": "FWD",
+"features": "road sign assist (rsa)",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/5c539dc7-ee9b-411c-bc06-3ad137b65e38_608ff7fe-e982-4e7b-86d4-f84e80f93bf0.jpg?w=800&h=600",
+"photo_count": 20
 },
 "314ee5d5de9c1cf5e7c0c48c6bed7640b3f3baf73aaa0bc2fcb2b9a91bca3778df659a01a5b0ceaff6cf08874a3eaf0b": {
 "carfax": "https://vhr.carfax.ca/?id=TqJ2vGBWIQ3hqZOfMLtQMPajzp8q6X83",
@@ -854,6 +818,15 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/4aa9c780-738c-4157-ad3b-852c92ef6bec_4ff40b4d-6119-4545-a80d-06c89720f23d.jpg?w=800&h=600",
 "photo_count": 21
 },
+"367b8bd9d4e5bf43280b9b2ac236636c2ccf1db58a3f41f7984721d394484a9c7de7a699c10cf8d0b72a12ce84b915ab": {
+"carfax": "https://vhr.carfax.ca/?id=/JwJsezRLRLzPzR6MQcT1JptDn1Ntyfk",
+"dealer_text": "",
+"drivetrain": "AWD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
+},
 "36acacaebf165e4bc99cf32b2be38b3e3c93e6b67e98e1f0f73ae90448ce652a8be53513d960fd12a0cdd72b9456b7a4": {
 "carfax": "https://vhr.carfax.ca/?id=F0uuYee3ewkdaG2wrCPJtVozVQgFb7WX",
 "dealer_text": "WE DELIVER! ASK FOR DETAILS",
@@ -862,15 +835,6 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/73e78df7-dad1-435f-9511-8b5e5e099eba_21ed9c8f-4d49-4c58-ac87-d8e952381c27.jpg?w=800&h=600",
 "photo_count": 16
-},
-"36d907a1ec0a050222ddc7cea18a3dfeadb37a43a9e3da6798f3aa86e964438638124858fc4f9f5ade1df5a26816edda": {
-"carfax": "",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadNEARLY NEW 2024 COROLLA CROSS LE AWD! With heated seats, smart key entry and more!Safety is of the utmost importance and this Corolla Cross is equipped with Toyotas Safety Sense system - Pre-Collision System with pedestrian and bicycle detection, Auto High Beams, High Speed Range Dynamic Radar Cruise Control, Lane Tracing Assist, and Lane Departure Alert with Steering Assist and Road Edge Detection, Intuitive Parking Assist with Auto Braking. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!Well equipped with a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient options including a 2.0L engine, a huge 8 inch display audio system with touch screen with wireless Android Auto and Apple CarPlay, 6 speaker audio system, 17 inch alloy wheels, push button start with Smart Key, a backup camera, heated seats, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, cruise control, and more!Along with legendary Toyota quality, durability, and reliability, the Corolla Cross is exceptionally sleek, sophisticated, and fun to drive. With the Corolla Cross, youll find comfort and versatility for all the roads ahead. We offer a wide variety of finance and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "AWD",
-"features": "-",
-"fetched": "2026-12-29",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/20a30678-7abc-49ff-83d7-c0617adee8ce_6f7de92d-8326-4f0f-9b9f-255d89cc5a78.jpg?w=800&h=600",
-"photo_count": 20
 },
 "37010075a23c8ca7bf7637679fcf2042a0bed80df794ec2d71e6580448a4f6df5b7771f5a1de198eafcdeab02260ab6b": {
 "carfax": "https://vhr.carfax.ca/?id=wDmXvXZPr7ecgeyzds1rBNX69wbuQGsg",
@@ -935,15 +899,6 @@
 "photo": "",
 "photo_count": 0
 },
-"3d87316ff24df852d59ad504d83edc8990cb3d901d2aeb2700256f77db167d133d5e89a652f352f79949e51162f283b9": {
-"carfax": "https://vhr.carfax.ca/?id=IiqT5h0SZtktWs1c0ISFc1zIEvoR7IYf",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLow mileage 2024 Corolla LE UPGRADE with blind spot monitoring, heated seats, and more!Well equipped with a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient options including an 8 inch display audio system with touch screen, a backup camera, heated seats, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, cruise control, 16 alloy wheels, wireless Android Auto & Apple Carplay, keyless entry, windshield wiper deicer, smart key w/ push button start, leather heated steering wheel, power moonroof, wireless charger, and more!Safety is of the utmost importance and this Corolla is equipped with Toyotas Safety Sense system - Blind Spot Monitor, Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, and Lane Departure Alert with Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!Along with legendary Toyota quality, durability, and reliability, the Corolla is exceptionally sleek, sophisticated, and fun to drive. With the Corolla, youll find comfort and versatility for all the roads ahead. Over 80% of Corollas sold in Canada in the last 20 years are still on the road today come see for yourself why!We offer a wide variety of finance and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "FWD",
-"features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
-"fetched": "2026-12-29",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/868cd68c-c34c-4ffd-bffd-4eef01756796_1edf5454-2a54-445f-92c3-c5c3a9472317.jpg?w=800&h=600",
-"photo_count": 20
-},
 "402b83c9f45f4de73be44362335ccb6ec78c7ee0bd729fe6adaead64fda4e1f0a3e01129f8c10cdc8abc5fc852d45ebb": {
 "carfax": "https://vhr.carfax.ca/?id=jLL1NkSJnHT/AMiqhtK1GNdcu/V6rsN1",
 "dealer_text": "",
@@ -959,15 +914,6 @@
 "drivetrain": "FWD",
 "features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
 "fetched": "2026-12-20",
-"photo": "",
-"photo_count": 0
-},
-"40ca084c0a79d1a6e39b14a04e2a372fc7159b13930940459f5a68cbdea62e0c340115f1acde8262f3fc6b0b1241a8cb": {
-"carfax": "https://vhr.carfax.ca/?id=mcUShZjRkg2J33QoXWtS11QcJq4mFSbP",
-"dealer_text": "",
-"drivetrain": "FWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-29",
 "photo": "",
 "photo_count": 0
 },
@@ -1043,15 +989,6 @@
 "photo": "https://1s-photomanager-prd.autotradercdn.ca/photos/import/202509/2612/4439/fa23f1fd-01b5-4fe1-9cb8-86f00d3b9718.jpg?w=800&h=600",
 "photo_count": 29
 },
-"45e9484b305c74af76fde3bc0e762488c5bfae5a7b2c993e9b791f934ea931ba8f006528ee565769b1b9b96d2048d63b": {
-"carfax": "https://vhr.carfax.ca/?id=43SE+M1/u3nGxRPAO4mrvKqFc28C/hjn",
-"dealer_text": "",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-29",
-"photo": "",
-"photo_count": 0
-},
 "4683d0101d3e688ec77a9ebecbc71c2942c5738d639a8d08cd5f2bce93d1fb109f80dc195fb559baf7b7a5e1e9156f05": {
 "carfax": "https://vhr.carfax.ca/?id=DWciWB9vZaAC8qDePZMFjmvvvC7ydjkt",
 "dealer_text": "SUNROOF | HEATED FRONT SEATS | HEATED STEERING WHEEL | WIRELESS APPLE CARPLAY & ANDROID AUTO | WIRELESS CHARGING | BACKUP CAMERA | BLIND SPOT MONITORING | REAR CROSS TRAFFIC ALERT | ADAPTIVE CRUISE CONTROL | PUSH BUTTON START | POWER DRIVER'S SEAT | DUAL-ZONE CLIMATE CONTROL | AUTO-DIMMING REARVIEW MIRROR | TOYOTA SAFETY SENSE 3.0 | 2.5L HYBRID | E-CVT | AWD",
@@ -1085,15 +1022,6 @@
 "drivetrain": "AWD",
 "features": "blind spot monitor with rcta",
 "fetched": "2026-12-20",
-"photo": "",
-"photo_count": 0
-},
-"496456becb4375c63582233115bb4a36d5627c507660d10a6f16dd58d34741a89f8fa932dec863a70952f90b417fd2b5": {
-"carfax": "https://vhr.carfax.ca/?id=3OjfTYbVOlhxr16phncGsHa+bnD4onLv",
-"dealer_text": "",
-"drivetrain": "4WD",
-"features": "-",
-"fetched": "2026-12-29",
 "photo": "",
 "photo_count": 0
 },
@@ -1148,6 +1076,15 @@
 "drivetrain": "AWD",
 "features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
 "fetched": "2026-12-20",
+"photo": "",
+"photo_count": 0
+},
+"4ea495ac20851fdbfe48e462005e983363151bd7915eb5970b3dd8ebcaacebc3acc9ab0e1414e6720b6f2fe2feba5ebf": {
+"carfax": "https://vhr.carfax.ca/?id=KJoMHpSw/5koWFSoXV65gwAyPxif7F8+",
+"dealer_text": "",
+"drivetrain": "AWD",
+"features": "blind spot monitoring with safe exit alert | road sign assist (rsa)",
+"fetched": "2026-12-30",
 "photo": "",
 "photo_count": 0
 },
@@ -1214,6 +1151,15 @@
 "photo": "",
 "photo_count": 0
 },
+"5197ea5c40bdaf030156e87e170f2a75558f84e438aa6141b7d4ab1578239c9236f35b9b1e641ac1a5a467829ec54b6e": {
+"carfax": "https://vhr.carfax.ca/?id=2AberQrbU3qd00ORYEq5CmgjTOI68Wa0",
+"dealer_text": "",
+"drivetrain": "AWD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
+},
 "51de5ce9b59adc578b2a8a592d2bb58de178df26ec9ddee51545c6cb312c186fd5b1d38afbfba80fdd2dd1263d9f50fd": {
 "carfax": "https://vhr.carfax.ca/?id=TDnfhm9eGVaCz4Kf6+CiHeQ0xFW+/grq",
 "dealer_text": "2023 Toyota Highlander Limited Ruby Flare Pearl AWD 8-Speed Automatic 2.4L 4-Cylinder Certification Program Details: * 160-point inspection * Complimentary First Oil & Filter Change (6 months/8,000 km, whichever comes first) * Toyota Master Technician Certified * Warranty Honoured at over 1,500 Toyota Dealers in Canada and the U.S. * FREE tank of gas * CARFAX Vehicle History Reports * Financing Options Available – See Dealership Website for Details So don't wait to call Whitby Toyota to book a test drive today. Our team is professional and we offer a no pressure environment. Finding the right vehicle at the right price, we are here to help! Whitby Toyota has grown to become one of the most trusted sources of Toyota products & services in Durham region. By offering flexible financing, our team of professionals are equipped to serve you best. Our best interest is your satisfaction. Check us out at 1025 Dundas St W, Whitby, ON L1P 1Z1, or give us a call at your convenience. We'll see you soon! Please Contact Us To Confirm Pricing, Features, Odometer, And Availability Of This Vehicle. Although Every Effort Is Made To Provide Accurate, Reliable, And Current Information, We Provide No Guarantee As To The Reliability, Completeness, Or Accuracy Of The Information; And It May Be Subject To Change Without Notice.",
@@ -1249,15 +1195,6 @@
 "fetched": "2026-12-20",
 "photo": "",
 "photo_count": 0
-},
-"562c578aa9f973e608f5c3833ec20ffa5420c3b87452dec33acc31db46f62b1f30c101dbc119e9c67e15564b8000d29b": {
-"carfax": "https://vhr.carfax.ca/?id=uNJbOdKAdMwbOCxT0wPVKBrsw8PPRt/R",
-"dealer_text": "Why Buy From Us? At Performance Toyota, we’re more than just a dealership— we’re a destination for all your automotive needs. As your trusted Toyota partner in Niagara, we pride ourselves on offering a stress-free, transparent, and customer-first experience from the moment you walk through our doors. Whether you're buying new or pre-owned, our friendly and knowledgeable team is here to guide you every step of the way. We offer a wide selection of vehicles backed by flexible financing options and exclusive protection packages designed to give you peace of mind for years to come— covering everything from extended warranty options to tire and rim protection, and more. Our state-of-the-art service center is staffed with factory-trained technicians, ready to keep your vehicle running at its best with convenient hours and express service options. And there’s more to come— Performance Toyota is growing! We're proud to be building the largest Toyota dealership in the Niagara Region, with our brand-new, cutting-edge facility opening in early July 2025. This new space will offer an even greater selection, expanded service capacity, and a customer experience like no other. At Performance Toyota, our goal isn’t just to sell you a vehicle—it’s to earn your trust, build a relationship that lasts, and become a place you’re proud to do business with and confident referring your friends and family to",
-"drivetrain": "4WD",
-"features": "blind spot monitoring with rcta | road sign assist (rsa)",
-"fetched": "2026-12-20",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/4cc695d9-f866-4d7a-8ea2-5f593089e220_b10274d8-84ac-4630-88f0-92ff5e7d2031.jpg?w=800&h=600",
-"photo_count": 27
 },
 "570d646d136d4e17b828ffab537be232edf70d822cdacc14ed27af43e98ff95ff8afbb12634496faa40a730a432027e6": {
 "carfax": "",
@@ -1448,6 +1385,15 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/85d55bd2-748d-44e9-875c-d93eafb0d3a2_ea188f75-0553-4ccd-b269-b4eb5c375845.jpg?w=800&h=600",
 "photo_count": 14
 },
+"66fabf27e31a3c4383c9d2b5046ea35c17d5a53881114f773cdcd6138fffd1f9c34e5cacf5d300fd053acd758b4338d6": {
+"carfax": "https://vhr.carfax.ca/?id=J/ruQBERX1npRkjyp//f5xRaEbr8j8Q4",
+"dealer_text": "",
+"drivetrain": "4WD",
+"features": "blind spot monitor with rcta | road sign assist (rsa)",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
+},
 "68590e539a00dd162f55b905c19e553eba4f7a79e6605d87bc60ecf4f5dcc778403d65ad679b1b082b8302341780e9ec": {
 "carfax": "https://vhr.carfax.ca/?id=cjhLFBronMpfHY5yVF791TTnxKEdhMsC",
 "dealer_text": "",
@@ -1483,15 +1429,6 @@
 "fetched": "2026-12-20",
 "photo": "",
 "photo_count": 0
-},
-"6d095afddae743b6115f52c510590b7b8735db861825b4bb9c9405e1dade84611cb68d472d9b096f5b8c009c5af1deff": {
-"carfax": "https://vhr.carfax.ca/?id=iWC9M1bECxcFtQaygnFAgG4XXqaDBNMa",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoad.Loaded, ultra low mileage, accident free Tundra Hybrid CAPSTONE with 22 Alloy Wheels, Power Running Boards and Bed Step, and more!On our beautiful Tundra Hybrid you will find a user friendly interior with easy to operate controls, comfortable leather seats, and a long list of luxury features including 22 Alloy Wheels, Backlit CAPSTONE passenger-side instrument panel badge, Front Side Laminated Glass, Semi-Aniline Leather Seats, Power Running Boards and Bed Step, 14 Toyota Multimedia, Backup Camera with Back Guide Monitor, 9 Speakers, Toyota Safety Sense 2.5, Wireless Apple CarPlay and Android Auto Compatibility, Smart Key w/Push Button Start + Tailgate, Tailgate Release Bump Switch, Wireless Charger, 22 Aluminum Alloy Wheels, Power Running Boards and Bed Step,Panoramic Moonroof, Hood Badge, Tailgate Release Bump Switch, Black Mud Guards, Active Grille Shutters,Active Front Spoiler, Power-Adjustable Heated Exterior Mirrors, Memory Mirrors, Electrochromic Driver's Side View Mirror, Ventilated Front Seats, Heated Rear Seats, Driver Seat Memory System, Heated Front Seats, 10-way Power Adjustable Driver Seat, 8-way Power Adjustable Passenger Seat, 4-way Power Adjustable Driver and Passenger Lumbar Support, Ventilated Rear Seats, Semi-Aniline Leather Seats, Heated Leather Wrapped Steering Wheel, Head-Up Display, 12.3 Digital Gauge Cluster, and more!Toyota believes that no matter the destination, everyone deserves to arrive safely. Toyota Safety Sense 2.5 (TSS 2.5) offers an advanced suite of safety features standard on the 2024 Tundra! Toyota Safety Sense comes with features like: automatic high beam for exceptional night time visibility, sway warning system, an impressive Pre-Collision system with Risk Avoidance Emergency Steering Assisit, Pedestrian Detection, Cyclist Detection, Night Time Pedestrian Detection, Right/Left Turn Oncoming Pedestrian Detection/Braking and Dynamic Radar Cruise Control.We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to b",
-"drivetrain": "4WD",
-"features": "blind spot monitoring with rcta",
-"fetched": "2026-12-27",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/8062554f-dfe7-4262-b0de-ab28e5b1f597_698744cf-e630-4588-994b-0c86a8bff5a3.jpg?w=800&h=600",
-"photo_count": 20
 },
 "6d5977e56a43ab69f5d11d6708d2c013a419cff76110ddf97d670880f1cdc752db33ad777759de09b71f0e9091a051b8": {
 "carfax": "https://vhr.carfax.ca/?id=mUlEU1OD8Z5GibChUh3ojmN/npsK4ZeO",
@@ -1564,15 +1501,6 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/4614b2cc-369a-44d0-9501-38a68a098b70_4a4d4c4d-537f-4928-83f5-aa4f9e1533fd.jpg?w=800&h=600",
 "photo_count": 32
-},
-"75c59aad3459ca927cd3e86f11791b5386ec856d1b7fc523bbc463284fabb17c5c0508a9948ff300390a32a657b1e7eb": {
-"carfax": "https://vhr.carfax.ca/?id=wHwJRDLkT0abdZqC1cSuMRgSLxqStoX/",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLow mileage Corolla Cross Hybrid SE AWD with heated seats, alloys, and more! Our gorgeous Corolla Cross Hybrid features a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient features including a huge 8 inch touch screen display, Sports Heated Front Seats, 6 Speaker Audio System, 17 SE Alloy Wheels, Heated Leather Steering Wheel, Smart Key w/Push Button Start, Blind Spot Monitor with Rear Cross Traffic Alert, Tonneau Cover, and more!Safety is of the utmost importance and this Corolla Cross Hybrid is equipped with all of the latest top of the line safety features - Pre-Collision System with pedestrian and bicycle detection, Auto High Beams, Dynamic Radar Cruise Control, Blind Spot Monitor with Rear Cross Traffic Alert, Lane Tracing Assist, and Lane Departure Alert with Steering Assist and Road Edge Detection. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!Powered by Toyotas renowned Hybrid Synergy Drive, Corolla Cross Hybrid is as fuel-efficient as it is fun to drive. Youll get astounding fuel mileage in the city but you dont need to give up power. Thats because Toyotas Hybrid system is capable of operating in electric-mode only, gas-mode only, or a seamless combination of the two. The result is fantastic fuel efficiency and amazing acceleration and horsepower at highway speeds.The Corolla Cross Hybrid never needs to be plugged in it recharges on the go, largely through the regenerative braking system that transforms braking energy into electricity! 99% over the hybrid vehicles sold by Toyota since 2001 have never had their original battery replaced they are designed to last the life of the car. ***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "AWD",
-"features": "road sign assist (rsa)",
-"fetched": "2026-12-29",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/1398ebe4-698b-49ab-9493-cc7ca961bce4_1689514f-74c8-4a27-a760-a3b2febdf241.jpg?w=800&h=600",
-"photo_count": 20
 },
 "765e5cd1358b6c542490484403cd342c04519d0dc21dc93396f56f1a06ef5eca520ec31ec96c303730bdf0d5fbb680b7": {
 "carfax": "",
@@ -1700,6 +1628,15 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/be78bb7d-65cc-407e-b40c-ab77cb0644e7_d93c94c4-0ef1-4a06-a2e0-619a8f9a9a4a.jpg?w=800&h=600",
 "photo_count": 22
 },
+"7ff8faeb8599c572e65f6e11fdbdb29967d02eddcd9912695c409e49a6c0d75d93595f2bb09f1f7c8cc25aa49a713bcf": {
+"carfax": "https://vhr.carfax.ca/?id=Sf8haZClrSc8r92m4TOnw3RiB9TcDWqG",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle you'll love. Embrace the flexibility and confidence of leasing with OpenRoad.Well equipped fuel efficient Hybrid Rav4 XLE AWD with heated steering wheel, power tailgate, Blind Spot Monitor, and more! Our gorgeous accident-free Rav4 Hybrid XLE features a user friendly interior with easy to operate controls, comfortable softex leather seats, and a long list of convenient features including a huge 7 inch display audio system with touch screen, an 8 way power adjustable drives seat with lumbar support, heated steering wheel, power moonroof, a power tailgate, a backup camera, alloy wheels, push button start with Smart Key, USB audio input, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, keyless entry, cruise control, and more!Powered by Toyotas renowned Hybrid Synergy Drive, Rav4 Hybrid is as fuel-efficient as it is fun to drive. Youll get astounding fuel mileage in the city but you dont need to give up power. Thats because Toyotas Hybrid system is capable of operating in electric-mode only, gas-mode only, or a seamless combination of the two. The result is fantastic fuel efficiency and amazing acceleration and horsepower at highway speeds.The Rav4 Hybrid never needs to be plugged in it recharges on the go, largely through the regenerative braking system that transforms braking energy into electricity! 99% over the hybrid vehicles sold by Toyota since 2001 have never had their original battery replaced they are designed to last the life of the car. They are also backed by an 8 year/160,000km warranty.Safety is of the utmost importance and this Rav4 is equipped with Toyotas Safety Sense system - Blind Spot Monitor, Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, and Lane Departure Alert with Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you! ***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! 1-866-736-3112",
+"drivetrain": "AWD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/9bf7a321-8100-430d-9f2e-6f9cc667c75a_dc7a6028-60db-4b8e-adb6-d63f81b64029.jpg?w=800&h=600",
+"photo_count": 20
+},
 "80e969ff483f689846323013e8890df1ff80f9d8a49c24e66ea1c44f28b8760ad0eb63480b1cef31851b79f65773d7bf": {
 "carfax": "https://vhr.carfax.ca/?id=/JJu6uXm6XjMJz/Fg1kq7U3ntIV5r3MN",
 "dealer_text": "",
@@ -1744,15 +1681,6 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/725dbdf7-239e-4335-ba8c-77b523b82260_675a5160-8ee7-40b2-968a-41cc19842ff2.jpg?w=800&h=600",
 "photo_count": 10
-},
-"840c1a5b8fb50ef6105807380bae8d94f260692eb74e84fab65e675d2ce113c1b65a748a0cb77149b8d6544d557ab7c0": {
-"carfax": "https://vhr.carfax.ca/?id=MaszRuvMrvlIzfJjpVDoAHfa+Ni+rOCi",
-"dealer_text": "",
-"drivetrain": "4WD",
-"features": "blind spot monitoring with rcta and rctb",
-"fetched": "2026-12-20",
-"photo": "",
-"photo_count": 0
 },
 "84c6786a5b9d3690f1ab8dcad40834e808a9bcb731a58977e3fcc06b4d999cb0179189d193b37ad730cb2b34db0c2656": {
 "carfax": "https://vhr.carfax.ca/?id=zjoOLs3hqpIx3VNCFMZ3t8Ib+yOJQWZs",
@@ -1835,15 +1763,6 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/db9cecca-6eea-42bb-a1ad-f1e95bf6783a_2fb601f1-f071-4df7-a89d-44465affbc96.jpg?w=800&h=600",
 "photo_count": 31
 },
-"8834f415ae81835e575d19af7d1bb433c876a62e84633fc447899793fdab405cd574d6cba057e237b52853cc74080ae3": {
-"carfax": "https://vhr.carfax.ca/?id=Wraoqbu2mKADmPTZwHp+p282u8v2ZpR/",
-"dealer_text": "",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-29",
-"photo": "",
-"photo_count": 0
-},
 "8a2702125b066de01e296297c412df72cc103758d16f94d3bfee784fd0ea56e1eebc4e9005a002e1a1259d5a188e9dd8": {
 "carfax": "https://vhr.carfax.ca/?id=K3agCZnimVxHGPRf4glUQQq4nJsMqfEB",
 "dealer_text": "2022 TOYOTA RAV4 PRIME SE WAS BOUGHT AND SERVICED AT STOUFFVILLE TOYOTA, AND TOYOTA CERTIFIED! COMES WITH RUNNING BOARDS, 4 NEW TIRES, AND MORE!ALL STOUFFVILLE TOYOTA PRE-OWNED VEHICLES HAVE ZERO ADMINISTRATION CHARGE. SALE PRICE INCLUDES A 3 YEAR PLATINUM THEFT SECURITY PLAN, A 3 YEAR KEY & REMOTE COVERAGE PLAN, AND A 12 MONTH TIRE AND RIM PROTECTION PLAN WHERE APPLICABLE! ALSO, A 12 MONTH VEHICLE RETURN INSURANCE PLAN SUBJECT TO ELIGIBILITY ON FINANCE PURCHASES. ALL TRADE-IN’S ARE WELCOME! APPRAISER’S ON SITE.All our Pre-Owned vehicles undergo a full interior detailing and rigorous mechanical inspection so that you can have the utmost confidence in your purchase.2022 Toyota RAV4 Prime SE – Plug-In Hybrid • Premium Comfort • All-Wheel DriveIntroducing this well-equipped 2022 Toyota RAV4 Prime SE, finished in midnight black metallic with a refined black interior, delivering the perfect combination of electrified performance, premium comfort, and everyday versatility. As one of Toyota’s most advanced SUVs, the RAV4 Prime SE combines impressive plug-in hybrid efficiency with exhilarating performance and the legendary reliability Toyota is known for.Powered by a 2.5L 4-cylinder engine paired with Toyota’s advanced plug-in hybrid system and an electronically controlled continuously variable transmission (eCVT), the RAV4 Prime delivers an impressive 302 combined system horsepower. Enjoy responsive acceleration, exceptional fuel efficiency, and the ability to travel on electric power alone for shorter daily commutes when fully charged.Toyota’s Electronic On-Demand All-Wheel Drive (AWD) system provides enhanced traction, stability, and confidence in all driving conditions—perfect for Canadian winters, rainy commutes, and weekend adventures. With its elevated ride height, versatile cargo space, and sporty SE styling, the RAV4 Prime is built for drivers who want efficiency without compromising performance.Inside, the SE welcomes you with a premium, technology-focused cabin featuring comfortable seating, advanced connectivity, and a wide range of convenience features. Enjoy Toyota Safety Sense 2.0, a touchscreen multimedia display, Apple CarPlay®, Android Auto™, heated front seats, a power moonroof, and premium interior finishes.Key Highlights● Plug-In Hybrid Performance: 302 combined system horsepower with impressive all-electric driving capability.● Premium SE Trim: Sporty styling, upgraded interior appointments, and advanced convenience features.● Electronic On-Demand AWD: Enhanced traction and confidence in all seasons.● Exceptional Efficiency: Drive electric for shorter trips and enjoy hybrid efficiency on longer journeys.● Toyota Reliability: Advanced engineering backed by Toyota's reputation for long-term dependability.Factory Equipment & Notable FeaturesPerformance & Capability • 2.5L Dynamic Force 4-Cylinder Engine • Toyota Plug-In Hybrid Electric Vehicle (PHEV) System • 302 Combined System Horsepower • Electronically Controlled Continuously Variable Transmission (eCVT) • Electronic On-Demand All-Wheel Drive (AWD) • Drive Mode Select (EV / Auto EV-HV / HV / Charge / Sport / Eco / Normal) • Regenerative Braking System • Lithium-Ion Hybrid BatterySafety & Driver Assistance (Toyota Safety Sense 2.0) • Pre-Collision System with Pedestrian Detection • Lane Departure Alert with Steering Assist • Lane Tracing Assist • Full-Speed Range Dynamic Radar Cruise Control • Automatic High Beams • Road Sign Assist • Backup Camera • Blind Spot Monitor • Rear Cross-Traffic AlertComfort & Convenience • Touchscreen Multimedia Display • Apple CarPlay® & Android Auto™ • Heated Front Seats • Heated Steering Wheel • Power Driver's Seat • Dual-Zone Automatic Climate Control • Smart Key with Push Button Start • Power Liftgate • Power Windows & Door Locks • Tilt & Telescopic Steering Wheel • USB Charging PortsInterior & Utility • Premium XSE Interior Appointments • 60/40 Split Folding Rear Seats • Spacious Cargo Area • Multi-Information Display • Automati",
@@ -1861,6 +1780,15 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/8b490739-c151-4972-a3f5-d6de5fbd4379_063695f4-3895-42b8-a99d-99c00e7dd682.jpg?w=800&h=600",
 "photo_count": 27
+},
+"8b5641ff30bf74a43da243831cb4874592b23f789d75c4c3b16d044ace6ad8c3a5dce1b3e3cd7d77e25e6321ef4d8b54": {
+"carfax": "https://vhr.carfax.ca/?id=X3kazxSAKX1eApa6zU2Wf9nK1C+tkjPS",
+"dealer_text": "",
+"drivetrain": "AWD",
+"features": "-",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
 },
 "8cd6415e4f3c2712d7b9efaed4042094434b7a65a00a12345cfe47b99cb7a292b48645713610ba35dbe67a4401dc5f6c": {
 "carfax": "https://vhr.carfax.ca/?id=p1BXhcydxnxAVvyRsvEgLD/03stZLMkf",
@@ -1888,15 +1816,6 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/8f3719c8-8a63-4a18-8a12-5b20dc5a2ef0_147f3e2e-961c-4eec-bf41-c39b12cef91d.jpg?w=800&h=600",
 "photo_count": 28
-},
-"906208fbb820b1da9b16206b32c90d499ca2d3f27a69062e75092a3e213fbf33e1202e22debe9af223fd74cb57b5461c": {
-"carfax": "https://vhr.carfax.ca/?id=1eseYA5ChxmPjpRdQkEmgLJU01YuRMIK",
-"dealer_text": "Thornhill Toyota Proudly Presents This White 2025 Toyota RAV4 Hybrid with LE AWD Package, Featuring an Ontario Safety Standards Certificate. ** [Equipment]: ** ~ Mechanical Specifications: > 2.5 Litre, 4-Cylinder, DOHC > Dual Variable Valve Timing with Intelligence (VVT-i) > Hybrid Synergy Drive > Horsepower-net power: 219 > Total Torque (lb-ft): 221 ~ LE AWD Package Key Features: > Wireless Apple CarPlay & Android Auto Compatibility > 8 inch Toyota Multimedia > Heated Front Seats > Premium Fabric Seats > Dual-zone Automatic Climate Control > 7 inch Multi-information Display (MID) > Electric Rear Window Defroster > Front Windshield Wiper Deicer > 17 inch Alloy Wheels > Black Roof Rails > Parabola LED Headlamps > Power-Adjustable Heated Exterior Mirrors > Variable Intermittent Wipers > Backup Camera > Glove Box Lock ~ Safety Features: > Blind Spot Monitor with RCTA > Lane Departure Alert (LDA) > Lane Tracing Assist (LTA) > Pre-Collision System (PCS) > Automatic High Beam (AHB) > Dynamic Radar Cruise Control (DRCC) *** TOYOTA CERTIFIED USED VEHICLE (TCUV) *** A Toyota Certified Used Vehicle (TCUV) Provides You Unrivaled Peace of Mind, Benefits Include: ~ Complimentary First Oil Change (6 Months/8,000 kms Whichever comes first) ~ 6 Months/10,000 km Powertrain Warranty & Roadside Assistance Coverage ~ 160 Point Inspection, Extensive Mechanical & Appearance Reconditioning Performed by Toyota Factory Trained Technicians ++ This Vehicle Comes Fully Certified with an Ontario Safety Standards Certificate, Detailed, and a Full Tank of Gas at No Extra Cost! ++ ^^ Call us now to check the availability of this vehicle and schedule your test drive today! Check out our Inventory, we have many similar vehicles In-stock. Visit our website to view the CARFAX report, 360 walkarounds, and Higher quality photos of every vehicle. ^^ >> Have a vehicle trade in? Not a problem. WE ACCEPT ALL MAKE AND MODEL TRADE-IN VEHICLES. We pay top dollar for your trade-in. >> 4.7 Stars Rating on Google with more than 6000 reviews.",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-20",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/3a9bd35d-0a56-44c7-bf63-a65504b23597_c76b969d-5c49-4586-bab0-51ab67170b02.jpg?w=800&h=600",
-"photo_count": 19
 },
 "906f4ced52ca2af0ddacd072e9e89e78b6ce2216eb5b60c0bb7928d171cc21cb01b5e5c3923bb8b5562775264ec752a5": {
 "carfax": "https://vhr.carfax.ca/?id=KQWU14ppL+Lr4yurXuPZrg3zOHj9T/zo",
@@ -1963,15 +1882,6 @@
 },
 "950b7b0eb4d567c6256082ef34b3481734886f8bc82b90fc7a4378fb043ff8d9f681497ad3fe604fd0be269fe59bc985": {
 "carfax": "",
-"dealer_text": "",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-20",
-"photo": "",
-"photo_count": 0
-},
-"954f46a0320acf3608107ac9cf8e2574fbd263e33cb5855fdd76fe3a76eebf6d3e4fab2843637a4f8180bb8ad7dd709b": {
-"carfax": "https://vhr.carfax.ca/?id=7fA+jURHvW7eRrQUy8yRTPkCvvgRBDTm",
 "dealer_text": "",
 "drivetrain": "AWD",
 "features": "blind spot monitor with rcta",
@@ -2051,15 +1961,6 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/6c99ca22-1472-4842-9301-74fc646aff3f_6cc26dd8-6bf0-4a6c-8d6a-3d6abc719cc8.jpg?w=800&h=600",
 "photo_count": 11
 },
-"9955847d136e230be1209e3dc03883a8a3e405a227674faa4f64c6d23e59e5e3a015ad5dbc1ab4c585df7aee981a3b39": {
-"carfax": "https://vhr.carfax.ca/?id=h2YXNb7xhGCxNF1c78XnJlbmgfXIvZ6j",
-"dealer_text": "Thornhill Toyota Proudly Presents This Grey 2026 Toyota RAV4 Plug-In Hybrid (PHEV) with XSE AWD Package, Featuring an Ontario Safety Standards Certificate. ** [Equipment]: ** ~ Mechanical Specifications: > 6th Generation Plug-in Hybrid System (TPHS 6) > 2.5 Litre, 4-Cylinder, DOHC > Dual Variable Valve Timing with Intelligence (VVT-i) > Lithium-ion (Li-ion) Traction Battery > Shift Lever with Sequential Mode > Electronically Controlled Continuously Variable Transmission (ECVT) > Electronically Controlled Brake System ( AHB-C) > J1772 Vehicle Inlet Connector > Battery Capacity (kWh): 22.7 > Horsepower-net power: 324 > Max AC Charging Rate (kW): 7 > Est. Total Driving Range (km): 1015 > Est. Electric Driving Range (km): 85 > All Wheel Drive (AWD) ~ XSE AWD Package Key Features: > Wireless Android Auto and Apple CarPlay Compatibility > 12.9 inch Toyota Multimedia > 9-speaker JBL Audio System > Embedded Drive Recorder > EV Mode > Drive Mode Select (Sport, Eco and Normal Modes) > 4 USB TYPE-C Charging Ports (2 Front; 2 Rear) > SofTex-trimmed Seats with Blue Contrast Stitching and Fabric Inserts > Heated & Ventilated Front Seats > Driver Seat Memory System > 8-way Power Adjustable Driver and Passenger Seat > Dual-zone Automatic Climate Control > Leather-Wrapped Heated Steering Wheel > 12.3 inch Digital Gauge Cluster > Leather Trimmed Shift Knob > Door Sill Protectors > Auto-Dimming Rearview Mirror > Front Windshield Wiper Deicer > 20 inch Black Alloy Wheels > Active Front Spats > Power Slide / Tilt Moonroof > Roof Rails > LED Projector Low-and High-Beam Headlamps > LED Daytime Running Lights (DRL) > Vertical LED Accent Lamps > LED Rear Combination Lamps > Puddle Lamps > Power-Adjustable Heated Mirrors > Rain Sensing Wipers > Intelligent Clearance Sonar > Panoramic View Monitor (PVM) > Front and Rear Parking Assist with Automatic Braking (PA w/AB) > Digital Key 2.0 > Power Back Door > Smart Key System w/Push Button Start (2 Doors + Back Door) > Wireless Phone Charger > Card Key > Hill-start Assist Control (HAC) ~ Safety Features: > Driver Monitor Camera > Blind Spot Monitoring System (BSM) with Rear Cross Traffic Alert (RCTA) and Safe Exit Alert (SEA) > Emergency Driving Stop System (EDSS) > Automatic High Beam (AHB) > Dynamic Radar Cruise Control (DRCC) > Lane Departure Alert (LDA) > Lane Tracing Assist (LTA) > Pre-Collision System (PCS) > Proactive Driving Assist (PDA) > Road Sign Assist (RSA) *** TOYOTA CERTIFIED USED VEHICLE (TCUV) *** A Toyota Certified Used Vehicle (TCUV) Provides You Unrivaled Peace of Mind, Benefits Include: ~ Complimentary First Oil Change (6 Months/8,000 kms Whichever comes first) ~ 6 Months/10,000 km Powertrain Warranty & Roadside Assistance Coverage ~ 160 Point Inspection, Extensive Mechanical & Appearance Reconditioning Performed by Toyota Factory Trained Technicians ++ This Vehicle Comes Fully Certified with an Ontario Safety Standards Certificate, Detailed, and a Full Tank of Gas at No Extra Cost! ++ ^^ Call us now to check the availability of this vehicle and schedule your test drive today! Check out our Inventory, we have many similar vehicles In-stock. Visit our website to view the CARFAX report, 360 walkarounds, and Higher quality photos of every vehicle. ^^ >> Have a vehicle trade in? Not a problem. WE ACCEPT ALL MAKE AND MODEL TRADE-IN VEHICLES. We pay top dollar for your trade-in. >> 4.7 Stars Rating on Google with more than 6500 reviews.",
-"drivetrain": "4WD",
-"features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
-"fetched": "2026-12-25",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/8c593be1-a4fb-4f82-91c2-4a628d245867_67c2ca50-82e8-4733-adbe-eeb162d4a456.jpg?w=800&h=600",
-"photo_count": 21
-},
 "99fa229d19143c88a4045bc948657145e8b09613b99186b8e3b764a2b1d1cb20c88b0734aca5692b12f813ee6079ea89": {
 "carfax": "",
 "dealer_text": "",
@@ -2087,15 +1988,6 @@
 "photo": "",
 "photo_count": 0
 },
-"9c47218f89d537152acdde2044645a787ec4d94fdee7931b3fcfea1b362adf2631eb1178220b587afec575f6a4db5507": {
-"carfax": "https://vhr.carfax.ca/?id=c3W/Tvkm9HxnHDQYRJkQ+gosnu+sTdRG",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoad.Super low mileage Prius Plug-In XSE PREMIUM with Panoramic View Monitor, 8 Speaker JBL Audio, and more!Our beautiful Prius Plug-In XSE PREMIUM features a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient features including 8 Speaker JBL Audio, 8-way Power Drivers Seat w/Memory, Rear Heated Seats, Power Back Door, 1Digital Key, Advanced Park, Panoramic View Monitor, Camera Washer, 12.3 Toyota Multimedia, 19 Alloys, SofTex Seats, 6-way Passenger Seat, Rear Heated Seats, Smart Key (Driver, Pass, Backdoor) and Push Button Start, Wireless Charger, Traffic Jam Assist, Glass Roof, PKSB, 8 Toyota Multimedia, Heated Softex Steering wheel, Smart Key and Push Button Start, Rain Sensing Wipers, Toyota Safety Sense 3.0, Blind Spot Monitor w/ Safe Exit Assist, Front Cross Traffic Alert, Driver Monitor, Lane Change Assist, Traffic Jam Assist Capable, and more!Wow! low mileage Prius Plug-In XSE PREMIUM with Toyota's Safety Sense 3.0! Safety is of the utmost importance and this Prius Plug-In is equipped with all of the latest top of the line safety features - Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, Blind Spot Monitor with Rear Cross Traffic Alert, and Lane Departure Alert with Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "FWD",
-"features": "road sign assist (rsa)",
-"fetched": "2026-12-29",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/66af5ddb-33d6-474b-89c0-245bbf98da05_deb22f49-bb4c-4099-a4d0-69de5427d5b9.jpg?w=800&h=600",
-"photo_count": 20
-},
 "9cd49325783891c64715fe36dd1198522f6f8a844652fa50b4316910561b936f9e519e99b4459365e624f3464c8bd961": {
 "carfax": "https://vhr.carfax.ca/?id=z0GJIU5Ug3daL2/bzo5Rrx1O7dZzewlg",
 "dealer_text": "CHECK OUT THIS TOYOTA CERTIFIED USED VEHICLE! The 2022 Toyota Tundra CrewMax Platinum 1794 delivers premium full-size truck capability with a refined, luxury-inspired interior, making it a standout choice for drivers in Thunder Bay and across Northern Ontario. With its strong performance and upscale features, this Tundra is built for both hard work and comfortable everyday driving. Advanced towing and visibility technology includes Trailer Backup Guide with Straight Path Assist, a Panoramic View Monitor (PVM), and power extendable/folding towing mirrors, helping make towing and maneuvering more confident and controlled. The 400W cargo bed power outlet adds extra utility for job sites or outdoor adventures. Inside, the cabin is designed for comfort and refinement with leather seats, ventilated rear seats, a heated leather-wrapped steering wheel, ambient lighting, and a panoramic moonroof. The head-up display keeps key information in view, while rain-sensing wipers and premium triple-beam LED headlamps enhance visibility in all conditions. Additional premium touches include wireless charging, a 12-speaker JBL audio system, and active noise control for a quieter ride. If youre looking for a well-equipped, luxury-level full-size truck with serious capability, the 2022 Toyota Tundra CrewMax Platinum 1794 is available now at Wayne Toyota in Thunder Bay. *Vehicle wheel sets may not be as illustrated REMAINING ECP 2027-06-15",
@@ -2104,15 +1996,6 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/5ea8d8f9-be6b-4f53-baee-9cd6cc5c6931_b181e704-ad73-458b-8c26-7e618f1fb53f.jpg?w=800&h=600",
 "photo_count": 3
-},
-"9d5f41eceb40cf06ecd8a5e7e52f0fe85b829745d1bcd10f88ae9b6686189b0f32bb491ea84e3d1d2aac1cf24c37ac2b": {
-"carfax": "https://vhr.carfax.ca/?id=WABHSZpAHegl/qEfBbto0X3F7AR8IhTQ",
-"dealer_text": "Thornhill Toyota Proudly Presents This White 2023 Toyota Corolla Cross Hybrid with SE AWD Package, Featuring an Ontario Safety Standards Certificate. ** [Equipment]: ** ~ Mechanical Specifications: > 2.0 Litre 4-cylinder DOHC 16-Valve > Hybrid Synergy Drive > Continuously Variable Transmission (CVT) > Electric Parking Brake (EPB) > Electric Power Steering (EPS) > Horsepower-net power: 196 > Total Torque (lb-ft): 139 ~ SE AWD Package Key Features: > Wireless Apple CarPlay & Android Auto Compatibility > 8 inch Toyota Multimedia > Paddle Shifters > Heated Front Seats > Automatic Climate Control > Heated Leather Wrapped Steering Wheel > 4.2-in. colour TFT Multi Information Display > Rear Privacy Glass > Power Windows with Auto Up/Down for All Windows > Rear Window Defroster > Hill-start Assist Control (HAC) > 17 inch Alloy Wheels > LED Rear Combination Lamps > Bi-Beam LED Headlamps > Power-Adjustable Heated Exterior Mirrors > Backup Camera > Smart Key System w/Push Button Start > Tire Pressure Monitoring System ~ Safety Features: > Full-Speed Range Dynamic Radar Cruise Control > Auto High Beam > Blind Spot Monitor with RCTA > Pre-Collision System (PCS) > Lane Departure Alert > Lane Tracing Assist *** TOYOTA CERTIFIED USED VEHICLE (TCUV) *** A Toyota Certified Used Vehicle (TCUV) Provides You Unrivaled Peace of Mind, Benefits Include: ~ Complimentary First Oil Change (6 Months/8,000 kms Whichever comes first) ~ 6 Months/10,000 km Powertrain Warranty & Roadside Assistance Coverage ~ 160 Point Inspection, Extensive Mechanical & Appearance Reconditioning Performed by Toyota Factory Trained Technicians ++ This Vehicle Comes Fully Certified with an Ontario Safety Standards Certificate, Detailed, and a Full Tank of Gas at No Extra Cost! ++ ^^ Call us now to check the availability of this vehicle and schedule your test drive today! Check out our Inventory, we have many similar vehicles In-stock. Visit our website to view the CARFAX report, 360 walkarounds, and Higher quality photos of every vehicle. ^^ >> Have a vehicle trade in? Not a problem. WE ACCEPT ALL MAKE AND MODEL TRADE-IN VEHICLES. We pay top dollar for your trade-in. >> 4.7 Stars Rating on Google with more than 6500 reviews.",
-"drivetrain": "AWD",
-"features": "-",
-"fetched": "2026-12-20",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/04018492-9892-4767-ac61-52d5a2deeed0_fb1bd612-deca-481b-af39-286e5739043c.jpg?w=800&h=600",
-"photo_count": 19
 },
 "9dc1e5bccd747ff6bbe4b09f2d4c05c759f43c9f3757e98331ec1a6a662026a8f3a8800ac0e8ae0ec1be0cbbdfedca65": {
 "carfax": "https://vhr.carfax.ca/?id=xcIdzjHfbQKBipB7d0YMFlnZJ2L7/Y1N",
@@ -2131,15 +2014,6 @@
 "fetched": "2026-12-23",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/39be09b2-e91a-4aa6-bed5-522362337f82_0f188ab4-4af8-4522-9f38-1839d79ff5b6.jpg?promo=195d280a-c7ab-4dfc-975a-fd7eddaade9e_1&w=800&h=600",
 "photo_count": 10
-},
-"9fded475e8917769ec51e62a0b603a5733d150211369759fc9be3f5b0cfd69f7391c1463974db7f8d72a931dda7fe446": {
-"carfax": "https://vhr.carfax.ca/?id=sXppWdAa0iJBoqxvlAN0mJAayVpdS++C",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLoaded, low mileage, accident free RAV4 XLE with moonroof, power tailgate, power driver seat and more!Our gorgeous Rav4 XLE is the perfect family vehicle. It features a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient features including an 8 way power adjustable driver seat, a dynamic backup camera, heated front seats, dual zone auto AC, push button start with keyless entry and Smart key, a power rear door with jam protection, 17 inch alloy wheels, fog lamps, power moonroof, USB audio input, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, keyless entry, cruise control, and more!Safety is of the utmost importance and this Rav4 is equipped with all of the latest top of the line safety features - Pre-Collision System with pedestrian and bicycle detection, Auto High Beams, Dynamic Radar Cruise Control, Blind Spot Monitoring and Rear Cross Traffic Alert, Lane Departure Alert with Steering Assist and Road Edge Detection, and Lane Tracing Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-28",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/f9d858bc-0e2d-4d75-aca4-359b5a8e771c_ec2b645a-7c6d-43ec-874f-dc3b1cb6a0e7.jpg?w=800&h=600",
-"photo_count": 20
 },
 "a0034ada422e7def0e99cb16517412cc5dad5f83e4a11605415ff23d2356b22d20ca66605c0269fba0ecc532fa0a83c1": {
 "carfax": "https://vhr.carfax.ca/?id=zILsqfsK7T0YEDLFtpiXw02dyx0pVYKZ",
@@ -2168,12 +2042,12 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/dbfb2fd6-4de6-4154-8cd1-acbd31b54159_52a197c5-2293-4730-bcc9-d725bb935510.jpg?promo=9972b905-dd6f-4b6d-b6ef-f3403fa8096e_1&w=800&h=600",
 "photo_count": 34
 },
-"a192f167d544d6688bb4e1e225a136776e315a4026b68632992e18eff2737ec3a8719fe1b0dee4d14cb066732de36386": {
-"carfax": "https://vhr.carfax.ca/?id=JlJkNGj3Zt+BnL5TZRocCfkJYffesSNk",
+"a14e03ca0c30a8d156869fee920d2a9f59da466d29a0caa60d82f2f63c1318359b8838d79a7d3b1567904ce9d0b1e6c3": {
+"carfax": "https://vhr.carfax.ca/?id=oJkOiUSEKKhJm/m/vKDTTJycRnOJB9WE",
 "dealer_text": "",
-"drivetrain": "AWD",
-"features": "blind spot monitor system with safe exit alert | road sign assist (rsa)",
-"fetched": "2026-12-29",
+"drivetrain": "4WD",
+"features": "-",
+"fetched": "2026-12-30",
 "photo": "",
 "photo_count": 0
 },
@@ -2185,6 +2059,15 @@
 "fetched": "2026-12-24",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/c4fdeee0-b98a-4127-a7b4-e000c0c96981_07c7dad7-0e03-454f-be27-163acf8380e2.jpg?w=800&h=600",
 "photo_count": 19
+},
+"a38ef8a9ad85923b3538ed29e673809691ea96178d00e7dbceee61e98a9abb88d5766923ed35c609d525682d43220584": {
+"carfax": "https://vhr.carfax.ca/?id=roCTxS8tnVdhNEyd7BAG0nWoDlpS9qj9",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.Loaded Camry Hybrid LE with 17 Aluminum Alloy Wheels, 7 Display Screen, and more!Our beautiful fuel efficient Camry Hybrid LE features a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient features including 6 Speakers, 7 Display Screen, Dual Zone Automatic Climate Control, Fabric Seats, Heated Front Seats, :8-way Power Adjustable Drivers Seat, 4.2-inch TFT Multi Information Display, Power Windows, Steering Wheel Audio Controls, Cruise Control, Voice Recognition Controls, Multi-Information Display Steering Wheel Controls, Lane Departure Alert control, 17 Aluminum Alloy Wheels, Heavy Duty Rear Window Defogger, Keyless Entry with Hatch Release, Cruise Control, Push Button Start, Smart Key System, Overhead Sunglass Storage, and more!Safety is of the utmost importance and this Camry is equipped with all of the latest top of the line safety features - Automatic High Beams, full-speed Dynamic Radar Cruise Control, Lane Departure Alert, Pre-Collision System with pedestrian detection, Entune Safety Connect, Automatic Collision Notification, Stolen Vehicle Locator, Emergency SOS Assistance button, and Enhanced Roadside Assistance. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!Powered by Toyotas renowned Hybrid Synergy Drive, Camry Hybrid is as fuel-efficient as it is fun to drive. Youll get astounding fuel mileage in the city but you dont need to give up power. Thats because Toyotas Hybrid system is capable of operating in electric-mode only, gas-mode only, or a seamless combination of the two. The result is fantastic fuel efficiency and amazing acceleration and horsepower at highway speeds.We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"drivetrain": "FWD",
+"features": "-",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/b7ef7769-1ba0-43e5-994d-e1a127da493c_4beffea2-7c25-46bd-87a3-ae68e1d3b84d.jpg?w=800&h=600",
+"photo_count": 20
 },
 "a56279f36cc8d9b4e916a5d1e86765cb35a0ab0c13a9a5befcf3263023fb1fbd006d5759b7d55cc4fe9d556c38871ece": {
 "carfax": "https://vhr.carfax.ca/?id=0zdRYf7nsN3zwoPSI1H0UgfU7ESmQC7q",
@@ -2366,6 +2249,15 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/bca28767-dab4-4e43-89cd-969468b924ab_06671020-2d5b-4c96-8bd0-02675c8d9147.jpg?w=800&h=600",
 "photo_count": 19
 },
+"b3e148fcf7c2fa5d9c63cf3aa77023b8d3fe7d58eb70c6265fdbeb45bb0b496bd644f878d1e8e854ec106291738c73d6": {
+"carfax": "https://vhr.carfax.ca/?id=4ZCrqAUkdOu0ZJssHATfWyoHuH1/wKf9",
+"dealer_text": "",
+"drivetrain": "4WD",
+"features": "blind spot monitor with rcta | road sign assist (rsa)",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
+},
 "b3eb892f0e82f9bc25758339fc4531cf8c0b23d305d3bb0e02bd89ad08774dd72dcca1fccf18702c2f65b883d4b89e02": {
 "carfax": "https://vhr.carfax.ca/?id=6qkIUNXh9H2NgrF5NBG8FGRq8XIbV53g",
 "dealer_text": "Why Buy From Us? At Performance Toyota, we’re more than just a dealership— we’re a destination for all your automotive needs. As your trusted Toyota partner in Niagara, we pride ourselves on offering a stress-free, transparent, and customer-first experience from the moment you walk through our doors. Whether you're buying new or pre-owned, our friendly and knowledgeable team is here to guide you every step of the way. We offer a wide selection of vehicles backed by flexible financing options and exclusive protection packages designed to give you peace of mind for years to come— covering everything from extended warranty options to tire and rim protection, and more. Our state-of-the-art service center is staffed with factory-trained technicians, ready to keep your vehicle running at its best with convenient hours and express service options. And there’s more to come— Performance Toyota is growing! We're proud to be building the largest Toyota dealership in the Niagara Region, with our brand-new, cutting-edge facility opening in early July 2025. This new space will offer an even greater selection, expanded service capacity, and a customer experience like no other. At Performance Toyota, our goal isn’t just to sell you a vehicle—it’s to earn your trust, build a relationship that lasts, and become a place you’re proud to do business with and confident referring your friends and family to",
@@ -2492,15 +2384,6 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/890749be-b185-489e-b252-63ac123a3d41_f209760b-6241-4f83-b929-3957b156de73.jpg?w=800&h=600",
 "photo_count": 19
 },
-"bb7cb76ee95b5c36b73c334db897ae1d3775580e6a7efbd3cc5b360cb10927dd31ed87443b8da78b173fd73892e28afd": {
-"carfax": "https://vhr.carfax.ca/?id=PkKATCVWvTGUppZEf8wHydBPCafazGZN",
-"dealer_text": "",
-"drivetrain": "4WD",
-"features": "blind spot monitoring with rcta",
-"fetched": "2026-12-29",
-"photo": "",
-"photo_count": 0
-},
 "bba5bb6f91e5782b301216fc606fca723534d40df2e2c979ea64be7f958b6a361f616cfb2f62f871f85f8c2115da724e": {
 "carfax": "https://vhr.carfax.ca/?id=66Rn6B9NjHFb593B6sDhyRaWh8mS3zRm",
 "dealer_text": "See why customers travel from all over Ontario to purchase from Welland Toyota. Our friendly, professional staff understand that you have high expectations and are dedicated to meet and exceed those expectations every time. We are serving Welland, Niagara, Ancaster, Hamilton, Barrie, Innisfil, Cookstown, North Bay, Burlington, Dundas, Brantford, Guelph, Stoney Creek, Grimsby, Oakville, Kitchener, London, Toronto, Mississauga, Milton, Cambridge, Kitchener Waterloo, Cayuga, Caledonia, St. Catharines, and the entire GHA and GTA. Call our Internet Department for your VIP Appointment 905.788.2200 ask for Internet Sales. Used car Financing available click the link below www.NiagaraAutoCredit.com COME AND VISIT US TO SEE WHAT ALL THE BUZZ IS ABOUT!",
@@ -2563,15 +2446,6 @@
 "fetched": "2026-12-24",
 "photo": "",
 "photo_count": 0
-},
-"bf2e946e36de425b06196e0e8a54e7f8f9476fc4dc76e3142816afa10a42ee5560b49efa23e827b3381f66f59985570e": {
-"carfax": "https://vhr.carfax.ca/?id=fnweG+D0zqLtWy+fCRy7nOU0vH29/wjl",
-"dealer_text": "Thornhill Toyota Proudly Presents This Silver 2024 Toyota RAV4 with XLE AWD Package, Featuring an Ontario Safety Standards Certificate. ** [Equipment]: ** ~ Mechanical Specifications: > 2.5 Litre, 4-Cylinder, DOHC > Dual Variable Valve Timing with Intelligence (VVT-i) > Direct Shift 8-speed Automatic > Horsepower-net power: 203 > Total Torque (lb-ft): 184 ~ XLE AWD Package Key Features: > Wireless Apple CarPlay & Android Auto Compatibility > 8 inch Toyota Multimedia > Heated Front Seats > Premium Fabric Seats > 8-way power adjustable driver Seat > Dual-zone Automatic Climate Control > Heated Leather Wrapped Steering Wheel > Leather Wrapped Shift Knob > 7 inch Multi-information Display (MID) > Power Slide / Tilt Moonroof > Backup Camera > Push Button Start > Smart Key System > Power Rear Door > Multi-Terrain Select > 17 inch Alloy Wheels > Front Windshield Wiper Deicer > Power Windows with Auto Up/Down for All Windows > LED Projector Headlights with Chrome Bezels > Black Roof Rails > Heated Exterior Mirrors > Rain Sensing Wipers > Glove Box Lock ~ Safety Features: > Blind Spot Monitor with RCTA > Automatic High Beam (AHB) > Lane Tracing Assist > Lane Departure Alert with Steering Assist > Pre-Collision System (PCS) > Full-Speed Range Dynamic Radar Cruise Control *** TOYOTA CERTIFIED USED VEHICLE (TCUV) *** A Toyota Certified Used Vehicle (TCUV) Provides You Unrivaled Peace of Mind, Benefits Include: ~ Complimentary First Oil Change (6 Months/8,000 kms Whichever comes first) ~ 6 Months/10,000 km Powertrain Warranty & Roadside Assistance Coverage ~ 160 Point Inspection, Extensive Mechanical & Appearance Reconditioning Performed by Toyota Factory Trained Technicians ++ This Vehicle Comes Fully Certified with an Ontario Safety Standards Certificate, Detailed, and a Full Tank of Gas at No Extra Cost! ++ ^^ Call us now to check the availability of this vehicle and schedule your test drive today! Check out our Inventory, we have many similar vehicles In-stock. Visit our website to view the CARFAX report, 360 walkarounds, and Higher quality photos of every vehicle. ^^ >> Have a vehicle trade in? Not a problem. WE ACCEPT ALL MAKE AND MODEL TRADE-IN VEHICLES. We pay top dollar for your trade-in. >> 4.7 Stars Rating on Google with more than 6500 reviews.",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-24",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/00cf3689-312b-4255-bcac-7642c2ab8c02_299812e6-0e8a-49d8-a12f-5bc01862faf9.jpg?w=800&h=600",
-"photo_count": 19
 },
 "c0944edf9da95d94a3d6e9e8b249b56e29931558536b8dc07152167eb9818cae2b4ec129eac483c747f98f7ab1be1745": {
 "carfax": "",
@@ -2645,6 +2519,15 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/ede9c608-0e9c-49e3-bbcb-ceaa4e8e801f_5429021e-49f8-4613-b0c2-05bb254b294d.jpg?w=800&h=600",
 "photo_count": 20
 },
+"c7c0d9095d9546c1b639f707d9466574d23f1c3e8213acb4c4d1f34abf5032801964818fbd8e7296945619ada805dd2d": {
+"carfax": "https://vhr.carfax.ca/?id=4C+RLIl6PeNPB0eH4t2ChRCIgcAt5W4n",
+"dealer_text": "",
+"drivetrain": "AWD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
+},
 "c8950f938f66e43cb215d260c3990563b0115b14c13324e1bf3c53e268a4e7bff100e96e19568e011def9711acc59347": {
 "carfax": "https://vhr.carfax.ca/?id=NcqJIs7g+Cgjrhul2vV3hcC/GR2fZAXV",
 "dealer_text": "|Cash Purchase Price of $45188| The 2025 Toyota RAV4 Hybrid XLE AWD combines excellent fuel efficiency, versatile performance, and everyday comfort. Powered by a 2.5L four-cylinder hybrid engine paired with an electronically controlled CVT and all-wheel drive, it delivers smooth acceleration and confident handling. Enjoy heated front seats, a power-adjustable driver's seat, touchscreen multimedia, wireless Apple CarPlay®, Android Auto™, and advanced Toyota Safety Sense technology. With spacious seating and flexible cargo capacity, this SUV is perfect for commuting, family outings, and weekend adventures. What Do You Get When You Buy Toyota Certified Used Vehicle (TCUV)? 160 Point Safety Inspection Minimum 6 months / 10,000 km powertrain coverage backed by Toyota One year / unlimited km Roadside Assistance Zero-dollar deductible coverage Genuine Toyota parts Extensive mechanical and appearance reconditioning process CARFAX Canada claims report included Contact us @905-857-4100 or text us @647-691-0985 for availability of this specific vehicle unit prior to your visit and hurry in for a personalized test drive before it's too late! We can be reached by email, text, or even shop online at your convenience. Privately owned and operated by the Dilawri family since 1985, Dilawri continues to build on a history of excellence as Canada's largest automotive group. The company's network represents 37 of the world's most beloved automotive brands at 80 franchised dealerships in Canada and the US. Dilawri is a 2023 winner of the Canada's Best Managed Companies program, which recognizes excellence in private Canadian-owned companies. Dilawri is proud to offer exceptional products and services, delivered by our more than 3,500 employees. We are committed to leadership in business as well as in the communities we serve. Since 2002, the Dilawri Foundation has contributed millions of dollars to a wide range of charitable causes. **Our goal is to maintain 100% accuracy on our pages. However, a mistake can still occur. Please refer to your salesperson or sales manager for detail. ---- |Cash Purchase Price of $45188| The 2025 Toyota RAV4 Hybrid XLE AWD combines excellent fuel efficiency, versatile performance, and everyday comfort. Powered by a 2.5L four-cylinder hybrid engine paired with an electronically controlled CVT and all-wheel drive, it delivers smooth acceleration and confident handling. Enjoy heated front seats, a power-adjustable driver's seat, touchscreen multimedia, wireless Apple CarPlay®, Android Auto™, and advanced Toyota Safety Sense technology. With spacious seating and flexible cargo capacity, this SUV is perfect for commuting, family outings, and weekend adventures. What Do You Get When You Buy Toyota Certified Used Vehicle (TCUV)? 160 Point Safety Inspection Minimum 6 months / 10,000 km powertrain coverage backed by Toyota One year / unlimited km Roadside Assistance Zero-dollar deductible coverage Genuine Toyota parts Extensive mechanical and appearance reconditioning process CARFAX Canada claims report included Contact us @905-857-4100 or text us @647-691-0985 for availability of this specific vehicle unit prior to your visit and hurry in for a personalized test drive before it's too late! We can be reached by email, text, or even shop online at your convenience. Privately owned and operated by the Dilawri family since 1985, Dilawri continues to build on a history of excellence as Canada's largest automotive group. The company's network represents 37 of the world's most beloved automotive brands at 80 franchised dealerships in Canada and the US. Dilawri is a 2023 winner of the Canada's Best Managed Companies program, which recognizes excellence in private Canadian-owned companies. Dilawri is proud to offer exceptional products and services, delivered by our more than 3,500 employees. We are committed to leadership in business as well as in the communities we serve. Since 2002, the Dilawri Foundation has contributed millions ",
@@ -2699,15 +2582,6 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/c05171f7-383e-4922-9671-623d9a8c63c1_2c2a00f2-86ba-4192-951c-bc953a560ea6.jpg?w=800&h=600",
 "photo_count": 27
 },
-"cc07b6ba8d1cc422e8ad70946967d51353b328275dbf08e100dac83f64dff9473936c5b2b71f5ebfd2d75aff66d53a73": {
-"carfax": "https://vhr.carfax.ca/?id=SG9cb+esUoO4g272ook+Kx1YsR7BIfGs",
-"dealer_text": "",
-"drivetrain": "4WD",
-"features": "-",
-"fetched": "2026-12-27",
-"photo": "",
-"photo_count": 0
-},
 "cc1fbbc7f4c0d1f26da7ad209ba0315e58d7644c2f3f748a2cdcf651ecc73b9bb358e558331b65efc77b1944a5b0e321": {
 "carfax": "https://vhr.carfax.ca/?id=C7QK5BaViNC1e6I9LdlAmjak0iyHwkUp",
 "dealer_text": "",
@@ -2716,15 +2590,6 @@
 "fetched": "2026-12-23",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/41dc1fd4-ba61-4126-b225-2612d5048685_bd3016df-ee03-41fb-9c54-4618c1e9ede7.jpg?w=800&h=600",
 "photo_count": 12
-},
-"cd02b20fde6a2a1f1b37f595c9cdc14b334412ff840607f1f096ae98c94b5172beed8e5f9aa4b68787a3c8e3097c63f5": {
-"carfax": "https://vhr.carfax.ca/?id=Wwuz4NpNWyJbNtLq99auWY+OZuEMLiBz",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLow mileage accident-free Highlander Limited Platinum loaded with Heads-Up Display, Alloys, and more!Gorgeous loaded low mileage accident-free Highlander Limited Platinum just arrived. Our spacious Highlander is the perfect family vehicle and features a user friendly interior with easy to operate controls, comfortable seats, and a long list of luxury features including 12.3 infotainment touch screen, 12.3 full TFT MID screen, auto retractable side mirrors, 11spk premium JBL audio, 1200 watt surround sound w/Clari-Fi, unique Platinum 20 alloy wheels, leather trimmed seats, heated and ventilated front seats with driver memory, heated 2nd row seats, panoramic moonroof, intelligent clearance sonar w/RCTAB, premium LED headlamps, hands-free power liftgate, dynamic torque vectoring AWD, 2nd row captains chairs, digital display rear view mirror, panoramic view monitor, rain sensing wipers, heads-up display, unique platinum interior/exterior design features, and more!Safety is of the utmost importance and this Highlander is equipped with all of the latest top of the line safety features - Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, Blind Spot Monitor and Rear Cross Traffic Alert, and Lane Departure Alert with Steering Assist and Road Edge Detection, Lane Tracing Assist, Entune Safety Connect with Automatic Collision Notification, Stolen Vehicle Locator, Emergency SOS Assistance button, and Enhanced Roadside Assistance. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-26",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/2161d9d2-178c-420e-8651-d2d9259f7266_2073111c-2df2-43bc-b1db-0406038eb429.jpg?w=800&h=600",
-"photo_count": 20
 },
 "cd7fcd846d6d2e06068029eaad3c5d6e9c6be8a88199c7a20bb6efbeb048d2a662d655210098d9f9faffdeaedeb9025d": {
 "carfax": "https://vhr.carfax.ca/?id=v10t5R2JscfNMjx55eTSr6nQz9QqifJR",
@@ -2744,15 +2609,6 @@
 "photo": "",
 "photo_count": 0
 },
-"cfd3a420267ecb93748f68a035ba87284e5d72923bbcc1c24f39ff64878e8dc2dc788c5a20c4a78305b908426c141f09": {
-"carfax": "https://vhr.carfax.ca/?id=nROeErCEuqF/yEiRtvujCPpzr73M5zsW",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadRare Well equipped fuel efficient Hybrid Rav4 XLE AWD with heated steering wheel, power tailgate, Blind Spot Monitor, and more! Our gorgeous Rav4 Hybrid XLE is the perfect family vehicle. It features a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient features including an 8 way power adjustable driver seat, a dynamic backup camera, heated front seats, dual zone auto AC, push button start with keyless entry and Smart key, a power rear door with jam protection, 17 inch alloy wheels, fog lamps, power moonroof, USB audio input, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, keyless entry, cruise control, and more!Powered by Toyotas renowned Hybrid Synergy Drive, Rav4 Hybrid is as fuel-efficient as it is fun to drive. Youll get astounding fuel mileage in the city but you dont need to give up power. Thats because Toyotas Hybrid system is capable of operating in electric-mode only, gas-mode only, or a seamless combination of the two. The result is fantastic fuel efficiency and amazing acceleration and horsepower at highway speeds.Safety is of the utmost importance and this Rav4 is equipped with Toyotas Safety Sense system - Blind Spot Monitor, Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, and Lane Departure Alert with Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-29",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/d30e0481-a89d-48d0-8860-7083048e1086_8130cca3-1250-43c5-beda-8215d8369238.jpg?w=800&h=600",
-"photo_count": 20
-},
 "cfe6ab87062dcee12a7f6ac6844334b7b58762da7be3beda02c350a05ab7e2aea6bb952c9ce977fb351d5163da2f1533": {
 "carfax": "https://vhr.carfax.ca/?id=5sSlovqeHk2DcWdxaooy8JLbztQFdNf7",
 "dealer_text": "Thornhill Toyota Proudly Presents This Blue 2026 Toyota 4Runner Hybrid with TRD OFFROAD PREMIUM Package, Featuring an Ontario Safety Standards Certificate. ** [Equipment]: ** ~ Mechanical Specifications: > i-FORCE MAX 2.4L Turbo L4 Hybrid > Active Noise Control > Part-Time 4WD > 8-Speed Automatic > Bilstein Shock Absorbers > Locking Rear Differential > 7-pin Trailer Wiring Harness > Tow Package - Tow Hitch Receiver > Horsepower-net power: 326 > Total Torque (lb-ft): 465 > Seating Capacity: 5 > Approach Angle degrees: 18 > Departure Angle degrees: 23 ~ TRD OFFROAD PREMIUM Package Key Features: > 14 Speaker JBL Audio System with Portable Bluetooth Speaker > Wireless Apple CarPlay & Android Auto Compatibility > 14 inch Toyota Multimedia > Toyota Assistant > SofTex Seats > Heated Front Seats > Ventilated Front Seats > 8-way Power Adjustable Driver and Passenger Seat > Driver Seat Memory System > 4-way Adjustable Driver and Passenger Lumbar Support > Single-zone Automatic Climate Control > Power Tilt & Telescopic Steering Wheel > Heated Leather Wrapped Steering Wheel > 12.3 inch Digital Gauge Cluster > Leather Wrapped Shift Knob > Front Windshield Wiper Deicer > Trailer Brake Controller > 18 inch Off Road Alloy Wheels > Full Size Spare Tire > Black Roof Rails > Running Boards > Power Slide / Tilt Moonroof > Drive Mode Select (Sport, Eco and Normal Modes) > Hill-start Assist Control (HAC) > 5 USB TYPE-C Ports (3 Front; 2 Rear) > TRD Front Grille > Active Grille Shutters > Upgraded Underbody Protection (Engine, Fuel Tank & Transfer Case) > Front Spoiler > LED Fog Lamps > Headlamps with Manual Level Control > LED Headlamps > Multi-Terrain Monitor (MTM) > Rear Camera Washer > Intuitive Parking Assist with Auto Braking > Vehicle Stability Control, Multi-Terrain Select, Downhill Assist Control, Crawl Mode > 2400 Watt (120V) Trunk and 2nd Row Power Outlet > Wireless Charger > Smart Key w/Push Button Start (2 Doors + Back Door) > Power Rear Window > Power Back Door with Kick Sensor > Tire Pressure Monitoring System ~ Safety Features: > Proactive Driving Assist (PDA) > Pre-Collision System (PCS) > Road Sign Assist (RSA) > Dynamic Radar Cruise Control (DRCC) > Lane Departure Alert (LDA) > Lane Tracing Assist (LTA) > Automatic High Beam (AHB) > Blind Spot Monitoring with RCTA *** TOYOTA CERTIFIED USED VEHICLE (TCUV) *** A Toyota Certified Used Vehicle (TCUV) Provides You Unrivaled Peace of Mind, Benefits Include: ~ Complimentary First Oil Change (6 Months/8,000 kms Whichever comes first) ~ 6 Months/10,000 km Powertrain Warranty & Roadside Assistance Coverage ~ 160 Point Inspection, Extensive Mechanical & Appearance Reconditioning Performed by Toyota Factory Trained Technicians ++ This Vehicle Comes Fully Certified with an Ontario Safety Standards Certificate, Detailed, and a Full Tank of Gas at No Extra Cost! ++ ^^ Call us now to check the availability of this vehicle and schedule your test drive today! Check out our Inventory, we have many similar vehicles In-stock. Visit our website to view the CARFAX report, 360 walkarounds, and Higher quality photos of every vehicle. ^^ >> Have a vehicle trade in? Not a problem. WE ACCEPT ALL MAKE AND MODEL TRADE-IN VEHICLES. We pay top dollar for your trade-in. >> 4.7 Stars Rating on Google with more than 6000 reviews.",
@@ -2768,6 +2624,15 @@
 "drivetrain": "AWD",
 "features": "blind spot monitor system with safe exit alert | road sign assist (rsa)",
 "fetched": "2026-12-20",
+"photo": "",
+"photo_count": 0
+},
+"d019e32dfbcc6dd94704bd843dbd13a71ac25dd73066264fda082a8a133c24b041a1235146815b33b5dacc63cc67c781": {
+"carfax": "https://vhr.carfax.ca/?id=vuFcdA1hJY1V94qJBihnzYnw5g2095IF",
+"dealer_text": "",
+"drivetrain": "AWD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
 "photo": "",
 "photo_count": 0
 },
@@ -2833,15 +2698,6 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/becba321-bce8-46a4-870e-59e770f6f31b_f5ea853d-e82f-4cfc-b6bd-1a36a0549e0e.jpg?w=800&h=600",
 "photo_count": 25
-},
-"d4d4e2f2ee93f214bc88cbfcb9929cecfbcb6efd226cc31525a88f18072bce7bf586b1f3012b4baf26211468a895c95c": {
-"carfax": "https://vhr.carfax.ca/?id=tFGGhON474BLV7v58bpJqYMPfNXQjeQk",
-"dealer_text": "Why compromise between comfort, efficiency, and practicality when you can have it all? The 2024 Toyota Corolla Cross LE FWD combines the versatility of an SUV with the fuel efficiency of a compact vehicle, modern technology, and Toyota's renowned reliability. ENGINE & PERFORMANCE •Engine: 2.0L Dynamic Force 4-Cylinder •Horsepower: 169 HP •Transmission: Direct Shift CVT Automatic •Drivetrain: Front-Wheel Drive (FWD) IMPRESSIVE FUEL ECONOMY • City: 7.6 L/100 km • Highway: 7.0 L/100 km • Combined: 7.3 L/100 km Enjoy SUV practicality with outstanding fuel efficiency, helping you save at the pump without sacrificing comfort or versatility! TOYOTA SAFETY SENSE 3.0 Pre-Collision System with Pedestrian Detection Full-Speed Range Dynamic Radar Cruise Control Lane Departure Alert with Steering Assist Lane Tracing Assist Blind Spot Monitor Rear Cross Traffic Alert Road Sign Assist Backup Camera Drive confidently with Toyota's advanced safety and driver-assistance technology, designed to provide greater awareness and peace of mind. COMFORT & CONVENIENCE Heated Front Seats Heated Steering Wheel Smart Key System with Push-Button Star 17-Inch Alloy Wheels Spacious 5-Passenger Interior 60/40 Split-Folding Rear Seats Versatile Cargo Space The Corolla Cross LE offers a thoughtfully designed interior with excellent visibility, comfortable seating, and practical storage for everyday life. TECHNOLOGY & CONNECTIVITY 8-Inch Toyota Multimedia Touchscreen Wireless Apple CarPlay Compatibility Wireless Android Auto Compatibility Have a trade in vehicle? Not a problem. We take and we buy everything! WE ACCEPT ALL MAKES AND MODEL TRADE IN VEHICLES. CARFAX Canada No Reported Accidents 2 Sets of Tires. We have been serving Markham, Toronto, Richmond hill, Mississauga, Brampton, Oakville, Vaughn, Whitby, and Innisfil, since 1973. No hidden costs or fees. Safety and emission test costs Included. At Markville Toyota full disclosure Carfax is no mystery to us. All our vehicles go through rigorous safety inspections. Hurry in for a personalized test drive before it's too late.",
-"drivetrain": "FWD",
-"features": "-",
-"fetched": "2026-12-20",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/48f2ddb7-2886-4f2d-8b4d-d87ac5b98ca7_ec46bbcb-1001-4821-94bb-7f49cf42db1a.jpg?w=800&h=600",
-"photo_count": 1
 },
 "d5e9902d26d8d1277cbea5b3b9d1e1db7a956ee1937576873bc8db1478860d645e5cdf85cbb19b7f66a31dbc03575123": {
 "carfax": "https://vhr.carfax.ca/?id=8ZoLu8ygjsYogIrVf0YPW7lvLhhCVXVS",
@@ -2924,15 +2780,6 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/3799407b-81c5-450f-8c6d-16b6c9d5d2e5_4d35cd94-747a-4a5f-b0b5-50e1a259a9d1.jpg?w=800&h=600",
 "photo_count": 27
 },
-"dae3457b10ad81f655e72102c3cec2228a428e6a164530539a2306433e0c952f0750b1474b26b72bd00f13813879e33a": {
-"carfax": "https://vhr.carfax.ca/?id=mX0T77MT2n7+Ip80J9BzeXmiqZprbX0D",
-"dealer_text": "Thornhill Toyota Proudly Presents This White 2024 Toyota RAV4 with XLE AWD Package, Featuring an Ontario Safety Standards Certificate. ** [Equipment]: ** ~ Mechanical Specifications: > 2.5 Litre, 4-Cylinder, DOHC > Dual Variable Valve Timing with Intelligence (VVT-i) > Direct Shift 8-speed Automatic > Horsepower-net power: 203 > Total Torque (lb-ft): 184 ~ XLE AWD Package Key Features: > Wireless Apple CarPlay & Android Auto Compatibility > 8 inch Toyota Multimedia > Heated Front Seats > Premium Fabric Seats > 8-way power adjustable driver Seat > Dual-zone Automatic Climate Control > Heated Leather Wrapped Steering Wheel > Leather Wrapped Shift Knob > 7 inch Multi-information Display (MID) > Power Slide / Tilt Moonroof > Backup Camera > Push Button Start > Smart Key System > Power Rear Door > Multi-Terrain Select > 17 inch Alloy Wheels > Front Windshield Wiper Deicer > Power Windows with Auto Up/Down for All Windows > LED Projector Headlights with Chrome Bezels > Black Roof Rails > Heated Exterior Mirrors > Rain Sensing Wipers > Glove Box Lock ~ Safety Features: > Blind Spot Monitor with RCTA > Automatic High Beam (AHB) > Lane Tracing Assist > Lane Departure Alert with Steering Assist > Pre-Collision System (PCS) > Full-Speed Range Dynamic Radar Cruise Control *** TOYOTA CERTIFIED USED VEHICLE (TCUV) *** A Toyota Certified Used Vehicle (TCUV) Provides You Unrivaled Peace of Mind, Benefits Include: ~ Complimentary First Oil Change (6 Months/8,000 kms Whichever comes first) ~ 6 Months/10,000 km Powertrain Warranty & Roadside Assistance Coverage ~ 160 Point Inspection, Extensive Mechanical & Appearance Reconditioning Performed by Toyota Factory Trained Technicians ++ This Vehicle Comes Fully Certified with an Ontario Safety Standards Certificate, Detailed, and a Full Tank of Gas at No Extra Cost! ++ ^^ Call us now to check the availability of this vehicle and schedule your test drive today! Check out our Inventory, we have many similar vehicles In-stock. Visit our website to view the CARFAX report, 360 walkarounds, and Higher quality photos of every vehicle. ^^ >> Have a vehicle trade in? Not a problem. WE ACCEPT ALL MAKE AND MODEL TRADE-IN VEHICLES. We pay top dollar for your trade-in. >> 4.7 Stars Rating on Google with more than 6500 reviews.",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-25",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/9724ccc4-1ecf-4168-a4e1-e34bac922b38_e50bf07f-ba21-4033-8d10-cf6eeb023186.jpg?w=800&h=600",
-"photo_count": 19
-},
 "dcffbef3f4d4000df5db9996d351f489292665a1379284bab42c942f97d23507124eea33bf8bc77aeb827119e2428d0e": {
 "carfax": "https://vhr.carfax.ca/?id=ypb7Dn4Iso5DQF1uu9Zb/Dm9UBU8/nTM",
 "dealer_text": "",
@@ -2941,6 +2788,15 @@
 "fetched": "2026-12-20",
 "photo": "",
 "photo_count": 0
+},
+"dd1dd9e7d0ed7db509f85c452b48207ede96ec32c880a6b6fa5624380325ec30c99be2dbec5d73db5fa7bd4223be3228": {
+"carfax": "https://vhr.carfax.ca/?id=IlYkTiYp6L4DfN5EZ5UmqWGx/xqn5h90",
+"dealer_text": "",
+"drivetrain": "FWD",
+"features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/5d5ff449-5c2c-4850-82c9-d9614f191783_cb5c6c44-8c9b-4c20-87d4-6d10ce8d476d.png?w=800&h=600",
+"photo_count": 3
 },
 "ddd7a384cbfe2a536e4e56f7243123e95f060f2796406cc1fafc334ece00851843de7d6764f917a45a1c71e905b47df1": {
 "carfax": "https://vhr.carfax.ca/?id=oVLCC4s/3twPewlTgq/9NeGF4p5HIDSc",
@@ -2951,6 +2807,15 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/36b269af-c037-4f40-8f6b-393ec34fc9ef_476f1678-b043-4367-8795-7b8efc130b60.jpg?promo=50bf9042-8269-419f-a862-760be8eddd6a_1&w=800&h=600",
 "photo_count": 15
 },
+"df71370a814264eb1340ed7962fedd346d3fbb0b2b0e11a685d3319b03aadfc967cff7cfdc637795f40f5e0b08c78229": {
+"carfax": "https://vhr.carfax.ca/?id=IWvs8S+yOJnoADa66jGJ/H2MseGosQ5x",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadRare Well equipped fuel efficient Hybrid Rav4 Prime SE AWD with heated steering wheel, Blind Spot Monitor, and more! Our gorgeous accident-free Rav4 PRIME SE features a user friendly interior with easy to operate controls, heated seats and steering wheel to help keep you warm al winter, and a long list of convenient features including a huge 8 inch display audio system with touch screen, an 8 way power adjustable drives seat with lumbar support, a backup camera to help you fit into the tightest of spaces, alloy wheels, push button start with Smart Key, Android Auto and Apple CarPlay, USB audio input, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, keyless entry, cruise control, and more!The RAV4 plug-in hybrid doesnt compromise on performance it enhances it - making it the quickest, most powerful RAV4 yet. It features a fuel efficient 2.5-litre engine that offers 302 net horsepower and 165 lb.ft. of peak torque and seamlessly uses a blend of power from the gasoline engine and hybrid battery so you never have to worry about finding a charging station. For demanding road conditions, the standard Electronic On-Demand All-Wheel Drive system automatically supplies power to the rear wheels to help provide instant improved traction.Safety is of the utmost importance and this Rav4 is equipped with Toyotas Safety Sense system - Blind Spot Monitor with Rear Cross Traffic Alert, Pre-Collision System with pedestrian and Bicycle Detection, Auto High Beams, Dynamic Radar Cruise Control, and Lane Departure Alert with Road Edge Detection and Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"drivetrain": "4WD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/cd1cba10-7702-4572-8b46-7cd2464cb44c_a78a4a29-2dcc-4bae-b6bd-bc65b6e61d35.jpg?w=800&h=600",
+"photo_count": 20
+},
 "e01830251f2f7808d5a46a05a56bdb50298eec8470409af4f902325cc3ffb778f7b737d15de0a79149bf3c2645fe74d7": {
 "carfax": "",
 "dealer_text": "",
@@ -2960,14 +2825,14 @@
 "photo": "",
 "photo_count": 0
 },
-"e1afebaa3a45bab36fa1bf26668fdfd24cc56d5e714d293272299ef987813a534b9fe8a3165d2b9fa2cc02913b722f7b": {
-"carfax": "https://vhr.carfax.ca/?id=XBiHEgNSm1wCh8rf6eim3pOHD/O+br2X",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLow mileage, accident free RAV4 LE All Wheel Drive with heated seats, backup camera, Safety Sense and more!Our gorgeous Rav4 LE AWD is the perfect family vehicle. It features a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient features including a backup camera, heated front seats, USB audio input, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, keyless entry, cruise control, and more!Safety is of the utmost importance and this Rav4 is equipped with all of the latest top of the line safety features - Pre-Collision System with pedestrian and bicycle detection, Auto High Beams, Dynamic Radar Cruise Control, Blind Spot Monitoring and Rear Cross Traffic Alert, Lane Departure Alert with Steering Assist and Road Edge Detection, and Lane Tracing Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"e1eec471d2ba9642387766dc2a739d07a2473818099c680a24a12d29d78bcb5c9e9c983ac94ece35931aaa312332c9ad": {
+"carfax": "https://vhr.carfax.ca/?id=Ai/ZzU1KpTVJllfS4ZJrGUCrpHf/enfd",
+"dealer_text": "",
 "drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-29",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/549da9cd-c353-43ac-8f49-e5f4fc3efaa6_f100f4f4-3d60-4c63-9c89-0902fcfd33ad.jpg?w=800&h=600",
-"photo_count": 20
+"features": "blind spot monitor system with rear cross traffic alert",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
 },
 "e2655c11f26a4656d3a8c4d9e356c9c31e8de62b4d8e2bf810b298b0fe7f289240e64693990949d33233722d7029f4f9": {
 "carfax": "https://vhr.carfax.ca/?id=0cly5uwmMw9mPxzsTDA0n92GGkZ0VE8b",
@@ -3032,15 +2897,6 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/918629df-4a66-4160-a52d-b569369fead5_a5802727-16ed-412d-b434-6d2659827842.jpg?w=800&h=600",
 "photo_count": 5
 },
-"e7efac090e01f929c4893f3f8c458030d5bf1ea5341e290660680b589f9324e1117e184bf3d2e64ceffdc1f000f1f608": {
-"carfax": "https://vhr.carfax.ca/?id=qRxuyrr46K4meKAIWiS2lWNLh2c6OVhN",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoad.Loaded, accident free 2025 4RUNNER TRD SPORT with 20 inch TRD Sport Alloy Wheels, Moonroof, Heated Steering Wheel, and more!Going off-road doesnt prevent you from going upscale. 4Runner seamlessly blends the rugged and the refined Aluminum Pedals, TRD Front Grille, Sport Tuned Suspension, 20 inch TRD Sport Alloy Wheels, Sport Fabric Seats, Moonroof, Heated Steering Wheel, Colour Keyed Exterior, Hood Scoop, Single Zone Auto A/C, 12.3 Full Digital Gauge, Auto Dimming Inside Rear View Mirror, Side Mirror Turn Signals, Wireless Charger, Intuitive Parking Assist with Auto Braking, Cargo Net & Tonneau Cover, 8 Toyota Multimedia, 6-way Manually Adjust. Driver & Passenger Seats, Heated Front Seats, Blind Spot Monitor w/ RCTA, Fixed Running Board, Camera Washer, and more! True to its roots as an authentic off-road sport utility vehicle, the refreshed 4Runner combines heavy duty body-on-frame construction with advanced multi-terrain technology.We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "4WD",
-"features": "blind spot monitoring with rcta | road sign assist (rsa)",
-"fetched": "2026-12-29",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/49be876b-322b-40d1-9148-71e3139ba0b9_48add390-1f25-419b-a445-e3a00b98c9c8.jpg?w=800&h=600",
-"photo_count": 20
-},
 "e7f7d0c35f569b086ee02150a5059e22db39ab9c7a5ab1e0b97f7d23f32fe72b5111b8edebc5a780612f602828d6c28b": {
 "carfax": "https://vhr.carfax.ca/?id=a7ARkd8xn2kUbIGwltA4iDXsSssNi0v8",
 "dealer_text": "2026 Toyota Corolla LE – Efficient • Well-Equipped • Everyday ExcellenceSTOUFFVILLE TOYOTA HAS NO ADMINISTRATION FEE. Introducing this brand-new, well-equipped 2026 Toyota Corolla LE, finished in white with a refined black interior, delivering the perfect balance of efficiency, comfort, practicality, and modern Toyota design. One of Canada's most trusted and popular compact sedans, the Corolla LE continues to set the standard for reliability, fuel economy, and everyday value.Powered by Toyota's proven 2.0L 4-cylinder engine paired with a smooth automatic transmission, the Corolla LE delivers responsive acceleration, impressive fuel efficiency, and the trusted dependability Toyota is known for.The Front-Wheel Drive (FWD) system provides confident handling, smooth everyday performance, and excellent efficiency—ideal for daily commuting, city driving, and highway travel. With its sleek exterior styling, comfortable ride, and practical trunk space, the Corolla LE is perfectly suited for commuters, first-time buyers, and families alike.Inside, you'll find a comfortable and intelligently designed cabin featuring Toyota Safety Sense, an intuitive touchscreen multimedia display, Apple CarPlay®, Android Auto™, heated front seats, and convenient technology designed to make every drive more enjoyable.Key Highlights● Intelligently Equipped: A perfectly balanced package of technology, comfort, safety, and convenience.● Exceptional Fuel Efficiency: Designed to help keep fuel costs low without compromising everyday performance.● Toyota Reliability: Built for longevity with outstanding dependability and low cost of ownership.Factory Equipment & Notable FeaturesPerformance & Capability • 2.0L Dynamic Force 4-Cylinder Engine • Automatic Transmission • Front-Wheel Drive (FWD) • Drive Mode Select • Excellent Fuel Efficiency • Smooth and Responsive Everyday PerformanceSafety & Driver Assistance (Toyota Safety Sense) • Pre-Collision System with Pedestrian Detection • Lane Departure Alert with Steering Assist • Lane Tracing Assist • Full-Speed Dynamic Radar Cruise Control • Automatic High Beams • Road Sign Assist • Backup Camera • Blind Spot Monitor & Rear Cross-Traffic Alert (if equipped on this unit)Comfort & Convenience • Touchscreen Multimedia Display • Apple CarPlay® & Android Auto™ Connectivity • Heated Front Seats • Power Windows & Door Locks • Smart Key with Push Button Start (if equipped) • Tilt & Telescoping Steering Wheel • Automatic Climate Control (if equipped) • USB Charging PortsInterior & Utility • Comfortable Fabric-Trimmed Seats • 60/40 Split Folding Rear Seats • Spacious Passenger Cabin • Practical Trunk Space • Multi-Information Display • Convenient Interior Storage CompartmentsExterior & Styling • LED Headlights • Heated Power Mirrors • Stylish Alloy Wheels (if equipped) • Sleek, Modern Corolla Styling • Aerodynamic Exterior DesignVisit us at Stouffville Toyota and book your test drive today!",
@@ -3068,12 +2924,12 @@
 "photo": "",
 "photo_count": 0
 },
-"e846d54f5717cef43ec678b02d72281a9dec6991479435c32365d56635a9c6ef16b17afa0d584e73ef72436e2429dfd2": {
+"e85fd803170980391289abf0b232a4e2bedbb7c16eefb8a4b3f3775760defcfc91590155ead1695cee279b1e9ddfce67": {
 "carfax": "",
 "dealer_text": "",
-"drivetrain": "4WD",
-"features": "blind spot monitoring with rcta",
-"fetched": "2026-12-27",
+"drivetrain": "AWD",
+"features": "-",
+"fetched": "2026-12-30",
 "photo": "",
 "photo_count": 0
 },
@@ -3085,6 +2941,15 @@
 "fetched": "2026-12-20",
 "photo": "",
 "photo_count": 0
+},
+"e95d83fc96f610c90f6c28245f70bc13df19d75b83fbd757113add2cbae32d5581287e84c43937d3f998e6385f577363": {
+"carfax": "https://vhr.carfax.ca/?id=CPu0KUMaCvUA0WzYb/WXRNjis2Aam7pU",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadRare Well equipped fuel efficient Hybrid Rav4 Limited AWD with heated steering wheel, power tailgate, Blind Spot Monitor, and more! Our gorgeous accident-free Rav4 Hybrid Limited features a user friendly interior with easy to operate controls, comfortable softex leather seats, and a long list of convenient features including a huge 8 inch display audio system with touch screen, an 8 way power adjustable drives seat with lumbar support, heated steering wheel, power moonroof, a power tailgate, a backup camera, 18 inch alloy wheels, push button start with Smart Key, USB audio input, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, keyless entry, cruise control, and more!Powered by Toyotas renowned Hybrid Synergy Drive, Rav4 Hybrid is as fuel-efficient as it is fun to drive. Youll get astounding fuel mileage in the city but you dont need to give up power. Thats because Toyotas Hybrid system is capable of operating in electric-mode only, gas-mode only, or a seamless combination of the two. The result is fantastic fuel efficiency and amazing acceleration and horsepower at highway speeds.The Rav4 Hybrid never needs to be plugged in it recharges on the go, largely through the regenerative braking system that transforms braking energy into electricity! 99% over the hybrid vehicles sold by Toyota since 2001 have never had their original battery replaced they are designed to last the life of the car. Safety is of the utmost importance and this Rav4 is equipped with Toyotas Safety Sense system - Blind Spot Monitor, Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, and Lane Departure Alert with Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"drivetrain": "AWD",
+"features": "blind spot monitoring with rcta and rctb",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/e0a8d11f-bef9-4a96-a490-5b9d5a1c7bdf_6bc18a26-3fad-4053-9a01-793a6fdb8bef.jpg?w=800&h=600",
+"photo_count": 20
 },
 "e9f31e136f9f93d30a14b3ff6254261285e393492dfa19fc5b09080faf8366258a87afd1a39888e2164c68903a7badb7": {
 "carfax": "https://vhr.carfax.ca/?id=wQo/zEM9QC+AzXKDhClaXOBtHkTW35e6",
@@ -3158,6 +3023,24 @@
 "photo": "",
 "photo_count": 0
 },
+"ec458bf3ae57da9f888585bf5b9afa27904bd06c6763b7bb5cb15c01d838d0a94cbb9e083df39922bbe57979ebb8b8d5": {
+"carfax": "https://vhr.carfax.ca/?id=UuZ4FjATAfF0MSRNVc9+FbHd+JKzP6SL",
+"dealer_text": "",
+"drivetrain": "AWD",
+"features": "blind spot monitoring with safe exit alert | road sign assist (rsa)",
+"fetched": "2026-12-30",
+"photo": "",
+"photo_count": 0
+},
+"ee386b6b889ae6e4bbe73a65f1d65ac0ab6095162c83bec377176502513f7208103fbe5f48d156788621306946392e2d": {
+"carfax": "https://vhr.carfax.ca/?id=ssAGI1kY+8ySF9kWw0rXyAOqew08/mRF",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLow mileage, accident free Corolla LE with backup camera, heated seats, and more!Well equipped with a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient options including an 8 inch display audio system with touch screen, a backup camera, heated seats, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, 16 steel wheels, wireless Android Auto & Apple Carplay, keyless entry, windshield wiper deicer, and more!Safety is of the utmost importance and this Corolla is equipped with Toyotas Safety Sense system - Blind Spot Monitor, Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, and Lane Departure Alert with Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!Along with legendary Toyota quality, durability, and reliability, the Corolla is exceptionally sleek, sophisticated, and fun to drive. With the Corolla, youll find comfort and versatility for all the roads ahead. Over 80% of Corollas sold in Canada in the last 20 years are still on the road today come see for yourself why!We offer a wide variety of finance and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"drivetrain": "FWD",
+"features": "blind spot monitoring system (bsm) with rear cross traffic alert (rcta) and safe exit alert (sea) | road sign assist (rsa)",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/d8508b57-9b88-48ab-8a91-84b8b4ccc1e5_792fff47-1fae-4421-8ad4-982a47b565c0.jpg?w=800&h=600",
+"photo_count": 20
+},
 "efc9ccfa7aeba9f33caff0d53ee559fd634bfe7ce4cb6007e92a5410aea3033163760d35d58fb29803809e75fd3c6132": {
 "carfax": "https://vhr.carfax.ca/?id=bDhNeeuuc8NbJ6Om9bAVbgNAsIZsDPRF",
 "dealer_text": "",
@@ -3166,6 +3049,15 @@
 "fetched": "2026-12-20",
 "photo": "",
 "photo_count": 0
+},
+"f047ed2b652ca94fb61e01ede1cab63e034e2ae26e1fac86abb784ccfe42947d93290e8fe769d0460760ed6796ec1f7e": {
+"carfax": "https://vhr.carfax.ca/?id=LoyHYzEhyQEN7t66H5PX7SCRlPRxw1RC",
+"dealer_text": "1 OWNER | LOW KM'S FINANCE OR LEASE PROMO PRICE: $52,300 + HST + Finance/Lease Fee + Licensing CASH PRICE IS AN ADDITIONAL: $2000 + HST & LICENSING Fully Safety Certified With: -Detailed and Clean -Brake Flush Service -Front and Rear Brakes Serviced -New Oil Change -New Alignment -New Cabin Air Filter -New Engine Air Filter -New Wiper Inserts Over $2100 invested in this vehicle to have years of life ahead! Fully Equipped With: Apple CarPlay / Android Auto, Heated Front Seats, Heated Steering Wheel, Tri-Zone Climate Control with rear zone controls,LED Headlights / Taillights, Keyless Entry / Ignition, Forward Collision Warning, Adaptive Cruise Control, Lane / Sign Support, Blind Spot Monitor with Rear Cross-Traffic Alert, Backup Camera and more! Brampton East Toyota, strives to make your purchasing experience as positive and enjoyable as possible. We’ve already gathered all the competitors’ pricing and priced our vehicles accordingly! Which means you will ALWAYS have a fantastic price right from the start. Save the hassle of negotiating and have the peace of mind that we already have aggressive prices in place on any of our vehicles! ***At Brampton East Toyota, we welcome all Trade-Ins, simply bring in your vehicle and we will buy it, even if you don’t buy ours*** All our pre-owned vehicles have a multi-point inspection done, and Fully Safety Certified and Carfax Verified for your purchasing peace of mind. Shop, compare and then come and see us- you'll be glad you did. Book your viewing appointment today! Brampton East Toyota is synonymous with world-class service, and we invite you to come experience it for yourself.",
+"drivetrain": "AWD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/a3276274-1c23-48fc-a805-0bce3c280b55_2a48b676-e40d-4596-b262-12a8e908ec96.jpg?w=800&h=600",
+"photo_count": 25
 },
 "f0a4d34f6001166be0309472b42ee2197a47058f1a3a5441ad4846e0fcb6851b7b2a4123110ee652e44c6103afafd852": {
 "carfax": "https://vhr.carfax.ca/?id=HggNFTTR5sw/IHXlKmGWBxtiGSwhuibV",
@@ -3221,6 +3113,15 @@
 "photo": "",
 "photo_count": 0
 },
+"f400a1b19d65cf7ad70113c3e033ec47fc2ed5c90d9afc2706ca55b4aada1cec17b4f8a7d629d26ad527db4636cf589c": {
+"carfax": "https://vhr.carfax.ca/?id=5uf4ge3r7qFrSihyeNUjFKNk4+elrIJz",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLoaded, low mileage accident-free Highlander XSE loaded with moonroof, leather heated seats, Safety Sense, and more!Gorgeous loaded low mileage accident-free Highlander XSE just arrived. Our spacious Highlander is the perfect family vehicle and features a user friendly interior with easy to operate controls, comfortable seats, and a long list of luxury features including a huge 7 inch display and a touch screen, Sirius XM radio, Apple CarPlay and Android Audio, Connected Services by Toyota and Remote Connect start and stop your car, or lock and unlock it, from your SmartPhone a backup camera, leather seats, heated and front seats, an 8 way power adjustable drivers seat, power rear door, automatic climate control, push button start with keyless entry and Smart key, 20 inch alloy wheels, fog lamps, power moonroof, USB audio input, Bluetooth for hands-free phone calls and streaming music, steering wheel audio controls, power windows, power locks, keyless entry, cruise control, and more!Safety is of the utmost importance and this Camry is equipped with all of the latest top of the line safety features - Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, Blind Spot Monitor and Rear Cross Traffic Alert, and Lane Departure Alert with Steering Assist and Road Edge Detection, Lane Tracing Assist, Entune Safety Connect with Automatic Collision Notification, Stolen Vehicle Locator, Emergency SOS Assistance button, and Enhanced Roadside Assistance. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"drivetrain": "AWD",
+"features": "blind spot monitor with rcta",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/321d2349-deae-437b-b653-85e3ed1734f5_cbc47877-5921-4545-baee-e48940f248ba.png?w=800&h=600",
+"photo_count": 3
+},
 "f47a83616677c595a0ce24eefc8c10dc59458ab1c0a07204d8df037a3747233ff1a17ebcb89d98650a5c5f0c714dc890": {
 "carfax": "https://vhr.carfax.ca/?id=94xPfEcljIgMrpN5Lv08VIqSZ8/FWw9X",
 "dealer_text": "Why Buy From Us? At Performance Toyota, we’re more than just a dealership— we’re a destination for all your automotive needs. As your trusted Toyota partner in Niagara, we pride ourselves on offering a stress-free, transparent, and customer-first experience from the moment you walk through our doors. Whether you're buying new or pre-owned, our friendly and knowledgeable team is here to guide you every step of the way. We offer a wide selection of vehicles backed by flexible financing options and exclusive protection packages designed to give you peace of mind for years to come— covering everything from extended warranty options to tire and rim protection, and more. Our state-of-the-art service center is staffed with factory-trained technicians, ready to keep your vehicle running at its best with convenient hours and express service options. And there’s more to come— Performance Toyota is growing! We're proud to be building the largest Toyota dealership in the Niagara Region, with our brand-new, cutting-edge facility opening in early July 2025. This new space will offer an even greater selection, expanded service capacity, and a customer experience like no other. At Performance Toyota, our goal isn’t just to sell you a vehicle—it’s to earn your trust, build a relationship that lasts, and become a place you’re proud to do business with and confident referring your friends and family to",
@@ -3266,15 +3167,6 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/95ce61e6-2731-417a-9e07-bdeff746c378_c553c269-c6bc-4296-87d6-11553577ca6e.jpg?w=800&h=600",
 "photo_count": 47
 },
-"f768814ef1d3ba33450d68dc7de2590289103d6cd849f8f52273576f021f373c6d182022e97e28bfcc0c5b48d4f5a22a": {
-"carfax": "https://vhr.carfax.ca/?id=iAblWEw6EA8t9HtHYXv692qBUrFRYbqs",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLow mileage RAV4 TRAIL with 19 Trail Alloy Wheels, Wireless Charger, and more!Our gorgeous Rav4 TRAIL is the perfect family vehicle. It features a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient features including 19 Trail Alloy Wheels, Wireless Charger, Bridge Type Roof Rails, LED Fog Lights, Dynamic Torque Vectoring w/ Rear Driveline Disconnect, 8 Toyota Multimedia, Power Moonroof, 8-Way Power Driver Seat with Lumbar Support, Heated Leather Steering Wheel, Interior Switch Illuminations, LED Projector Headlights with Chrome Bezels, Smart Key System with Push Button Start, 2-Zone Automatic Climate Control, Rain Sensing Wipers, Power Back Door, and more!Safety is of the utmost importance and this Rav4 is equipped with all of the latest top of the line safety features - Pre-Collision System with pedestrian and bicycle detection, Auto High Beams, Dynamic Radar Cruise Control, Blind Spot Monitoring and Rear Cross Traffic Alert, Lane Departure Alert with Steering Assist and Road Edge Detection, and Lane Tracing Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "AWD",
-"features": "blind spot monitor with rcta",
-"fetched": "2026-12-29",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/7d5f1c05-aa7e-4677-a81d-f9ad0645eb23_9d1b7465-30d2-4ff3-bfd6-c79f6343ef8f.jpg?w=800&h=600",
-"photo_count": 20
-},
 "f7f3589d430d7f7537be12307e0532fa07aedd6986ece1ec383298135d0e3c48b79248e2268e2fdca64b784d15bb38f6": {
 "carfax": "https://vhr.carfax.ca/?id=fWrgzSL/XydkpKlphdmGbUw5T2EVp9h+",
 "dealer_text": "Thornhill Toyota Proudly Presents This White 2025 Toyota RAV4 with XLE AWD Package, Featuring an Ontario Safety Standards Certificate. ** [Equipment]: ** ~ Mechanical Specifications: > 2.5 Litre, 4-Cylinder, DOHC > Dual Variable Valve Timing with Intelligence (VVT-i) > Direct Shift 8-speed Automatic > Horsepower-net power: 203 > Total Torque (lb-ft): 184 ~ XLE AWD Package Key Features: > Wireless Apple CarPlay & Android Auto Compatibility > 8 inch Toyota Multimedia > Heated Front Seats > Premium Fabric Seats > 8-way power adjustable driver Seat > Dual-zone Automatic Climate Control > Heated Leather Wrapped Steering Wheel > Leather Wrapped Shift Knob > 7 inch Multi-information Display (MID) > Power Slide / Tilt Moonroof > Backup Camera > Push Button Start > Smart Key System > Power Rear Door > Multi-Terrain Select > 17 inch Alloy Wheels > Front Windshield Wiper Deicer > Power Windows with Auto Up/Down for All Windows > LED Projector Headlights with Chrome Bezels > Black Roof Rails > Heated Exterior Mirrors > Rain Sensing Wipers > Glove Box Lock ~ Safety Features: > Blind Spot Monitor with RCTA > Automatic High Beam (AHB) > Lane Tracing Assist > Lane Departure Alert with Steering Assist > Pre-Collision System (PCS) > Right/Left Turn Oncoming Pedestrian Detection/Braking > Left Turn Oncoming Vehicle Detection/Braking > Full-Speed Range Dynamic Radar Cruise Control *** TOYOTA CERTIFIED USED VEHICLE (TCUV) *** A Toyota Certified Used Vehicle (TCUV) Provides You Unrivaled Peace of Mind, Benefits Include: ~ Complimentary First Oil Change (6 Months/8,000 kms Whichever comes first) ~ 6 Months/10,000 km Powertrain Warranty & Roadside Assistance Coverage ~ 160 Point Inspection, Extensive Mechanical & Appearance Reconditioning Performed by Toyota Factory Trained Technicians ++ This Vehicle Comes Fully Certified with an Ontario Safety Standards Certificate, Detailed, and a Full Tank of Gas at No Extra Cost! ++ ^^ Call us now to check the availability of this vehicle and schedule your test drive today! Check out our Inventory, we have many similar vehicles In-stock. Visit our website to view the CARFAX report, 360 walkarounds, and Higher quality photos of every vehicle. ^^ >> Have a vehicle trade in? Not a problem. WE ACCEPT ALL MAKE AND MODEL TRADE-IN VEHICLES. We pay top dollar for your trade-in. >> 4.7 Stars Rating on Google with more than 6500 reviews.",
@@ -3293,6 +3185,15 @@
 "photo": "https://prod.pictures.autoscout24.net/listing-images/ce9b5c9a-f701-4dfd-81b5-dfde0e77b651_1b3aa988-72b3-449b-9953-c1cc61fa224f.jpg?w=800&h=600",
 "photo_count": 27
 },
+"f8efc525adfe81660a9d60edbd27f8f5dc0b0295605b4ee252e8873b86f5c703fa120d13aa2242fc5617bfc4104b5e40": {
+"carfax": "https://vhr.carfax.ca/?id=IddIas87oN8TWt03uJWRdHdgQyWeXzxA",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadNEARLY NEW 2024 COROLLA CROSS L FWD! With Heated Front Seats, Wireless Apple Carplay & Android Auto, and more!Safety is of the utmost importance and this Corolla Cross is equipped with Toyotas Safety Sense system - Pre-Collision System with pedestrian and bicycle detection, Auto High Beams, High Speed Range Dynamic Radar Cruise Control, Lane Tracing Assist, and Lane Departure Alert with Steering Assist and Road Edge Detection, Intuitive Parking Assist with Auto Braking. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!Well equipped with a user friendly interior with easy to operate controls, comfortable seats, and a long list of convenient options including 8 Toyota Multimedia, 6 Speaker Audio System, 17 Steel Wheels, Heated Front Seats, LED Headlamps, Rear Window Wiper, Wireless Apple Carplay & Android Auto, and more!Along with legendary Toyota quality, durability, and reliability, the Corolla Cross is exceptionally sleek, sophisticated, and fun to drive. With the Corolla Cross, youll find comfort and versatility for all the roads ahead. We offer a wide variety of finance and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"drivetrain": "FWD",
+"features": "-",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/434e5751-3f24-4347-802e-e6ffba35ab24_c01c074d-f15a-426a-b848-4fe5c74d3ab6.jpg?w=800&h=600",
+"photo_count": 20
+},
 "fa36cb4d1fe10670f6c5d551227772cced2e31813a5bd9b6395890ccf28dd7d05de73a67d75b7bf4cc5435fe7a8ab597": {
 "carfax": "https://vhr.carfax.ca/?id=cOBnZio1Onoxumaz+crXfqJgtzXAbyxS",
 "dealer_text": "",
@@ -3310,6 +3211,15 @@
 "fetched": "2026-12-20",
 "photo": "https://prod.pictures.autoscout24.net/listing-images/99396bbb-fe16-4128-a8d7-8a37cfe34a02_8e4dad5f-f48d-413f-9628-7d355999bdac.jpg?w=800&h=600",
 "photo_count": 31
+},
+"fa9c8ec0ea372654b18cbdd4d8900efbb488c65dcae913875b299f80681a7200e55464c312c3c72bff250b0678d8b271": {
+"carfax": "https://vhr.carfax.ca/?id=aY+XYciYtG/xczz9zjjS1M79bRw9+itR",
+"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLow mileage Crewmax Tundra PLATINUM with JBL 12 Speaker Audio System, Leather Seats, and more!Our beautiful Tundra PLATINUM features a user friendly interior with easy to operate controls, comfortable seats, and a long list of features including JBL 12 Speaker Audio System, Leather Seats, Front & Rear Heated & Ventilated Seats, 10-way Power Adjustable Driver Seat, 8-way Power Adjustable Passenger Seat, 4-way Power Driver & Passenger Lumbar Support, Digital Rear View Mirror, Head Up Display, Ambient Lighting, Active Noise Control, Power Tilt and Telescopic Memory Steering Wheel, Triple Beam LED Headlamps, Panoramic View Monitor, Rain Sensing Wipers, Trailer Backup Guide w/ Straight Path Assist, Active Front Spoiler, and more!Safety is of the utmost importance and this Tundra is equipped with Toyotas Safety Sense system - Blind Spot Monitor, Pre-Collision System with pedestrian detection, Auto High Beams, Dynamic Radar Cruise Control, and Lane Departure Alert with Steering Assist. Come on down for a test drive to experience this incredible vehicle for yourself - we'd love to demonstrate all of these features for you!We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
+"drivetrain": "4WD",
+"features": "blind spot monitoring with rcta",
+"fetched": "2026-12-30",
+"photo": "https://prod.pictures.autoscout24.net/listing-images/daa6f488-bebc-4b7f-a477-0de48e0f5410_384aede8-7807-4bfa-aab8-e482965666e2.jpg?w=800&h=600",
+"photo_count": 20
 },
 "faefc2700ad0a3584218b01db979969a2dddf7f5e0eb4f7d6c89984cf0e018cfbbbaffb06c3ce943427756d4194ebe14": {
 "carfax": "https://vhr.carfax.ca/?id=uRinFuooilQJaMsvsTtTlcDdmEdextY+",
@@ -3355,15 +3265,6 @@
 "fetched": "2026-12-20",
 "photo": "",
 "photo_count": 0
-},
-"fc624763e55dd31a9b541eec66f2afb65be0cf14cbb35c1d52c29746dfc560d5e8e06dd6872bc66107cfdd58fe5f88d1": {
-"carfax": "https://vhr.carfax.ca/?id=i6Sl4w1DludevP4HcD5zXJzJz3vbRuOj",
-"dealer_text": "ToyotaTown is pleased to offer a $2,000 Finance Rebate on eligible pre-owned vehicles. Customers who finance their used vehicle purchase through ToyotaTown can receive a $2,000 rebate toward the purchase price, providing even more value when choosing to finance. Our team will help you find the right pre-owned vehicle and a financing option that works for you. Some conditions apply. See ToyotaTown for full details.This model is OpenRoad Lease approved, making it easier than ever to get behind the wheel of a vehicle youll love. Embrace the flexibility and confidence of leasing with OpenRoadLoaded low mileage GR85 PREMIUM just came in! Half machine, half amazing! Can the roar of the engine affect the beating of your heart? Can RPMs increase BPMs? The GR86 is proof that a powerfully designed car can make its driver feel remarkably alive. The pulse-pounding power of the GR86 makes it drive like a true race car. The lightweight design and compact size allow it to handle like one too.With an interior thats configured for true drivers the GR86 delivers speed and style, and puts you in complete control of the entire package. In this striking coupe youll find 8 Speakers, 18 Alloy Wheels, Active Sound Control, Digital Gauge Cluster, 7 Thin Film Transistor (TFT) Display, Dual Zone Auto AC, Smart Key w/Push Button Start, Anti-Theft Alarm, Heated Side Mirrors, LED Headlights, Automatic High Beam, Pre-Collision Braking, Dynamic Radar Cruise Control, Lane Departure Warning, Sway Warning, Lead Vehicle Start Alert, 6-Speed Automatic Transmission w/ Paddle Shifters, Full-Speed Dynamic Radar Cruise Control, Pre-Collision Throttle Management, Duck Bill Spoiler, Leather/Alcantara Seats, Heated Front Seat, Aluminum Sport Pedals, Blind Spot Monitoring w/ Rear Cross Traffic Alert (BSM w/RCTA), Adaptive Front Lighting System (AFS), Automatic High Beam Assist (AHB), and more!What is speed without style?? Bold and expressive exterior styling and extremely low centre of gravity improve functionality and aerodynamics. A perfect blend of strength, sophistication, and sporty styling, the profile of the GR86 reveals sharp lines, a sleek hood and roofline, and an aggressive stance. Making sure to catch the eye of everyone you pass.We offer a wide variety of financing and warranty options for you to choose from.***NO HIDDEN FEES - ALL INCLUSIVE PRICING, PLUS HST AND LICENSING FEES***Buy with confidence at ToyotaTown! All of our pre-owned vehicles undergo a detailed 160 point inspection, receive an oil change, and all required maintenance items are completed. All of our vehicles will have at least 50% tire tread and brake pad material remaining.You will also be provided with a copy of the vehicle CarFax report, a full disclosure of all available service history, a full tank of fuel, and a first oil change compliments of ToyotaTown. To ensure your complete satisfaction, we offer a 7 day/1500 km exchange privilege.We are proud to be named one of Canadas Best Priced Dealerships by AutoTrader! We use state of the art software to ensure that we are always competitively priced at or below current market value. At ToyotaTown you will not only find budget-friendly pre-owned vehicles with genuine Toyota parts and certified Toyota service technicians, but also an on-site car wash, and complimentary shuttle service.Great vehicles, great service, great value! Voted Toyota Dealer of the Year for Consumer Satisfaction for Ontario & Canada 5 years in a row! Buy with confidence and check out our online reviews at http://www.dealerrater.ca/dealer/ToyotaTown-ScionTown-review-40027/Call us now to book your VIP test drive appointment! (519)680-1800",
-"drivetrain": "RWD",
-"features": "bsm w/rcta",
-"fetched": "2026-12-29",
-"photo": "https://prod.pictures.autoscout24.net/listing-images/b3e08d5c-ee91-4525-b158-4bcec31d0212_a60704a1-be9a-471c-8ba1-815976ce3796.jpg?w=800&h=600",
-"photo_count": 20
 },
 "fc974d2284f61398cb5b2715d55b22adcc82f1354805373f1ba10b5c4537dab8ba3041afce394e1aa97c3e5d8ddae369": {
 "carfax": "",
