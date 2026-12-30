@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -62,7 +62,25 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
-      - id: deploy
+      # GitHub sometimes can't find the page it just stored, so try up to 3 times.
+      - name: Publish the page
+        id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before the 2nd try
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+      - name: Publish the page (2nd try)
+        id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before the 3rd try
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 60
+      - name: Publish the page (3rd try)
+        id: deploy3
+        if: steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       - name: Push a phone alert if something broke
